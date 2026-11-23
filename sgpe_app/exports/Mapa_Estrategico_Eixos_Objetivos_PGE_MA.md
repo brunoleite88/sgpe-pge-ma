@@ -21,7 +21,7 @@
 | **E6** | Eixo Estratégico 6 – Fortalecimento da Imagem Institucional e Transparência | `E6.O1` | O1: Fortalecer a imagem e reputação institucional | 2 | 40 | ASCOM, ASJUR, ESAP, GAB, NIRF, PA, PB, PCF, PDA, PEDU, PERJP, PJ, PJEFP, PPIMA, PRI, PRT, PSAU, PSP, PT |
 | **E6** | Eixo Estratégico 6 – Fortalecimento da Imagem Institucional e Transparência | `E6.O2` | O2: Ampliar o impacto institucional e a cooperação interinstitucional | 1 | 17 | ESAP, GAB, PB, PGAAE |
 | **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O1` | O1: Adotar ferramentas de inteligência artificial na rotina jurídica e administrativa | 1 | 60 | ASJUR, ESAP, PA, PB, PCF, PDA, PEDU, PERJP, PGA, PGAAE, PJ, PJEFP, PPIMA, PSAU, PSP, PT, SGA, SI |
-| **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O2` | O2: Modernizar a infraestrutura tecnológica e segurança de dados | 1 | 13 | PGA, PGAAE, PJEFP, SI |
+| **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O2` | O2: Garantir a segurança da informação, a resiliência da infraestrutura e a continuidade dos serviços de TIC | 1 | 13 | PGA, PGAAE, PJEFP, SI |
 | **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O3` | O3: Fomentar uma cultura de inovação institucional | 2 | 44 | ASJUR, ESAP, GAB, PA, PCF, PDA, PEDU, PERJP, PGAAE, PPIMA, PSAU, PSP, PT, SGRH, SI |
 | **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O4` | O4: Institucionalizar a Governança de TIC | 1 | 3 | PGA, PGAAE, SI |
 | **E8** | Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade | `E8.O1` | O1: Promover a sustentabilidade ambiental e a equidade | 3 | 36 | CEQUIDADE, CG, CS, GAB, SGRH, SGT, SMP |

@@ -4,7 +4,7 @@
 
 | Eixo | Cód. Obj | Objetivo Estratégico | Cód. KR | Meta (KR) | Total Ações |
 | :--- | :---: | :--- | :---: | :--- | :---: |
-| E2 – Eixo Estratégico 2 – Eficiência Administrativa e Redução de Custos Operacionais | `E2.O1` | O1: Reduzir custos operacionais | `E2.O1.KR2` | [E2.O1.KR2] KR2: Desmobilizar 100% dos bens e ativos móveis inservíveis, subutilizados e equipamentos de TI obsoletos até 2028 | 1 |
+| E2 – Eixo Estratégico 2 – Eficiência Administrativa e Redução de Custos Operacionais | `E2.O1` | O1: Reduzir custos operacionais | `E2.O1.KR2` | [E2.O1.KR2] KR2: Desmobilizar e substituir 100% dos bens móveis inservíveis, subutilizados e equipamentos de TI obsoletos até 2028 | 1 |
 | E3 – Eixo Estratégico 3 – Sustentabilidade Orçamentária e Captação de Recursos | `E3.O1` | O1: Ampliar fontes de receita e otimizar a execução orçamentária | `E3.O1.KR1` | [E3.O1.KR1] KR1: Captar R$ 2 milhões em recursos externos (emendas, parcerias, editais) para projetos estratégicos até 2029 | 1 |
 | E3 – Eixo Estratégico 3 – Sustentabilidade Orçamentária e Captação de Recursos | `E3.O1` | O1: Ampliar fontes de receita e otimizar a execução orçamentária | `E3.O1.KR3` | [E3.O1.KR3] KR3: Executar 100% dos projetos e recursos do PROFISCO III previstos para a PGE até 2030 | 2 |
 | E5 – Eixo Estratégico 5 – Eficiência Processual, Resolutividade e Defesa Estratégica | `E5.O2` | O2: Assegurar a defesa jurídica do Estado e a conformidade legal | `E5.O2.KR1` | [E5.O2.KR1] KR1: Reduzir em 15% o ajuizamento de novas ações judiciais contra o Estado até 2030 | 7 |
