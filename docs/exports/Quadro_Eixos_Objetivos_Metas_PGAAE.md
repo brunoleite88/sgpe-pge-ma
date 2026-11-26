@@ -1,9 +1,10 @@
 # Quadro de Eixos, Objetivos e Metas — PGAAE (Procuradoria-Geral Adjunta para Assuntos Estratégicos)
 
-*Estrutura Estratégica: 16 Metas (KRs) Vinculadas*
+*Estrutura Estratégica: 17 Metas (KRs) Vinculadas*
 
 | Eixo | Cód. Obj | Objetivo Estratégico | Cód. KR | Meta (KR) | Total Ações |
 | :--- | :---: | :--- | :---: | :--- | :---: |
+| E1 – Eixo Estratégico 1 – Otimização da Arrecadação e Recuperação da Dívida Ativa | `E1.O5` | O5: Ampliar a utilização de ferramentas de inteligência fiscal | `E1.O5.KR1` | [E1.O5.KR1] KR1: Formalizar e integrar ao menos 2 novos convênios ou soluções de acesso a bases patrimoniais (1 por ano até 2028) visando ampliar a identificação de bens penhoráveis | 7 |
 | E2 – Eixo Estratégico 2 – Eficiência Administrativa e Redução de Custos Operacionais | `E2.O1` | O1: Reduzir custos operacionais | `E2.O1.KR2` | [E2.O1.KR2] KR2: Desmobilizar e substituir 100% dos bens móveis inservíveis, subutilizados e equipamentos de TI obsoletos até 2028 | 1 |
 | E3 – Eixo Estratégico 3 – Sustentabilidade Orçamentária e Captação de Recursos | `E3.O1` | O1: Ampliar fontes de receita e otimizar a execução orçamentária | `E3.O1.KR1` | [E3.O1.KR1] KR1: Captar R$ 2 milhões em recursos externos (emendas, parcerias, editais) para projetos estratégicos até 2029 | 1 |
 | E3 – Eixo Estratégico 3 – Sustentabilidade Orçamentária e Captação de Recursos | `E3.O1` | O1: Ampliar fontes de receita e otimizar a execução orçamentária | `E3.O1.KR3` | [E3.O1.KR3] KR3: Executar 100% dos projetos e recursos do PROFISCO III previstos para a PGE até 2030 | 2 |
