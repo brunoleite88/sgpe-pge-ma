@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Maria de Nazaré
 - **Processo SEI:** `2026.11103.07203` | **Status de Pactuação:** **Respondido no SEI**
 - **Total de Ações Pactuadas:** 9 ações distribuídas em 4 Metas (`E1.O1.KR2, E3.O1.KR2, E3.O1.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 8 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 21 ações
+- **Atuação Intersetorial:** Líder em 8 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 25 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Retificado ano-base (2025 -> 2026); isenta de prospecção externa (E3.O1.KR1) e de gestão negocial do BID (E3.O1.KR3), focando em 100% de execução orçamentária (E3.O1.KR2) e conformidade financeira.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -36,6 +36,10 @@
 | **PERJP** | `E1.O1.KR2` | Desenvolver e implantar sistema de controle de precatórios, RPVs e depósitos judiciais | Líder: Procuradoria de Execuções e Requisições Judiciais de Pagamento; Coexecutores: Assessoria em TIC da PGAAE / INOVA (Suporte de Infraestrutura: SI), USF | Piloto em 12 meses; consolidação até 2027 |
 | **PERJP** | `E1.O1.KR2` | Integrar o sistema novo aos fluxos financeiros e processuais existentes | Líder: Procuradoria de Execuções e Requisições Judiciais de Pagamento; Coexecutores: Assessoria em TIC da PGAAE / INOVA (Suporte de Infraestrutura: SI), USF | Até 180 dias após contratação do sistema |
 | **PERJP** | `E1.O1.KR2` | Instituir auditoria mensal de inconsistências | Líder: Procuradoria de Execuções e Requisições Judiciais de Pagamento; Coexecutores: Corregedoria-Geral, USF | Rotina mensal |
+| **PGAAE** | `E1.O1.KR2` | Apoiar a governança e linha de base do GT-02 de saneamento de RPVs, precatórios e bloqueios | Líder da Meta: PERJP; Coexecutores: PGAAE, NC, PDA, PT, USF | 90 dias; revisão mensal |
+| **PGAAE** | `E3.O1.KR2` | Apoiar o comitê de programação orçamentária e manter painel mensal de execução físico-financeira | Líderes da Meta: USF, SEO e PGA; Coexecutor: PGAAE | Mensal até 2030 |
+| **PGAAE** | `E3.O1.KR3` | Coordenar a governança da carteira PROFISCO III / BID na PGE-MA (10 artefatos estruturantes — GT-01) | Líderes da Meta: PGAAE e PGA; Coexecutores: INOVA, CSL, SI, USF, SEO, SCCF | Contínuo (relatório bimestral até 2030) |
+| **PGAAE** | `E3.O1.KR3` | Segregar controle físico-financeiro do PROFISCO III e vincular contratações a planos de implantação e adoção | Líderes da Meta: PGAAE e PGA; Coexecutores: USF, SEO, ESAP, Unidades Demandantes | Trimestral até 2030 |
 | **SCC** | `E2.O1.KR1` | Segregar a gestão de contratos ordinários e contratos de projetos PROFISCO III | Líder: Serviço de Controle de Contratos; Coexecutores: Unidade Setorial de Finanças (USF); Procurador-Geral Adjunta para Assuntos Estratégicos (PGAAE) | 90 dias |
 | **SCC** | `E2.O2.KR2` | Criar rotina preventiva de conformidade contratual | Líder: Serviço de Controle de Contratos; Coexecutores: Comissão Setorial de Licitação (CSL); Unidade Setorial de Finanças (USF) | 90 dias |
 | **SCCF** | `E3.O1.KR2` | Subsidiar o Comitê de Programação Orçamentária e Financeira com relatórios contábeis e balancetes mensais | Líder: Serviço de Controle Contábil-Financeiro; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Execução Orçamentária; Subprocuradoria-Geral Adjunta | 30 dias / Mensal |

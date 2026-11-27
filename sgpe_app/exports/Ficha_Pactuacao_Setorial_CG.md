@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Dr. Gustavo Saboia (Corregedor-Geral)
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 13 ações distribuídas em 5 Metas (`E5.O6.KR1, E8.O1.KR3, E8.O2.KR1, E8.O2.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 3 ações | Coexecutor em 9 | Articulador em 0 | Demandada externamente em 18 ações
+- **Atuação Intersetorial:** Líder em 6 ações | Coexecutor em 6 | Articulador em 0 | Demandada externamente em 23 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Regimento Interno Único (E5.O5.KR1), saneamento de falsos positivos de perda de prazo no Dashboard do SPA em processos armazenados (E5.O6.KR1) e apuração tempestiva com sigilo/LGPD (E8.O2.KR1).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -40,7 +40,12 @@
 | **OUV** | `E8.O2.KR1` | Realizar reuniões periódicas de alinhamento preventivo com a Corregedoria-Geral | Líder: Ouvidoria; Coexecutores: Corregedoria-Geral | Bimestral |
 | **OUV** | `E8.O2.KR2` | Definir metodologia e matriz da Escala de Transparência Interna Adaptada à PGE-MA | Líder: Ouvidoria; Coexecutores: Subprocuradoria-Geral Adjunta, Corregedoria-Geral, Assessoria em TIC da PGAAE / INOVA (Suporte de Infraestrutura: SI) | 120 dias para metodologia e linha de base |
 | **OUV** | `E8.O2.KR2` | Realizar avaliação integral anual de transparência e monitoramento semestral de pendências | Líder: Ouvidoria; Coexecutores: Corregedoria-Geral, Subprocuradoria-Geral Adjunta | Avaliação anual com acompanhamento semestral |
+| **PDA** | `E5.O6.KR1` | Validar e reportar formalmente divergências de captura de prazos PJe–SPA (~50 retornos/dia em lote) | Líder Executivo: Procuradoria da Dívida Ativa (PDA); Saneamento Técnico: PGAAE / SI; Fiscalização Central: Corregedoria-Geral (CG) | Contínuo até 2030 |
 | **PERJP** | `E1.O1.KR2` | Instituir auditoria mensal de inconsistências | Líder: Procuradoria de Execuções e Requisições Judiciais de Pagamento; Coexecutores: Corregedoria-Geral, USF | Rotina mensal |
+| **PGAAE** | `E5.O6.KR1` | Sanear o barramento SPA × PJe, auditar nós do MNI (Chamado TJMA nº 233881) e ampliar automação do DJE | Líderes da Meta: CG (fiscalização central), SGA, PGAAJ e Especializadas; Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA (Suporte: SI), SDD | 180 dias; monitoramento contínuo até 2030 |
+| **PGAAE** | `E5.O6.KR1` | Corrigir dashboards de prazos das especializadas e implantar rastreamento ('GPS do expediente') e alertas D-3 | Líderes da Meta: CG, SGA, PGAAJ e Especializadas; Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA (Suporte: SI) | 120 dias |
+| **PGAAE** | `E5.O6.KR1` | Tratar problemas específicos de captura/contagem de prazos reportados pela PT, PDA e PERJP | Líderes da Meta: CG, SGA, PGAAJ e Especializadas; Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA (Suporte: SI) | 120 dias; contínuo até 2030 |
+| **PGAAE** | `E9.O1.KR2` | Apoiar estudos e iniciativas de retenção, qualificação e valorização de assessores e residentes | Líder da Meta: SGRH; Coexecutores: PGA, ESAP, PGAAE, CG, OUV, CEQUIDADE | Ciclo anual até 2030 |
 | **PGAAJ** | `E8.O2.KR3` | Supervisionar a implementação dos planos corretivos pós-correição nas unidades jurídicas e consultivas vinculadas | Líder: Corregedoria-Geral; Coexecutores: Procurador-Geral Adjunto para Assuntos Jurídicos (PGAAJ), Unidades Correcionadas | Semestral (90 dias pós-correição) |
 | **PRI** | `E5.O6.KR1` | Levantar a linha de base real de prazos perdidos e falhas de captura de expediente | Líder: Corregedoria-Geral (CG); Coexecutores: Procuradoria Regional de Imperatriz (PRI) | 60 dias |
 | **PRI** | `E5.O6.KR1` | Mapear integralmente a jornada do expediente desde o recebimento até a baixa | Líder: Corregedoria-Geral / SGA; Coexecutores: Procuradoria Regional de Imperatriz (PRI) | 90 dias |

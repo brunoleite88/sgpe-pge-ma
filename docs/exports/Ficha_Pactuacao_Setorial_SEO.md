@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Valdenice
 - **Processo SEI:** `2026.11103.07203` | **Status de Pactuação:** **Respondido no SEI**
 - **Total de Ações Pactuadas:** 6 ações distribuídas em 3 Metas (`E3.O1.KR2, E3.O1.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 5 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 11 ações
+- **Atuação Intersetorial:** Líder em 5 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 14 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Monitoramento mensal da LOA/FUNPGE, redução de Restos a Pagar (< 5%) e dupla checagem contábil para pagamento tempestivo de RPVs e advogados dativos.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -24,6 +24,9 @@
 
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
+| **PGAAE** | `E3.O1.KR2` | Apoiar o comitê de programação orçamentária e manter painel mensal de execução físico-financeira | Líderes da Meta: USF, SEO e PGA; Coexecutor: PGAAE | Mensal até 2030 |
+| **PGAAE** | `E3.O1.KR3` | Coordenar a governança da carteira PROFISCO III / BID na PGE-MA (10 artefatos estruturantes — GT-01) | Líderes da Meta: PGAAE e PGA; Coexecutores: INOVA, CSL, SI, USF, SEO, SCCF | Contínuo (relatório bimestral até 2030) |
+| **PGAAE** | `E3.O1.KR3` | Segregar controle físico-financeiro do PROFISCO III e vincular contratações a planos de implantação e adoção | Líderes da Meta: PGAAE e PGA; Coexecutores: USF, SEO, ESAP, Unidades Demandantes | Trimestral até 2030 |
 | **SCCF** | `E3.O1.KR2` | Subsidiar o Comitê de Programação Orçamentária e Financeira com relatórios contábeis e balancetes mensais | Líder: Serviço de Controle Contábil-Financeiro; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Execução Orçamentária; Subprocuradoria-Geral Adjunta | 30 dias / Mensal |
 | **SCCF** | `E3.O1.KR2` | Executar monitoramento contínuo da regularidade contábil e conciliação bancária das contas da PGE | Líder: Serviço de Controle Contábil-Financeiro; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Execução Orçamentária | Diário / Contínuo |
 | **SCCF** | `E3.O1.KR2` | Gerenciar Restos a Pagar e consolidar a prestação de contas anual perante o TCE-MA e SEPLAN | Líder: Serviço de Controle Contábil-Financeiro; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Execução Orçamentária; Subprocuradoria-Geral Adjunta | Trimestral / Anual |
