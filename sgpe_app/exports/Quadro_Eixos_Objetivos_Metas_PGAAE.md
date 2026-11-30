@@ -1,6 +1,6 @@
 # Quadro de Eixos, Objetivos e Metas — PGAAE (Procuradoria-Geral Adjunta para Assuntos Estratégicos)
 
-*Estrutura Estratégica: 11 Metas (KRs) Vinculadas*
+*Estrutura Estratégica: 12 Metas (KRs) Vinculadas*
 
 | Eixo | Cód. Obj | Objetivo Estratégico | Cód. KR | Meta (KR) | Total Ações |
 | :--- | :---: | :--- | :---: | :--- | :---: |
@@ -15,3 +15,4 @@
 | E7 – Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O3` | O3: Fomentar uma cultura de inovação institucional | `E7.O3.KR1` | [E7.O3.KR1] KR1: Implementar 4 projetos estratégicos de inovação e modernização até 2030 | 3 |
 | E7 – Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O3` | O3: Fomentar uma cultura de inovação institucional | `E7.O3.KR3` | [E7.O3.KR3] KR3: Certificar 25% dos servidores da área de tecnologia nas principais competências digitais até 2029 | 1 |
 | E7 – Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O4` | O4: Institucionalizar a Governança de TIC | `E7.O4.KR1` | [E7.O4.KR1] KR1: Executar 100% do Plano Diretor de Tecnologia da Informação e Comunicação até 2030 | 3 |
+| E8 – Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade | `E8.O2` | O2: Fortalecer a Governança e a Integridade Institucional | `E8.O2.KR2` | [E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030 | 1 |
