@@ -2388,7 +2388,13 @@ def exportar_relatorio(
             u_info = next((u for u in unidades_meta if u["sigla"] == sigla), None)
             u_nome = u_info["nome"] if u_info else sigla
             # Metodologia Saneada: Relatório 8 exibe exclusivamente Metas (KRs) com Liderança Direta da unidade
-            acoes_u = [a for a in all_acoes if a["sigla_unidade"] == sigla and a["papel_unidade"] == "Líder"]
+            # Exceção acordada: E7.O2.KR2 (ação 7a LGPD) permanece na planilha/matriz sob liderança da ESAP, mas oculta no Quadro de Metas da ESAP (enunciado do KR trata de contingência/backup de TIC da SI).
+            acoes_u = [
+                a for a in all_acoes
+                if a["sigla_unidade"] == sigla
+                and a["papel_unidade"] == "Líder"
+                and not (sigla == "ESAP" and a["kr_codigo"] == "E7.O2.KR2")
+            ]
             if not acoes_u:
                 acoes_u = [a for a in all_acoes if a["sigla_unidade"] == sigla]
 

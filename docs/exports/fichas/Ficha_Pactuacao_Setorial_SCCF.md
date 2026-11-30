@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Rosimar
 - **Processo SEI:** `2026.11103.07203` | **Status de Pactuação:** **Respondido no SEI**
 - **Total de Ações Pactuadas:** 6 ações distribuídas em 3 Metas (`E3.O1.KR2, E3.O1.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 5 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 10 ações
+- **Atuação Intersetorial:** Líder em 5 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 13 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Conformidade na liquidação de despesas, controle financeiro de contratos e suporte à prestação de contas do FUNPGE e Profisco III.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -24,6 +24,9 @@
 
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
+| **ESAP** | `E3.O1.KR2` | Planejar e executar tempestivamente a programação orçamentária anual de cursos, pesquisas e eventos da ESAP | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: Escola Superior da Advocacia Pública (ESAP), PGA, PGAAE | Anual (cronograma até o 1º trimestre; execução até o 3º trimestre até 2030) |
+| **ESAP** | `E3.O1.KR3` | Estruturar e acompanhar as trilhas de capacitação financiadas no âmbito do PROFISCO III | Líderes da Meta: PGAAE e PGA (GT-01); Coexecutores: Escola Superior da Advocacia Pública (ESAP), SI, USF, SEO, SCCF | Cronograma plurianual PROFISCO III até 2030 |
+| **PGAAE** | `E3.O1.KR2` | Apoiar o comitê de programação orçamentária e manter painel mensal de execução físico-financeira | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE, ESAP | Mensal até 2030 |
 | **PGAAE** | `E3.O1.KR3` | Coordenar a governança da carteira PROFISCO III / BID na PGE-MA (10 artefatos estruturantes — GT-01) | Líderes da Meta: PGAAE e PGA; Coexecutores: INOVA, CSL, SI, USF, SEO, SCCF | Contínuo (relatório bimestral até 2030) |
 | **SEO** | `E3.O1.KR2` | Instituir rito anual de programação orçamentária com priorização no 3º trimestre | Líder: Serviço de Execução Orçamentária; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Controle Contábil-Financeiro; Subprocuradoria-Geral Adjunta; PGAAE | Anual (60 dias antes do exercício) / Revisão Trimestral |
 | **SEO** | `E3.O1.KR2` | Integrar emissão de empenhos ao fluxo de deliberações do Comitê de Programação Orçamentária | Líder: Serviço de Execução Orçamentária; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Controle Contábil-Financeiro | Mensal |

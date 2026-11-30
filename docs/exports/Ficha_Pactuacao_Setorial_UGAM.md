@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Chefia de UGAM
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 13 ações distribuídas em 8 Metas (`E2.O1.KR1, E2.O1.KR2, E2.O2.KR2, E2.O2.KR3, E3.O1.KR2, E5.O5.KR1, E5.O7.KR1, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 10 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 39 ações
+- **Atuação Intersetorial:** Líder em 10 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 41 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Coordenação executiva dos serviços administrativos de apoio, almoxarifado, patrimônio e compras (Eixo 2), apoio ao dimensionamento funcional para concursos (E5.O7.KR1) e sustentabilidade predial (Eixo 8).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -35,10 +35,12 @@
 | **CSL** | `E2.O2.KR1` | Mapear o fluxo completo de contratação, do pedido ao pagamento (AS-IS e TO-BE) | Líder: Procurador-Geral Adjunto; Coexecutores: CSL, Serviço de Controle de Contratos, UGAM | 90 dias |
 | **CSL** | `E2.O2.KR1` | Realizar reunião executiva mensal de monitoramento do ciclo de compras | Líder: Procurador-Geral Adjunto; Participantes: CSL, Serviço de Controle de Contratos, UGAM, Demandantes | Mensal |
 | **CSL** | `E2.O2.KR1` | Mapeamento Ativo de Necessidades e Diálogo Contínuo com Unidades Demandantes | Liderança: CSL; Coexecutores: UGAM, Unidades Demandantes | 180 dias; periodicidade continuada |
+| **ESAP** | `E3.O1.KR2` | Planejar e executar tempestivamente a programação orçamentária anual de cursos, pesquisas e eventos da ESAP | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: Escola Superior da Advocacia Pública (ESAP), PGA, PGAAE | Anual (cronograma até o 1º trimestre; execução até o 3º trimestre até 2030) |
 | **PDA** | `E1.O3.KR1` | Estruturar canal oficial de atendimento custeado pela PGE-MA (aparelho, linha telefônica e conectividade) | Líder: Procuradoria da Dívida Ativa (PDA); Provimento Material: PGA, UGAM; Apoio: Ouvidoria (OUV) | Imediato; contínuo até 2030 |
 | **PGA** | `E7.O4.KR1` | Supervisionar a governança institucional e a alocação orçamentária do Plano Diretor de TIC (PDTIC) | Líder: Procurador-Geral Adjunto; Apoio Técnico de Infraestrutura: Supervisão de Informática (SI) / UGAM | Até 2030 |
 | **PGAAE** | `E2.O1.KR2` | Consolidar inventário de obsolescência tecnológica e elaborar plano plurianual de renovação do parque de TI | Líderes da Meta: PGA, SI e UGAM; Coexecutor: PGAAE, SMP | 120 dias; revisão anual até 2028 |
 | **PGAAE** | `E2.O1.KR2` | Conduzir contratação de renovação tecnológica prevista no PROFISCO III e manter painel de ativos substituídos | Líderes da Meta: PGA, SI e UGAM; Coexecutor: PGAAE / INOVA, CSL | Cronograma PROFISCO III até 2028 |
+| **PGAAE** | `E3.O1.KR2` | Apoiar o comitê de programação orçamentária e manter painel mensal de execução físico-financeira | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE, ESAP | Mensal até 2030 |
 | **PGAAE** | `E9.O1.KR1` | Apoiar a consolidação de indicadores de clima organizacional e iniciativas transversais de valorização | Líder da Meta: SGRH; Coexecutores: PGA, UGAM, ESAP, PGAAE | Ciclo anual até 2030 |
 | **SCC** | `E2.O1.KR1` | Instituir programa setorial de revisão e eficiência de contratos fixos | Líder: Serviço de Controle de Contratos; Coexecutores: Procurador-Geral Adjunto; Unidade Gestora de Atividade Meio (UGAM); Serviço de Material e Patrimônio | 45 dias |
 | **SCC** | `E2.O1.KR1` | Revisar contratos fixos para busca contínua de economicidade | Líder: Serviço de Controle de Contratos; Coexecutores: Procurador-Geral Adjunto; Unidade Gestora de Atividade Meio (UGAM) | 180 dias |

@@ -1,6 +1,6 @@
 # Quadro de Eixos, Objetivos e Metas — PGAAJ (Procuradoria-Geral Adjunta para Assuntos Jurídicos)
 
-*Estrutura Estratégica: 7 Metas (KRs) Vinculadas*
+*Estrutura Estratégica: 6 Metas (KRs) Vinculadas*
 
 | Eixo | Cód. Obj | Objetivo Estratégico | Cód. KR | Meta (KR) | Total Ações |
 | :--- | :---: | :--- | :---: | :--- | :---: |
@@ -10,4 +10,3 @@
 | E5 – Eixo Estratégico 5 – Eficiência Processual, Resolutividade e Defesa Estratégica | `E5.O1` | O1: Aprimorar a gestão de processos estratégicos | `E5.O1.KR3` | [E5.O1.KR3] KR3: Atingir taxa de êxito de 80% nos processos judiciais estratégicos até 2027 | 3 |
 | E5 – Eixo Estratégico 5 – Eficiência Processual, Resolutividade e Defesa Estratégica | `E5.O2` | O2: Assegurar a defesa jurídica do Estado e a conformidade legal | `E5.O2.KR1` | [E5.O2.KR1] KR1: Reduzir em 15% o ajuizamento de novas ações judiciais contra o Estado até 2030 | 3 |
 | E5 – Eixo Estratégico 5 – Eficiência Processual, Resolutividade e Defesa Estratégica | `E5.O2` | O2: Assegurar a defesa jurídica do Estado e a conformidade legal | `E5.O2.KR2` | [E5.O2.KR2] KR2: Aumentar em 15% a taxa de conhecimento de recursos da PGE nos Tribunais Superiores até 2028 | 3 |
-| E5 – Eixo Estratégico 5 – Eficiência Processual, Resolutividade e Defesa Estratégica | `E5.O6` | O6: Garantir o tratamento tempestivo das demandas | `E5.O6.KR1` | [E5.O6.KR1] KR1: Manter em zero a perda de prazos processuais peremptórios em todas as unidades da PGE até 2030 | 4 |
