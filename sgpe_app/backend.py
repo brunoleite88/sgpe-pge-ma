@@ -2387,13 +2387,20 @@ def exportar_relatorio(
         if sigla:
             u_info = next((u for u in unidades_meta if u["sigla"] == sigla), None)
             u_nome = u_info["nome"] if u_info else sigla
-            # Metodologia Saneada: Relatório 8 exibe exclusivamente Metas (KRs) com Liderança Direta da unidade
+            # Metodologia Saneada: Relatório 8 exibe Metas (KRs) com Liderança Direta da unidade
+            # + Diretrizes Institucionais Obrigatórias dos 3 Ps (Perda Zero E5.O6.KR1, Presença em Tribunais E5.O1.KR2, Padronização de Peças E7.O1.KR1) para Especializadas/Regionais/NCIA (e E7.O1.KR1 para ASJUR).
             # Exceção acordada: E7.O2.KR2 (ação 7a LGPD) permanece na planilha/matriz sob liderança da ESAP, mas oculta no Quadro de Metas da ESAP (enunciado do KR trata de contingência/backup de TIC da SI).
+            unidades_3ps = {"PA", "PB", "PCF", "PDA", "PEDU", "PERJP", "PJ", "PJEFP", "PPIMA", "PRI", "PRT", "PSAU", "PSP", "PT", "NCIA"}
+            krs_3ps = {"E5.O6.KR1", "E5.O1.KR2", "E7.O1.KR1"}
             acoes_u = [
                 a for a in all_acoes
                 if a["sigla_unidade"] == sigla
-                and a["papel_unidade"] == "Líder"
                 and not (sigla == "ESAP" and a["kr_codigo"] == "E7.O2.KR2")
+                and (
+                    a["papel_unidade"] == "Líder"
+                    or (sigla in unidades_3ps and a["kr_codigo"] in krs_3ps)
+                    or (sigla == "ASJUR" and a["kr_codigo"] == "E7.O1.KR1")
+                )
             ]
             if not acoes_u:
                 acoes_u = [a for a in all_acoes if a["sigla_unidade"] == sigla]

@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Dr. Osvaldo Santos Cardoso
 - **Processo SEI:** `2026.11103.07196` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 25 ações distribuídas em 17 Metas (`E4.O1.KR1, E4.O1.KR3, E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1, E9.O3.KR1`)
-- **Atuação Intersetorial:** Líder em 4 ações | Coexecutor em 6 | Articulador em 0 | Demandada externamente em 41 ações
+- **Atuação Intersetorial:** Líder em 4 ações | Coexecutor em 6 | Articulador em 0 | Demandada externamente em 42 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Divisão em Grupo 1 (Massa/Padronização de usucapião e convênios) e Grupo 2 (Relevância/Presença nos tribunais) + Protocolo Prazo Zero Perdido.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -44,6 +44,7 @@
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
 | **ASJUR** | `E5.O4.KR2` | Elaborar diagnósticos jurídicos e notas técnicas em macrotemas estratégicos de risco governamental | Líder: Assessoria Jurídica; Coexecutores: PGARI; CPARI; PPIMA | Até 2030 / Revisão Anual |
+| **PERJP** | `E5.O2.KR1` | Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo | Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ) | Semestral até 2030 (condicionado à decisão e dotação do Executivo) |
 | **PGAAE** | `E5.O3.KR2` | Apoiar a PGAAJ, PA e PT com dados gerenciais de litígios evitáveis nas 5 secretarias e articulação com procuradores setoriais | Líderes da Meta: Procuradorias Especializadas (PA, PCF, PJEFP, PPIMA, PSAU, PSP, PT); Apoio Indireto (Dados/Articulação): PGAAE | Trimestral até 2030 |
 | **PGARI** | `E5.O4.KR2` | Constituir Grupo de Trabalho Interinstitucional com órgãos ambientais e secretarias executoras | Líder: Procuradoria-Geral Adjunta de Relacionamento Institucional (PGARI); Coexecutores: Procuradoria do Patrimônio Imobiliário e Meio Ambiente (PPIMA), CPARI, SEMA, SECID | 180 dias |
 | **PGARI** | `E5.O4.KR2` | Construir Matriz Institucional de Riscos Socioambientais e Urbanísticos do Estado | Líder: Procuradoria-Geral Adjunta de Relacionamento Institucional (PGARI); Coexecutores: PPIMA, CPARI, Assessoria Jurídica | 240 dias (elaboração) e Anual |

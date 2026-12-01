@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Márcia Fernanda Bastos (Chefe de Gabinete)
 - **Processo SEI:** `2026.11103.07184` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 11 ações distribuídas em 9 Metas (`E5.O5.KR1, E5.O5.KR3, E5.O7.KR1, E5.O7.KR2, E6.O1.KR1, E6.O2.KR1, E7.O3.KR1, E8.O1.KR2, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 6 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 46 ações
+- **Atuação Intersetorial:** Líder em 6 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 49 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Coordenação institucional superior, edição de portarias normativas (prazos consultivos, fluxo ASCOM, governança de dados) e articulação estratégica de alto nível.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -46,6 +46,9 @@
 | **PB** | `E6.O2.KR1` | Integrar fóruns de cooperação técnica e benchmarking com Procuradorias dos Estados em Brasília | Líder: Procuradoria de Brasília; Coexecutores: Gabinete do Procurador-Geral, ESAP | Contínuo até 2030 |
 | **PCF** | `E5.O1.KR2` | Realizar audiências e despachos qualificados com magistrados em causas tributárias de grande impacto | Líderes da Meta: Procuradoria-Geral Adjunta para Assuntos Jurídicos (PGAAJ) e Subprocuradoria-Geral Adjunta (SGA); Coexecutor Setorial: Procuradoria do Contencioso Fiscal (PCF); Apoio / Parceiros: GAB | Contínuo até 2030 |
 | **PDA** | `E1.O2.KR2` | Editar ato normativo de ajuizamento estratégico com critérios objetivos e aglutinação de CDAs | Líder Institucional: Procuradoria da Dívida Ativa (PDA); Coexecutores: NIRF, PGAAJ, Gabinete (GAB) | Até 2027 |
+| **PERJP** | `E1.O1.KR2` | Instituir rotina mensal de alerta preventivo e projeção de passivo de RPVs junto à USF, SEFAZ e SEPLAN | Líderes da Meta: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), Núcleo de Cálculos (NC) e USF; Coexecutores: PGA, GAB, PGAAE (Articulação externa: SEFAZ e SEPLAN) | Mensal até 2027 (condicionado à disponibilidade orçamentária do Tesouro) |
+| **PERJP** | `E5.O2.KR1` | Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo | Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ) | Semestral até 2030 (condicionado à decisão e dotação do Executivo) |
+| **PERJP** | `E5.O7.KR1` | Subsidiar o dimensionamento da força de trabalho com diagnóstico do volume processual da PERJP e do gargalo do Núcleo de Cálculos (NC) | Líderes da Meta: Gabinete (GAB), SGRH e PGAAE; Coexecutor: PGA; Fornecedor de Insumo / Diagnóstico Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC) | 90 dias para diagnóstico inicial; revisão anual até 2028 (condicionado à autorização do Executivo) |
 | **PGA** | `E5.O7.KR1` | Consolidar nota técnica de dimensionamento do quadro da PGE-MA | Líder: Gabinete do Procurador-Geral e SGRH; Coexecutores: Procuradoria-Geral Adjunta (PGA), PGAAE | 90 dias |
 | **PGA** | `E5.O7.KR1` | Estruturar plano de nomeação escalonada dos servidores | Líder: Gabinete do Procurador-Geral e SGRH; Coexecutores: Procuradoria-Geral Adjunta (PGA), PGAAE | 180 dias |
 | **PGA** | `E5.O7.KR1` | Avaliar necessidade de contratação ou recomposição de apoio técnico especializado | Líder: Gabinete do Procurador-Geral e SGRH; Coexecutores: Procuradoria-Geral Adjunta (PGA), PGAAE | 150 dias |

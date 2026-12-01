@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Dr. José Carlos Pires
 - **Processo SEI:** `2026.11103.07192` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 19 ações distribuídas em 16 Metas (`E4.O1.KR1, E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1, E9.O3.KR1`)
-- **Atuação Intersetorial:** Líder em 5 ações | Coexecutor em 5 | Articulador em 0 | Demandada externamente em 37 ações
+- **Atuação Intersetorial:** Líder em 5 ações | Coexecutor em 5 | Articulador em 0 | Demandada externamente em 38 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Dupla conferência (D-5 / D-2), ficha estratégica de julgamentos, biblioteca de minutas padronizadas e prevenção de litígios com SSP/PMMA/PCMA/CBMMA.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -37,6 +37,7 @@
 
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
+| **PERJP** | `E5.O2.KR1` | Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo | Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ) | Semestral até 2030 (condicionado à decisão e dotação do Executivo) |
 | **PGAAE** | `E5.O3.KR2` | Apoiar a PGAAJ, PA e PT com dados gerenciais de litígios evitáveis nas 5 secretarias e articulação com procuradores setoriais | Líderes da Meta: Procuradorias Especializadas (PA, PCF, PJEFP, PPIMA, PSAU, PSP, PT); Apoio Indireto (Dados/Articulação): PGAAE | Trimestral até 2030 |
 | **PRI** | `E5.O2.KR1` | Instituir programa de redução de litigiosidade por composição e atuação preventiva | Coexecutores: Assessoria Jurídica; Procurador-Geral Adjunta para Assuntos Estratégicos (PGAAE); Procuradoria da Dívida Ativa; Procuradoria do Contencioso Fiscal; Procuradoria de Execuções e Requisições Judiciais de Pagamento; Procuradoria da Saúde; Procuradoria da Educação; Procuradoria da Segurança Pública; Procuradoria Trabalhista; Procuradoria do Patrimônio Imobiliário e Meio Ambiente; Procuradoria dos Juizados Especiais da Fazenda Pública; Procuradoria Judicial; Procuradoria de Brasília; Procuradoria Regional de Imperatriz; Procuradoria Regional de Timon; Subprocuradoria-Geral Adjunta; Procurador-Geral Adjunto para Assuntos Jurídicos (PGAAJ) | 90 dias |
 | **PRI** | `E5.O2.KR1` | Identificar os principais vetores de judicialização por secretaria e tema | Coexecutores: Assessoria Jurídica; Procurador-Geral Adjunta para Assuntos Estratégicos (PGAAE); Procuradoria da Dívida Ativa; Procuradoria do Contencioso Fiscal; Procuradoria de Execuções e Requisições Judiciais de Pagamento; Procuradoria da Saúde; Procuradoria da Educação; Procuradoria da Segurança Pública; Procuradoria Trabalhista; Procuradoria do Patrimônio Imobiliário e Meio Ambiente; Procuradoria dos Juizados Especiais da Fazenda Pública; Procuradoria Judicial; Procuradoria de Brasília; Procuradoria Regional de Imperatriz; Procuradoria Regional de Timon; Subprocuradoria-Geral Adjunta; Procurador-Geral Adjunto para Assuntos Jurídicos (PGAAJ) | 90 dias |

@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Dr. Francisco Beolândio
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 8 ações distribuídas em 6 Metas (`E5.O1.KR1, E5.O1.KR2, E5.O6.KR1, E7.O1.KR1, E8.O2.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 3 ações | Coexecutor em 3 | Articulador em 0 | Demandada externamente em 124 ações
+- **Atuação Intersetorial:** Líder em 3 ações | Coexecutor em 3 | Articulador em 0 | Demandada externamente em 125 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Coordenação de pautas de 2º grau, revezamento virtual de sustentações com Brasília, interlocução sobre admissibilidade recursal e envio de sustentações gravadas no YouTube à ASCOM (embutidos em E5.O1.KR2; sem relatório de transição).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -35,6 +35,7 @@
 | **CG** | `E8.O2.KR3` | Criar matriz de risco correcional e plano corretivo por unidade correcionada | Liderança: Corregedoria-Geral; Coexecutores: Chefias das Unidades Correcionadas, Subprocuradoria-Geral Adjunta | 150 dias |
 | **GAB** | `E5.O5.KR3` | Revisar e desregulamentar fluxos burocráticos de mero expediente entre Gabinete e Especializadas | Líder Institucional: PGAAE / INOVA; Execução Setorial / Apoio Operacional: Gabinete do Procurador-Geral do Estado (GAB) [Chefia de Gabinete e Subprocuradoria-Geral Adjunta] | 180 dias |
 | **GAB** | `E5.O7.KR2` | Adotar providências institucionais e atos executivos para nomeação e posse de Procuradores do Estado | Chefia de Gabinete, Conselho Superior e Subprocuradoria-Geral Adjunta | Conforme cronograma homologado até 2028 |
+| **NCIA** | `E5.O1.KR2` | Garantir atuação qualificada com memoriais, audiências e sustentações orais em ações prioritárias de improbidade | Líderes da Meta: Procuradoria-Geral Adjunta para Assuntos Jurídicos (PGAAJ) e Subprocuradoria-Geral Adjunta (SGA); Coexecutor Setorial: Núcleo de Combate à Improbidade Administrativa (NCIA) | Contínuo até 2030 |
 | **OUV** | `E8.O2.KR1` | Assegurar o tratamento e o encaminhamento tempestivo de denúncias para apuração competente | Líder (triagem, acolhimento e encaminhamento): Ouvidoria; Coexecutores: Corregedoria-Geral (condução e conclusão da apuração, em atribuição privativa), Subprocuradoria-Geral Adjunta | Fluxo permanente / Imediato |
 | **OUV** | `E8.O2.KR2` | Definir metodologia e matriz da Escala de Transparência Interna Adaptada à PGE-MA | Líder: Ouvidoria; Coexecutores: Subprocuradoria-Geral Adjunta, Corregedoria-Geral, Assessoria em TIC da PGAAE / INOVA (Suporte de Infraestrutura: SI) | 120 dias para metodologia e linha de base |
 | **OUV** | `E8.O2.KR2` | Realizar avaliação integral anual de transparência e monitoramento semestral de pendências | Líder: Ouvidoria; Coexecutores: Corregedoria-Geral, Subprocuradoria-Geral Adjunta | Avaliação anual com acompanhamento semestral |

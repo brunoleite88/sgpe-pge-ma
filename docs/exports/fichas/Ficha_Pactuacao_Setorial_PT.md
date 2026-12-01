@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Procurador(a)-Chefe da PT
 - **Processo SEI:** `2026.11103.07201` | **Status de Pactuação:** **Respondido no SEI**
 - **Total de Ações Pactuadas:** 36 ações distribuídas em 16 Metas (`E4.O1.KR1, E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1, E9.O3.KR1`)
-- **Atuação Intersetorial:** Líder em 13 ações | Coexecutor em 13 | Articulador em 0 | Demandada externamente em 40 ações
+- **Atuação Intersetorial:** Líder em 13 ações | Coexecutor em 13 | Articulador em 0 | Demandada externamente em 41 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Dupla checagem PJe-JT/TRT16 e Diretriz D-3 (E5.O6.KR1), sustentações TRT16 e Banco de Teses (E5.O1.KR2), precedentes vinculantes IRDR/IAC/TST (E5.O1.KR3), dossiês TST c/ PB (E5.O2.KR2), cartilha Tema 1.118/STF + Lei 14.133/2021 e Encontro Anual das Assessorias Jurídicas (E5.O3.KR2), Kit de Prompts IA (E7.O1.KR1).
 - **Registro de Ata / Notas da Reunião:** Manifestação PT recebida via Despacho nº 64/2026 (Planilha SEI 018790378). Plano enxuto conciliado e validado pela PGAAE em 26/11/2026 (36 ações em 16 KRs: 8 Líder + 8 Apoio/Fornecedor); Nota Técnica, minuta e PDF arquivados na subpasta da unidade.
 
@@ -56,6 +56,7 @@
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
 | **PERJP** | `E1.O1.KR2` | Instituir governança do GT-02 de saneamento de RPVs/precatórios e validar linha de base de bloqueios e duplicidades | Líderes da Meta: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), Núcleo de Cálculos (NC) e USF; Coexecutores: PGAAE, PT, PDA | 60 dias; revisão mensal até 2027 |
+| **PERJP** | `E5.O2.KR1` | Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo | Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ) | Semestral até 2030 (condicionado à decisão e dotação do Executivo) |
 | **PGAAE** | `E1.O1.KR2` | Apoiar a governança e linha de base do GT-02 de saneamento de RPVs, precatórios e bloqueios | Líder da Meta: PERJP; Coexecutores: PGAAE, NC, PDA, PT, USF | 90 dias; revisão mensal |
 | **PGAAE** | `E5.O3.KR2` | Apoiar a PGAAJ, PA e PT com dados gerenciais de litígios evitáveis nas 5 secretarias e articulação com procuradores setoriais | Líderes da Meta: Procuradorias Especializadas (PA, PCF, PJEFP, PPIMA, PSAU, PSP, PT); Apoio Indireto (Dados/Articulação): PGAAE | Trimestral até 2030 |
 | **PGAAE** | `E7.O1.KR1` | Apoiar a padronização digital do fluxo de acordos trabalhistas em alinhamento ao rito de autorização do Governador | Líder: PGAAE / INOVA; Coexecutores: PT, PGAAJ, GAB, PGA | 150 dias |

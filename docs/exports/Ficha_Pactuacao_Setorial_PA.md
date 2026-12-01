@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Procurador(a)-Chefe da PA
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Pendente (Prioritária)**
 - **Total de Ações Pactuadas:** 31 ações distribuídas em 15 Metas (`E4.O1.KR1, E5.O1.KR1, E5.O1.KR2, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1, E9.O3.KR1`)
-- **Atuação Intersetorial:** Líder em 13 ações | Coexecutor em 9 | Articulador em 0 | Demandada externamente em 11 ações
+- **Atuação Intersetorial:** Líder em 13 ações | Coexecutor em 9 | Articulador em 0 | Demandada externamente em 12 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Protocolo Prazo Zero Perdido (E5.O6.KR1), SLA consultivo qualificado (E4.O1.KR1), sustentações no TJMA em licitações/servidores (E5.O1.KR2), admissibilidade recursal (E5.O2.KR2) e modelos da Lei 14.133/21.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -49,6 +49,7 @@
 
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
+| **PERJP** | `E5.O2.KR1` | Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo | Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ) | Semestral até 2030 (condicionado à decisão e dotação do Executivo) |
 | **PGAAE** | `E5.O3.KR2` | Apoiar a PGAAJ, PA e PT com dados gerenciais de litígios evitáveis nas 5 secretarias e articulação com procuradores setoriais | Líderes da Meta: Procuradorias Especializadas (PA, PCF, PJEFP, PPIMA, PSAU, PSP, PT); Apoio Indireto (Dados/Articulação): PGAAE | Trimestral até 2030 |
 | **PRI** | `E5.O3.KR2` | Implantar reuniões trimestrais de prevenção com secretarias de maior litigiosidade | Líderes: Procuradorias Especializadas (PA, PCF, PJEFP, PPIMA, PSAU, PSP, PT); Coexecutor Regional: Procuradoria Regional de Imperatriz (PRI); Apoio de Dados: PGAAE | Trimestral |
 | **PRT** | `E5.O3.KR2` | Implantar reuniões trimestrais de prevenção com secretarias de maior litigiosidade | Líderes: Procuradorias Especializadas (PA, PCF, PJEFP, PPIMA, PSAU, PSP, PT); Coexecutor Regional: Procuradoria Regional de Timon (PRT); Apoio de Dados: PGAAE | Trimestral |

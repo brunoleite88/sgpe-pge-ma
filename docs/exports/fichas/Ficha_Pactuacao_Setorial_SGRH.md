@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Maria Luzia Anceles (Despacho nº 018120848)
 - **Processo SEI:** `2026.11103.07207` | **Status de Pactuação:** **Respondido no SEI**
 - **Total de Ações Pactuadas:** 53 ações distribuídas em 13 Metas (`E2.O2.KR2, E5.O5.KR3, E5.O7.KR1, E5.O7.KR2, E7.O3.KR1, E7.O3.KR3, E8.O1.KR2, E8.O1.KR3, E8.O2.KR1, E9.O1.KR1, E9.O1.KR2, E9.O1.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 49 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 84 ações
+- **Atuação Intersetorial:** Líder em 49 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 85 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Valorização e saúde mental (E9.O1.KR1), canal direto de avisos funcionais via WhatsApp para servidores descentralizados no Fórum José Sarney (demanda PJEFP), dimensionamento da força de trabalho (E9.O1.KR3) e apoio ao PAC (E9.O2.KR1).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -106,6 +106,7 @@
 | **PCF** | `E9.O2.KR1` | Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC) | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Mapeamento: Procuradoria do Contencioso Fiscal (PCF) | Ciclo Anual até 2029 |
 | **PDA** | `E9.O2.KR1` | Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC) | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Apoio: Procuradoria da Dívida Ativa (PDA) | Ciclo anual até 2029 |
 | **PEDU** | `E9.O2.KR1` | Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC) | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Mapeamento: Procuradoria da Educação (PEDU) | Ciclo Anual até 2029 |
+| **PERJP** | `E5.O7.KR1` | Subsidiar o dimensionamento da força de trabalho com diagnóstico do volume processual da PERJP e do gargalo do Núcleo de Cálculos (NC) | Líderes da Meta: Gabinete (GAB), SGRH e PGAAE; Coexecutor: PGA; Fornecedor de Insumo / Diagnóstico Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC) | 90 dias para diagnóstico inicial; revisão anual até 2028 (condicionado à autorização do Executivo) |
 | **PERJP** | `E9.O2.KR1` | Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC) | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Apoio: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) | Ciclo anual até 2029 |
 | **PGA** | `E5.O7.KR1` | Consolidar nota técnica de dimensionamento do quadro da PGE-MA | Líder: Gabinete do Procurador-Geral e SGRH; Coexecutores: Procuradoria-Geral Adjunta (PGA), PGAAE | 90 dias |
 | **PGA** | `E5.O7.KR1` | Estruturar plano de nomeação escalonada dos servidores | Líder: Gabinete do Procurador-Geral e SGRH; Coexecutores: Procuradoria-Geral Adjunta (PGA), PGAAE | 180 dias |

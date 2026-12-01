@@ -5,7 +5,7 @@
 - **Unidade:** PRI — Procuradoria Regional de Imperatriz
 - **Chefia / Interlocutor(a):** Procurador(a) Regional de Imperatriz
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Validação via SEI**
-- **Total de Ações Pactuadas:** 36 ações distribuídas em 13 Metas (`E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E9.O2.KR1, E9.O3.KR1`)
+- **Total de Ações Pactuadas:** 37 ações distribuídas em 14 Metas (`E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E7.O1.KR1, E9.O2.KR1, E9.O3.KR1`)
 - **Atuação Intersetorial:** Líder em 0 ações | Coexecutor em 27 | Articulador em 0 | Demandada externamente em 18 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Planilha customizada para as comarcas do polo de Imperatriz (superada versão genérica), cobrindo integralmente os 3 Ps, honorários e PAC/ESAP.
 
@@ -49,6 +49,7 @@
 | 34 | `E6.O1.KR2` | Outros Eixos / Governança | Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com decisões judiciais favoráveis | Instituir rotina setorial quinzenal de envio de relatórios e cópias de sentenças, acórdãos e tutelas de urgência de alta relevância à ASCOM, viabilizando a divulgação institucional e transparência da atuação da PGE-MA. | Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria Regional de Imperatriz (PRI) | Fluxo Quinzenal / Contínuo |
 | 35 | `E9.O2.KR1` | Outros Eixos / Governança | Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC) | Mapear anualmente as demandas prioritárias de qualificação técnica da equipe (com foco em atuação contenciosa regionalizada, processo civil da Fazenda Pública, execução fiscal, Direito do Trabalho público e sustentação oral), encaminhar sugestões de cursos e oficinas práticas à ESAP e ao SGRH para composição do Plano Anual de Capacitação (PAC) e viabilizar a participação ativa de ao menos 40% dos integrantes do setor, bem como trilhas de Direito Digital, Inteligência Artificial generativa e ferramentas de automação da ESAP. | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Mapeamento: Procuradoria Regional de Imperatriz (PRI) | Ciclo Anual até 2029 |
 | 36 | `E9.O3.KR1` | Outros Eixos / Governança | Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução | Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Imperatriz, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE. | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Regional de Imperatriz (PRI) | Contínuo até 2029 |
+| 37 | `E7.O1.KR1` | 3º P: Padronização e Prevenção | Estruturar banco setorial de peças e pareceres padronizados assistidos por IA no SPA | Fornecer modelos recorrentes de petições, contestações e manifestações da Regional de Imperatriz para padronização e automação no Assistente de Petição / MINUTIA conduzido pela PGAAE / INOVA. | Líder da Meta: Assessoria em TIC da PGAAE / INOVA (Suporte: SI); Apoio / Usuário Piloto: Procuradoria Regional de Imperatriz (PRI); Apoio Pedagógico: ESAP | 180 dias; consolidação até 2028 |
 
 ## 3. Compromissos Cruzados (Ações de Outras Unidades que Demandam PRI)
 
@@ -78,7 +79,7 @@
 ```text
 À Chefia da Procuradoria Regional de Imperatriz (PRI),
 
-No âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Procurador(a) Regional de Imperatriz), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_PRI.xlsx, contemplando 36 ações estratégicas vinculadas aos resultados-chave E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E9.O2.KR1, E9.O3.KR1).
+No âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Procurador(a) Regional de Imperatriz), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_PRI.xlsx, contemplando 37 ações estratégicas vinculadas aos resultados-chave E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O3.KR1, E5.O3.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E6.O1.KR2, E7.O1.KR1, E9.O2.KR1, E9.O3.KR1).
 
 Destaques técnicos consolidados: Planilha customizada para as comarcas do polo de Imperatriz (superada versão genérica), cobrindo integralmente os 3 Ps, honorários e PAC/ESAP.
 
