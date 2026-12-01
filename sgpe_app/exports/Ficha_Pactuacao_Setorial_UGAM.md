@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Chefia de UGAM
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 13 ações distribuídas em 8 Metas (`E2.O1.KR1, E2.O1.KR2, E2.O2.KR2, E2.O2.KR3, E3.O1.KR2, E5.O5.KR1, E5.O7.KR1, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 10 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 41 ações
+- **Atuação Intersetorial:** Líder em 10 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 42 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Coordenação executiva dos serviços administrativos de apoio, almoxarifado, patrimônio e compras (Eixo 2), apoio ao dimensionamento funcional para concursos (E5.O7.KR1) e sustentabilidade predial (Eixo 8).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -37,6 +37,7 @@
 | **CSL** | `E2.O2.KR1` | Mapeamento Ativo de Necessidades e Diálogo Contínuo com Unidades Demandantes | Liderança: CSL; Coexecutores: UGAM, Unidades Demandantes | 180 dias; periodicidade continuada |
 | **ESAP** | `E3.O1.KR2` | Planejar e executar tempestivamente a programação orçamentária anual de cursos, pesquisas e eventos da ESAP | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: Escola Superior da Advocacia Pública (ESAP), PGA, PGAAE | Anual (cronograma até o 1º trimestre; execução até o 3º trimestre até 2030) |
 | **PDA** | `E1.O3.KR1` | Estruturar canal oficial de atendimento custeado pela PGE-MA (aparelho, linha telefônica e conectividade) | Líder: Procuradoria da Dívida Ativa (PDA); Provimento Material: PGA, UGAM; Apoio: Ouvidoria (OUV) | Imediato; contínuo até 2030 |
+| **PGA** | `E2.O1.KR2` | Criar painel de disponibilidade, incidentes e modernização tecnológica | Líderes: PGA, Supervisão de Informática (SI) e UGAM; Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA | 150 dias |
 | **PGA** | `E7.O4.KR1` | Supervisionar a governança institucional e a alocação orçamentária do Plano Diretor de TIC (PDTIC) | Líder: Procurador-Geral Adjunto; Apoio Técnico de Infraestrutura: Supervisão de Informática (SI) / UGAM | Até 2030 |
 | **PGAAE** | `E2.O1.KR2` | Consolidar inventário de obsolescência tecnológica e elaborar plano plurianual de renovação do parque de TI | Líderes da Meta: PGA, SI e UGAM; Coexecutor: PGAAE, SMP | 120 dias; revisão anual até 2028 |
 | **PGAAE** | `E2.O1.KR2` | Conduzir contratação de renovação tecnológica prevista no PROFISCO III e manter painel de ativos substituídos | Líderes da Meta: PGA, SI e UGAM; Coexecutor: PGAAE / INOVA, CSL | Cronograma PROFISCO III até 2028 |
