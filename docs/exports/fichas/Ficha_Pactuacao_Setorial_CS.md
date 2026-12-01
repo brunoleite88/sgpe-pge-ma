@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Chefia de CS
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 6 ações distribuídas em 6 Metas (`E5.O5.KR3, E8.O1.KR1, E8.O1.KR2, E8.O1.KR3, E9.O2.KR1, E9.O3.KR1`)
-- **Atuação Intersetorial:** Líder em 1 ações | Coexecutor em 3 | Articulador em 0 | Demandada externamente em 39 ações
+- **Atuação Intersetorial:** Líder em 1 ações | Coexecutor em 3 | Articulador em 0 | Demandada externamente em 38 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Deliberação e regulamentação da arrecadação e destinação de honorários sucumbenciais (E9.O3.KR1 - liderança exclusiva), apreciação de normas de equidade e promoção na carreira (E8.O1.KR2/KR3), pauta 100% eletrônica e sustentabilidade (E8.O1.KR1).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -38,9 +38,8 @@
 | **CG** | `E8.O2.KR1` | Elaborar e aprovar o Regimento Interno Único da Corregedoria-Geral (Entrega Estruturante) | Coexecutores: Corregedoria-Geral e Subprocuradoria-Geral Adjunta; Aprovação: Conselho Superior da PGE | 180 dias |
 | **GAB** | `E5.O7.KR2` | Adotar providências institucionais e atos executivos para nomeação e posse de Procuradores do Estado | Chefia de Gabinete, Conselho Superior e Subprocuradoria-Geral Adjunta | Conforme cronograma homologado até 2028 |
 | **NIRF** | `E9.O3.KR1` | Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Núcleo de Inteligência e Recuperação Fiscal (NIRF) (NIRF) | Contínuo até 2029 |
-| **PA** | `E9.O3.KR1` | Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA) | Contínuo até 2029 |
-| **PCF** | `E9.O3.KR1` | Estruturar rotina de execução sistemática de honorários sucumbenciais em ações fiscais julgadas improcedentes | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria do Contencioso Fiscal (PCF) | Até 2027; rotina contínua |
-| **PCF** | `E9.O3.KR1` | Assegurar a inclusão de honorários de sucumbência nas composições e transações judiciais fiscais | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria do Contencioso Fiscal (PCF) | Contínuo até 2029 |
+| **PA** | `E9.O3.KR1` | Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA) | Contínuo até 2029 |
+| **PCF** | `E9.O3.KR1` | Assegurar a fixação, execução e inclusão de honorários sucumbenciais em ações e transações judiciais fiscais | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria do Contencioso Fiscal (PCF) | Contínuo até 2029 |
 | **PDA** | `E9.O3.KR1` | Incluir os honorários de sucumbência nos acordos de transação tributária e rotinas de execução dos créditos da unidade | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria da Dívida Ativa (PDA) | Contínuo até 2029 |
 | **PEDU** | `E9.O3.KR1` | Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução | Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria da Educação (PEDU) | Contínuo até 2029 |
 | **PERJP** | `E9.O3.KR1` | Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA | Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) | 120 dias para otimização dos dados; acompanhamento contínuo até 2029 |

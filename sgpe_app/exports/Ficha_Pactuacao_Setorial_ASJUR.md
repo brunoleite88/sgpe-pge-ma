@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Dr. Victor Paiva (Memorando nº 38/2026)
 - **Processo SEI:** `2025.11103.05165 / 2026.11103.07181` | **Status de Pactuação:** **Respondido no SEI**
 - **Total de Ações Pactuadas:** 11 ações distribuídas em 8 Metas (`E4.O1.KR1, E5.O3.KR1, E5.O4.KR1, E5.O4.KR2, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 7 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 61 ações
+- **Atuação Intersetorial:** Líder em 7 ações | Coexecutor em 0 | Articulador em 0 | Demandada externamente em 62 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Tempestividade consultiva qualificada por complexidade (E4.O1.KR1), análise técnico-jurídica formal de PLs e minutas de decretos (E5.O4.KR1/KR2) e repositório de minutas-padrão (E7.O1.KR1).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -31,11 +31,12 @@
 | :---: | :---: | :--- | :--- | :--- |
 | **ESAP** | `E3.O1.KR1` | Apoiar a captação de recursos acadêmicos e o estudo de caracterização da ESAP/INOVA como ICT | Líder da Meta: Procuradoria-Geral Adjunta de Relacionamento Institucional (PGARI); Coexecutores: Escola Superior da Advocacia Pública (ESAP), PGAAE / INOVA, ASJUR, PGA | 180 dias para estudo ICT; ciclo anual até 2029 |
 | **ESAP** | `E9.O2.KR1` | Estruturar trilhas formativas por perfil funcional vinculadas aos gargalos estratégicos e celeridade consultiva | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Coexecutores: PGAAJ, PB, ASJUR, Unidades Setoriais | 120 dias; oferta contínua até 2029 |
-| **PA** | `E4.O1.KR1` | Implementar o ato normativo de prazos regulamentares para resposta a consultas das secretarias e adequar fluxos setoriais | Líder: Procuradoria Administrativa; Coexecutores: PGAAJ, Assessoria Jurídica | 60 dias |
-| **PA** | `E4.O1.KR1` | Criar protocolo de resposta padronizada para consultas recorrentes de licitações, contratos e servidores | Líder: Procuradoria Administrativa; Coexecutores: Assessoria Jurídica, PGAAJ | 120 dias |
-| **PA** | `E4.O1.KR1` | Firmar entendimentos institucionais sobre matérias repetitivas com a Consultoria | Líder: Procuradoria Administrativa; Coexecutores: Assessoria Jurídica, PGAAJ | 180 dias |
-| **PA** | `E5.O2.KR1` | Elaborar cartilhas orientativas e pareceres referenciais sobre temas recorrentes de servidores e licitações | Líder: Procuradoria Administrativa; Coexecutores: Assessoria Jurídica, ESAP | Trimestral |
-| **PA** | `E5.O3.KR1` | Instituir rotina de pareceres preventivos temáticos e minutas-padrão de editais e contratos | Líder: Procuradoria Administrativa; Coexecutores: Assessoria Jurídica, PGAAJ | 120 dias e rotina contínua |
+| **PA** | `E4.O1.KR1` | Adequar o fluxo interno de triagem e tramitação de consultas das secretarias aos prazos regulamentares da PGE | Líderes da Meta: Procuradoria Administrativa (PA), PGAAJ e ASJUR | 60 dias; revisão anual até 2030 |
+| **PA** | `E4.O1.KR1` | Consolidar pareceres referenciais, notas orientativas e entendimentos uniformes para consultas recorrentes | Líderes da Meta: Procuradoria Administrativa (PA), ASJUR e PGAAJ | 180 dias; atualização semestral até 2030 |
+| **PA** | `E5.O2.KR1` | Mapear vetores de judicialização em pessoal e contratações e editar cartilhas e pareceres referenciais preventivos | Líderes da Meta: Procuradoria Administrativa (PA) e PGAAJ; Coexecutores: ASJUR, ESAP (Parceiro externo: SEGEP) | 90 dias para mapeamento; atualização trimestral até 2030 |
+| **PA** | `E5.O3.KR1` | Instituir programa de advocacia preventiva em contratações públicas estruturantes, concessões e PPPs | Líderes da Meta: Procuradoria Administrativa (PA) e ASJUR; Coexecutores: PGAAJ, PGAAE | 90 dias; atuação contínua até 2030 |
+| **PA** | `E5.O3.KR1` | Padronizar minutas-padrão da Lei 14.133/2021, enunciados e checklists obrigatórios de conformidade em compras | Líderes da Meta: Procuradoria Administrativa (PA) e ASJUR; Coexecutores: PGAAJ, PGAAE, CSL | 120 dias; revisão contínua até 2030 |
+| **PA** | `E7.O3.KR1` | Propor projeto piloto de Banco Inteligente de Pareceres Referenciais e Minutas Padronizadas ao INOVA-PGE | Líder da Meta: PGAAE / Laboratório INOVA (Suporte: SI); Apoio / Usuário Piloto: Procuradoria Administrativa (PA), ASJUR | Submissão até 2027; execução até 2030 |
 | **PEDU** | `E5.O3.KR1` | Criar orientações internas de conformidade para temas recorrentes | Líderes: Procuradorias Especializadas e ASJUR; Coexecutor Setorial: Procuradoria da Educação (PEDU) | 1ª nota até 30/06/2027; mínimo de 2 por semestre |
 | **PEDU** | `E5.O3.KR1` | Padronizar as peças de defesa da Procuradoria da Educação | Líderes: Procuradorias Especializadas e ASJUR; Coexecutor Setorial: Procuradoria da Educação (PEDU) | Teses de massa até 30/06/2027; revisão semestral |
 | **PGA** | `E7.O1.KR1` | Instituir programa de implantação de IA aplicada à atuação jurídica | Líder da Meta: Assessoria em TIC da PGAAE / INOVA (Suporte: SI); Coexecutor: Procuradoria-Geral Adjunta para Assuntos Administrativos (PGA) [Coexecutores: Procurador-Geral Adjunta para Assuntos Estratégicos (PGAAE); Assessoria Jurídica; Procurador-Geral Adjunto; Escola Superior da Advocacia Pública (ESAP)] | 60 dias |

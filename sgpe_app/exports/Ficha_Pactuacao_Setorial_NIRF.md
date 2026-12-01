@@ -44,8 +44,8 @@
 
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
-| **PCF** | `E1.O4.KR1` | Instaurar incidentes de desconsideração da personalidade jurídica (IDPJ) e medidas cautelares em litígios fiscais | Líder: Procuradoria do Contencioso Fiscal; Coexecutores: NIRF, SEFAZ | Até 2027 |
-| **PCF** | `E1.O4.KR1` | Apurar simulações fiscais e planejamentos tributários abusivos em ações declaratórias e anulatórias | Líder: Procuradoria do Contencioso Fiscal; Coexecutores: NIRF, SEFAZ | Contínuo até 2027 |
+| **PCF** | `E1.O4.KR1` | Instaurar incidentes de desconsideração da personalidade jurídica (IDPJ) e medidas cautelares em fraudes fiscais | Líder: Procuradoria do Contencioso Fiscal (PCF); Coexecutores: NIRF (Parceiro externo: SEFAZ) | Contínuo até 2027 |
+| **PCF** | `E1.O4.KR1` | Apurar simulações fiscais e planejamentos tributários abusivos em cooperação probatória direta com a SEFAZ | Líder: Procuradoria do Contencioso Fiscal (PCF); Coexecutores: NIRF (Parceiro externo: SEFAZ) | 120 dias para fluxo; contínuo até 2027 |
 | **PDA** | `E1.O1.KR1` | Integrar recuperação de créditos a litígios de execução fiscal e depósitos judiciais | Líderes da Meta: Procuradoria da Dívida Ativa (PDA) e Procuradoria do Contencioso Fiscal (PCF); Coexecutores: Núcleo de Cálculos (NC), NIRF, PGAAE | 180 dias para carteira priorizada; revisão trimestral |
 | **PDA** | `E1.O2.KR1` | Instituir programa integrado de recuperação fiscal com a SEFAZ | Líder Institucional: Procuradoria da Dívida Ativa (PDA); Coexecutor Técnico / Inteligência Fiscal: NIRF, SEFAZ | 45 dias |
 | **PDA** | `E1.O2.KR1` | Consolidar linha de base arrecadatória (2023–2025) e metas setoriais | Líder Institucional: Procuradoria da Dívida Ativa (PDA); Coexecutor Técnico / Inteligência Fiscal: NIRF | 60 dias |
