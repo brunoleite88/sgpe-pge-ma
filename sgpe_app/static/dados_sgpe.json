@@ -1,10 +1,10 @@
 {
   "overview": {
     "total_unidades": 41,
-    "total_acoes": 866,
+    "total_acoes": 867,
     "total_krs": 51,
-    "qtd_reunioes_pendentes": 4,
-    "qtd_reunioes_realizadas": 26,
+    "qtd_reunioes_pendentes": 3,
+    "qtd_reunioes_realizadas": 27,
     "qtd_respondidos_sei": 9,
     "reunioes_pendentes": [
       {
@@ -21,7 +21,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PA (PROCURADORIA ADMINISTRATIVA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 21,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PCF",
@@ -53,22 +53,6 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PDA (PROCURADORIA DA DÍVIDA ATIVA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Incorporando inteligência fiscal do NIRF - SEI 2026.11103.07215)",
         "total_acoes": 43,
-        "ultima_atualizacao": "2026-12-01 10:18"
-      },
-      {
-        "sigla": "PERJP",
-        "nome": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "pasta": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "tipo": "Procuradoria Especializada",
-        "bloco_3ps": "Bloco B (Reunião Pendente)",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
-        "processo_sei": "Verificar SEI",
-        "responsavel": "Procurador(a)-Chefe da PERJP",
-        "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
-        "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PERJP (PROCURADORIA DE EXECUÇÕES E REQUISIÇÕES JUDICIAIS DE PAGAMENTO)",
-        "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
-        "total_acoes": 25,
         "ultima_atualizacao": "2026-12-01 10:18"
       }
     ],
@@ -214,8 +198,8 @@
         "notas_reuniao": "",
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – NC (NÚCLEO DE CÁLCULOS)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
-        "total_acoes": 10,
-        "ultima_atualizacao": "2026-12-01 10:18"
+        "total_acoes": 11,
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "NCIA",
@@ -247,7 +231,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – NIRF",
         "titulo_planilha_2": "[UNIDADE DISPENSADA DE PLANILHA AUTÔNOMA – CONSOLIDADA NA PLANILHA DA PDA (DESPACHO Nº 50/2026 - SEI 2026.11103.07215)]",
         "total_acoes": 26,
-        "ultima_atualizacao": "2026-12-01 10:18"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "OUV",
@@ -279,7 +263,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PA (PROCURADORIA ADMINISTRATIVA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 21,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PB",
@@ -343,7 +327,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PEDU (PROCURADORIA DA EDUCAÇÃO)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 23,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PERJP",
@@ -351,15 +335,15 @@
         "pasta": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
         "tipo": "Procuradoria Especializada",
         "bloco_3ps": "Bloco B (Reunião Pendente)",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PERJP (PROCURADORIA DE EXECUÇÕES E REQUISIÇÕES JUDICIAIS DE PAGAMENTO)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 25,
-        "ultima_atualizacao": "2026-12-01 10:18"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PGA",
@@ -439,7 +423,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PJ (PROCURADORIA JUDICIAL)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 15,
-        "ultima_atualizacao": "2026-11-30 13:35"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PJEFP",
@@ -471,7 +455,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PPIMA (PROCURADORIA DO PATRIMÔNIO IMOBILIÁRIO E MEIO AMBIENTE)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 25,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PRI",
@@ -487,7 +471,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PRI (PROCURADORIA REGIONAL DE IMPERATRIZ)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 37,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PRT",
@@ -503,7 +487,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PRT (PROCURADORIA REGIONAL DE TIMON)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 37,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PSAU",
@@ -535,7 +519,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PSP (PROCURADORIA DA SEGURANÇA PÚBLICA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 19,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PT",
@@ -551,7 +535,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PT (PROCURADORIA TRABALHISTA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 36,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "SCC",
@@ -764,7 +748,7 @@
       {
         "eixo_cod": "E6",
         "eixo": "Eixo Estratégico 6 – Fortalecimento da Imagem Institucional e Transparência",
-        "qtd_acoes": 38,
+        "qtd_acoes": 39,
         "qtd_krs": 3
       },
       {
@@ -1056,8 +1040,8 @@
         "kr_texto_completo": "[E6.O1.KR2] KR2: Alcançar crescimento progressivo do alcance médio mensal nas redes sociais da PGE até 2029",
         "eixo": "Eixo Estratégico 6 – Fortalecimento da Imagem Institucional e Transparência",
         "objetivo": "O1: Fortalecer a imagem e o reconhecimento da PGE como referência de excelência",
-        "qtd_acoes": 20,
-        "qtd_unidades": 18
+        "qtd_acoes": 21,
+        "qtd_unidades": 19
       },
       {
         "kr_codigo": "E6.O2.KR1",
@@ -3270,6 +3254,25 @@
       "status_reuniao": "Reunião Realizada"
     },
     {
+      "id": 13884,
+      "sigla_unidade": "NC",
+      "ordem": 11,
+      "eixo": "Eixo Estratégico 6 – Fortalecimento da Imagem Institucional e Transparência",
+      "objetivo": "O1: Fortalecer a imagem e o reconhecimento da PGE como referência de excelência",
+      "kr_codigo": "E6.O1.KR2",
+      "kr_texto_completo": "[E6.O1.KR2] KR2: Alcançar crescimento progressivo do alcance médio mensal nas redes sociais da PGE até 2029",
+      "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+      "subacao": "Apurar e validar trimestralmente, em conjunto com a Procuradoria de Execuções (PERJP), os valores de economia gerada em impugnações de cálculos (art. 535 CPC) e saneamento de RPVs/precatórios para alimentação institucional da ASCOM (GT-07).",
+      "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+      "prazo": "Trimestral até 2029",
+      "pilar_3ps": "Outros Eixos / Governança",
+      "papel_unidade": "Fornecedor de Insumo / Apoio",
+      "unidades_parceiras": "ASCOM,PERJP",
+      "status_execucao": "Planejado (2027–2030)",
+      "nome_unidade": "Núcleo de Cálculos",
+      "status_reuniao": "Reunião Realizada"
+    },
+    {
       "id": 12735,
       "sigla_unidade": "NCIA",
       "ordem": 1,
@@ -3886,7 +3889,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em operações de recuperação de ativos, execuções fiscais de grandes devedores e transações tributárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em operações de recuperação de ativos, execuções fiscais de grandes devedores e transações tributárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Núcleo de Inteligência e Recuperação Fiscal (NIRF) (NIRF)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -4550,13 +4553,13 @@
       "objetivo": "O3: Ampliar a arrecadação de honorários sucumbenciais",
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
-      "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (art. 85, § 11, CPC) em ações ordinárias e mandados de segurança, encaminhando tempestivamente dados/certidões após trânsito em julgado para cobrança em favor do FUNPGE.",
-      "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA)",
+      "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (art. 85, § 11, CPC) nas causas da PA e conduzir a execução judicial dos honorários sucumbenciais transitados em julgado encaminhados pelas Especializadas (inclusive PERJP), ressalvados os casos sob suspensão de exigibilidade por justiça gratuita.",
+      "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Fornecedor de Insumo / Apoio",
-      "unidades_parceiras": "CS",
+      "unidades_parceiras": "CS,PERJP,PGAAE",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria Administrativa",
       "status_reuniao": "Reunião Pendente (Prioritária)"
@@ -6527,7 +6530,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em demandas judiciais da área educacional com sucumbência favorável ao Estado, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em demandas judiciais da área educacional com sucumbência favorável ao Estado, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria da Educação (PEDU)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -6554,7 +6557,7 @@
       "unidades_parceiras": "NC,PDA,PGAAE,PT,USF",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13809,
@@ -6573,7 +6576,7 @@
       "unidades_parceiras": "NC,PGAAE,USF",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13810,
@@ -6592,7 +6595,7 @@
       "unidades_parceiras": "GAB,NC,PGA,PGAAE,USF",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13811,
@@ -6611,7 +6614,7 @@
       "unidades_parceiras": "NC,PGAAE,SI,USF",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13812,
@@ -6630,7 +6633,7 @@
       "unidades_parceiras": "NC,PGAAE,USF",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13813,
@@ -6649,7 +6652,7 @@
       "unidades_parceiras": "CG,NC,USF",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13814,
@@ -6668,7 +6671,7 @@
       "unidades_parceiras": "NC,PGAAE,PGAAJ,SGA",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13815,
@@ -6687,7 +6690,7 @@
       "unidades_parceiras": "PGAAE,PGAAJ,SGA",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13816,
@@ -6706,7 +6709,7 @@
       "unidades_parceiras": "NC,PGAAJ,SGA",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13817,
@@ -6725,7 +6728,7 @@
       "unidades_parceiras": "PGAAJ,SGA",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13818,
@@ -6744,7 +6747,7 @@
       "unidades_parceiras": "NC,PGAAJ",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13819,
@@ -6763,7 +6766,7 @@
       "unidades_parceiras": "GAB,PA,PCF,PGAAJ,PGARI,PJ,PPIMA,PSP,PT",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13820,
@@ -6782,7 +6785,7 @@
       "unidades_parceiras": "PB,PGAAJ",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13821,
@@ -6801,7 +6804,7 @@
       "unidades_parceiras": "NC,PGAAE,SI",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13822,
@@ -6820,7 +6823,7 @@
       "unidades_parceiras": "PGAAE,SDD,SI",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13823,
@@ -6839,7 +6842,7 @@
       "unidades_parceiras": "PGAAE",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13824,
@@ -6858,7 +6861,7 @@
       "unidades_parceiras": "CG,NC,SDD",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13825,
@@ -6877,7 +6880,7 @@
       "unidades_parceiras": "CG,SDD",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13826,
@@ -6896,7 +6899,7 @@
       "unidades_parceiras": "CG,PGAAE,SI",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13827,
@@ -6915,7 +6918,7 @@
       "unidades_parceiras": "GAB,NC,PGA,PGAAE,SGRH",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13828,
@@ -6926,15 +6929,15 @@
       "kr_codigo": "E6.O1.KR2",
       "kr_texto_completo": "[E6.O1.KR2] KR2: Alcançar crescimento progressivo do alcance médio mensal nas redes sociais da PGE até 2029",
       "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
-      "subacao": "Instituir rotina quinzenal de envio à ASCOM de resultados de economia obtida em impugnações de cálculos (art. 535 CPC), deságios em acordos de precatórios e prevenção de sequestros judiciais (GT-07).",
-      "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
-      "prazo": "Fluxo quinzenal / contínuo até 2029",
+      "subacao": "Instituir rotina trimestral de envio à ASCOM de relatórios consolidados de economia obtida em impugnações de cálculos (art. 535 CPC), deságios em acordos de precatórios e prevenção de sequestros judiciais, mediante apuração numérica conjunta com o Núcleo de Cálculos / Contadoria (NC) (GT-07).",
+      "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)",
+      "prazo": "Trimestral até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Fornecedor de Insumo / Apoio",
-      "unidades_parceiras": "ASCOM",
+      "unidades_parceiras": "ASCOM,NC",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13829,
@@ -6953,7 +6956,7 @@
       "unidades_parceiras": "ESAP,PGAAE,SI",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13830,
@@ -6972,7 +6975,7 @@
       "unidades_parceiras": "NC,PGAAE,SI",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13831,
@@ -6991,7 +6994,7 @@
       "unidades_parceiras": "ESAP,SGRH",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 13832,
@@ -7002,15 +7005,15 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
-      "subacao": "Aprimorar, em conjunto com a PGAAE / INOVA e o Conselho Superior (CS), a consolidação gerencial e a rastreabilidade dos registros de condenações em honorários a favor da PGE já operados no fluxo automático e por sinalização manual dos procuradores no SPA, eliminando retrabalho operacional.",
-      "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+      "subacao": "Aprimorar, em conjunto com a PGAAE / INOVA, o Conselho Superior (CS) e a Procuradoria Administrativa (PA), a consolidação gerencial e a rastreabilidade dos registros de condenações em honorários a favor da PGE já operados no fluxo automático e por sinalização manual dos procuradores no SPA (ressalvada a suspensão de exigibilidade por justiça gratuita), encaminhando dados qualificados à PA para execução sem retrabalho operacional.",
+      "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
       "prazo": "120 dias para otimização dos dados; acompanhamento contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Fornecedor de Insumo / Apoio",
-      "unidades_parceiras": "CS,PGAAE",
+      "unidades_parceiras": "CS,PA,PGAAE",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "status_reuniao": "Reunião Pendente (Prioritária)"
+      "status_reuniao": "Reunião Realizada"
     },
     {
       "id": 12974,
@@ -11030,7 +11033,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações cíveis e fazendárias ordinárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações cíveis e fazendárias ordinárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Judicial (PJ)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -11752,7 +11755,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações possessórias, dominiais, desapropriações e ambientais, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações possessórias, dominiais, desapropriações e ambientais, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria do Patrimônio Imobiliário e Meio Ambiente (PPIMA)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -12436,7 +12439,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Imperatriz, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Imperatriz, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Regional de Imperatriz (PRI)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -13139,7 +13142,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Timon, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Timon, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Regional de Timon (PRT)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -13804,7 +13807,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações ordinárias e anulatórias da área de segurança pública, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações ordinárias e anulatórias da área de segurança pública, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria da Segurança Pública (PSP)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -14488,7 +14491,7 @@
       "kr_codigo": "E9.O3.KR1",
       "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
       "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em reclamações trabalhistas julgadas improcedentes e ações rescisórias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+      "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em reclamações trabalhistas julgadas improcedentes e ações rescisórias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
       "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Trabalhista (PT)",
       "prazo": "Contínuo até 2029",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -20822,7 +20825,7 @@
       "sigla": "PERJP",
       "nome": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
       "bloco_3ps": "Bloco B (Reunião Pendente)",
-      "status_reuniao": "Reunião Pendente (Prioritária)",
+      "status_reuniao": "Reunião Realizada",
       "responsavel": "Procurador(a)-Chefe da PERJP",
       "processo_sei": "Verificar SEI",
       "total_acoes": 25,
@@ -22586,7 +22589,7 @@
         "nome": "Núcleo de Cálculos",
         "tipo": "Núcleo Técnico Contábil",
         "status_reuniao": "Reunião Realizada",
-        "total_acoes": 10
+        "total_acoes": 11
       },
       {
         "sigla": "NCIA",
@@ -22648,7 +22651,7 @@
         "sigla": "PERJP",
         "nome": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
         "tipo": "Procuradoria Especializada",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "total_acoes": 25
       },
       {
@@ -23100,6 +23103,29 @@
         ]
       },
       {
+        "from": "NC",
+        "to": "PERJP",
+        "weight": 22,
+        "krs": [
+          "E1.O1.KR2",
+          "E5.O1.KR1",
+          "E5.O1.KR2",
+          "E5.O1.KR3",
+          "E5.O5.KR1",
+          "E5.O6.KR1",
+          "E5.O7.KR1",
+          "E6.O1.KR2",
+          "E7.O3.KR1"
+        ],
+        "exemplos": [
+          "[NC -> PERJP | E1.O1.KR2] Instituir governança formal do programa de saneamento de RPV e precatórios",
+          "[NC -> PERJP | E1.O1.KR2] Coletar e validar a linha de base de bloqueios e duplicidades",
+          "[NC -> PERJP | E1.O1.KR2] Redesenhar o fluxo de revisão e validação de RPV",
+          "[NC -> PERJP | E1.O1.KR2] Implantar protocolo obrigatório de conferência pré-pagamento",
+          "[NC -> PERJP | E1.O1.KR2] Desenvolver e implantar sistema de controle de precatórios, RPVs e depósitos judiciais"
+        ]
+      },
+      {
         "from": "PGA",
         "to": "PGARI",
         "weight": 22,
@@ -23136,28 +23162,6 @@
           "[PT -> PGAAJ | E4.O1.KR1] Monitorar mensalmente a taxa de consultas respondidas no prazo",
           "[PT -> PGAAJ | E5.O1.KR1] Definir critérios de processo estratégico e cadastrar 100% do acervo prioritário no Monitor PGE",
           "[PT -> PGAAJ | E5.O1.KR1] Catalogar processos com risco de penhora ou bloqueio de recursos públicos via SISBAJUD em articulação com o GT-02"
-        ]
-      },
-      {
-        "from": "NC",
-        "to": "PERJP",
-        "weight": 20,
-        "krs": [
-          "E1.O1.KR2",
-          "E5.O1.KR1",
-          "E5.O1.KR2",
-          "E5.O1.KR3",
-          "E5.O5.KR1",
-          "E5.O6.KR1",
-          "E5.O7.KR1",
-          "E7.O3.KR1"
-        ],
-        "exemplos": [
-          "[NC -> PERJP | E1.O1.KR2] Instituir governança formal do programa de saneamento de RPV e precatórios",
-          "[NC -> PERJP | E1.O1.KR2] Coletar e validar a linha de base de bloqueios e duplicidades",
-          "[NC -> PERJP | E1.O1.KR2] Redesenhar o fluxo de revisão e validação de RPV",
-          "[NC -> PERJP | E1.O1.KR2] Implantar protocolo obrigatório de conferência pré-pagamento",
-          "[NC -> PERJP | E1.O1.KR2] Desenvolver e implantar sistema de controle de precatórios, RPVs e depósitos judiciais"
         ]
       },
       {
@@ -24065,6 +24069,29 @@
         ]
       },
       {
+        "from": "PA",
+        "to": "PGAAE",
+        "weight": 11,
+        "krs": [
+          "E4.O1.KR1",
+          "E5.O1.KR1",
+          "E5.O3.KR1",
+          "E5.O3.KR2",
+          "E5.O5.KR1",
+          "E5.O5.KR3",
+          "E7.O1.KR1",
+          "E7.O3.KR1",
+          "E9.O3.KR1"
+        ],
+        "exemplos": [
+          "[PGAAE -> PA | E5.O3.KR2] Apoiar a PGAAJ, PA e PT com dados gerenciais de litígios evitáveis nas 5 secretarias e articulação com procuradores setoriais",
+          "[PA -> PGAAE | E4.O1.KR1] Monitorar mensalmente o índice de cumprimento do prazo regulamentar (SLA 90%) em painel gerencial",
+          "[PA -> PGAAE | E5.O1.KR1] Mapear a carteira de processos estratégicos da PA e manter atualização contínua no Monitor PGE",
+          "[PA -> PGAAE | E5.O3.KR1] Instituir programa de advocacia preventiva em contratações públicas estruturantes, concessões e PPPs",
+          "[PA -> PGAAE | E5.O3.KR1] Padronizar minutas-padrão da Lei 14.133/2021, enunciados e checklists obrigatórios de conformidade em compras"
+        ]
+      },
+      {
         "from": "PGAAE",
         "to": "PGARI",
         "weight": 10,
@@ -24186,28 +24213,6 @@
           "[PDA -> SI | E1.O2.KR2] Implantar rotinas de higienização cadastral e relatório semestral de saneamento fiscal",
           "[PDA -> SI | E1.O3.KR1] Criar e implementar o Portal do Contribuinte (solução a custo zero ou Profisco III)",
           "[PDA -> SI | E1.O3.KR1] Integrar e automatizar triagem nos canais digitais oficiais da PGE (robô/WhatsApp e Portal)"
-        ]
-      },
-      {
-        "from": "PA",
-        "to": "PGAAE",
-        "weight": 10,
-        "krs": [
-          "E4.O1.KR1",
-          "E5.O1.KR1",
-          "E5.O3.KR1",
-          "E5.O3.KR2",
-          "E5.O5.KR1",
-          "E5.O5.KR3",
-          "E7.O1.KR1",
-          "E7.O3.KR1"
-        ],
-        "exemplos": [
-          "[PGAAE -> PA | E5.O3.KR2] Apoiar a PGAAJ, PA e PT com dados gerenciais de litígios evitáveis nas 5 secretarias e articulação com procuradores setoriais",
-          "[PA -> PGAAE | E4.O1.KR1] Monitorar mensalmente o índice de cumprimento do prazo regulamentar (SLA 90%) em painel gerencial",
-          "[PA -> PGAAE | E5.O1.KR1] Mapear a carteira de processos estratégicos da PA e manter atualização contínua no Monitor PGE",
-          "[PA -> PGAAE | E5.O3.KR1] Instituir programa de advocacia preventiva em contratações públicas estruturantes, concessões e PPPs",
-          "[PA -> PGAAE | E5.O3.KR1] Padronizar minutas-padrão da Lei 14.133/2021, enunciados e checklists obrigatórios de conformidade em compras"
         ]
       },
       {
@@ -25922,6 +25927,21 @@
         ]
       },
       {
+        "from": "PA",
+        "to": "PERJP",
+        "weight": 4,
+        "krs": [
+          "E5.O2.KR1",
+          "E9.O3.KR1"
+        ],
+        "exemplos": [
+          "[PERJP -> PA | E5.O2.KR1] Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo",
+          "[PERJP -> PA | E9.O3.KR1] Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
+          "[PA -> PERJP | E5.O2.KR1] Criar trilha administrativa de composição e quitação pré-processual para litígios repetitivos de servidores",
+          "[PA -> PERJP | E9.O3.KR1] Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE"
+        ]
+      },
+      {
         "from": "ESAP",
         "to": "PA",
         "weight": 4,
@@ -27011,18 +27031,6 @@
         "exemplos": [
           "[PERJP -> PGA | E1.O1.KR2] Instituir rotina mensal de alerta preventivo e projeção de passivo de RPVs junto à USF, SEFAZ e SEPLAN",
           "[PERJP -> PGA | E5.O7.KR1] Subsidiar o dimensionamento da força de trabalho com diagnóstico do volume processual da PERJP e do gargalo do Núcleo de Cálculos (NC)"
-        ]
-      },
-      {
-        "from": "PA",
-        "to": "PERJP",
-        "weight": 2,
-        "krs": [
-          "E5.O2.KR1"
-        ],
-        "exemplos": [
-          "[PERJP -> PA | E5.O2.KR1] Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo",
-          "[PA -> PERJP | E5.O2.KR1] Criar trilha administrativa de composição e quitação pré-processual para litígios repetitivos de servidores"
         ]
       },
       {
@@ -28394,7 +28402,7 @@
           "E9.O3.KR1"
         ],
         "exemplos": [
-          "[PA -> CS | E9.O3.KR1] Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança"
+          "[PA -> CS | E9.O3.KR1] Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE"
         ]
       },
       {
@@ -28461,6 +28469,17 @@
         ],
         "exemplos": [
           "[PGAAJ -> GAB | E5.O3.KR2] Definir as 5 secretarias estaduais prioritárias e coordenar, junto ao Gabinete (GAB), a designação de procuradores para atuação presencial preventiva"
+        ]
+      },
+      {
+        "from": "ASCOM",
+        "to": "NC",
+        "weight": 1,
+        "krs": [
+          "E6.O1.KR2"
+        ],
+        "exemplos": [
+          "[NC -> ASCOM | E6.O1.KR2] Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM"
         ]
       }
     ],
@@ -28660,7 +28679,7 @@
           "kr_codigo": "E6.O1.KR2",
           "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)"
         },
         {
           "origem": "PA",
@@ -28675,6 +28694,13 @@
           "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com decisões judiciais favoráveis",
           "papel_origem": "Fornecedor de Insumo / Apoio",
           "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria do Contencioso Fiscal (PCF)"
+        },
+        {
+          "origem": "NC",
+          "kr_codigo": "E6.O1.KR2",
+          "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         }
       ],
       "ASJUR": [
@@ -29970,14 +29996,14 @@
           "kr_codigo": "E9.O3.KR1",
           "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         },
         {
           "origem": "PA",
           "kr_codigo": "E9.O3.KR1",
-          "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança",
+          "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA)"
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA"
         },
         {
           "origem": "PCF",
@@ -32187,6 +32213,13 @@
         },
         {
           "origem": "PERJP",
+          "kr_codigo": "E6.O1.KR2",
+          "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)"
+        },
+        {
+          "origem": "PERJP",
           "kr_codigo": "E7.O3.KR1",
           "acao": "Propor projeto piloto de inovação para triagem e conferência automatizada de cálculos de RPV",
           "papel_origem": "Apoio / Usuário Piloto",
@@ -32710,6 +32743,13 @@
           "acao": "Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo",
           "papel_origem": "Fornecedor de Insumo / Apoio",
           "responsaveis": "Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ)"
+        },
+        {
+          "origem": "PERJP",
+          "kr_codigo": "E9.O3.KR1",
+          "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         }
       ],
       "PB": [
@@ -34792,6 +34832,20 @@
           "acao": "Criar trilha administrativa de composição e quitação pré-processual para litígios repetitivos de servidores",
           "papel_origem": "Líder",
           "responsaveis": "Líderes da Meta: Procuradoria Administrativa (PA) e PGAAJ; Coexecutores: PERJP, GAB (Parceiros externos: SEGEP, CASC)"
+        },
+        {
+          "origem": "PA",
+          "kr_codigo": "E9.O3.KR1",
+          "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA"
+        },
+        {
+          "origem": "NC",
+          "kr_codigo": "E6.O1.KR2",
+          "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         }
       ],
       "PGA": [
@@ -37455,7 +37509,7 @@
           "kr_codigo": "E9.O3.KR1",
           "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         },
         {
           "origem": "PRI",
@@ -37540,6 +37594,13 @@
           "acao": "Propor projeto piloto de Banco Inteligente de Pareceres Referenciais e Minutas Padronizadas ao INOVA-PGE",
           "papel_origem": "Apoio / Usuário Piloto",
           "responsaveis": "Líder da Meta: PGAAE / Laboratório INOVA (Suporte: SI); Apoio / Usuário Piloto: Procuradoria Administrativa (PA), ASJUR"
+        },
+        {
+          "origem": "PA",
+          "kr_codigo": "E9.O3.KR1",
+          "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA"
         },
         {
           "origem": "PCF",
@@ -46373,6 +46434,20 @@
           "acao": "Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
           "papel_origem": "Apoio / Usuário Piloto",
           "responsaveis": "Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Mapeamento: Núcleo de Cálculos (NC)"
+        },
+        {
+          "parceiro": "ASCOM",
+          "kr_codigo": "E6.O1.KR2",
+          "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+        },
+        {
+          "parceiro": "PERJP",
+          "kr_codigo": "E6.O1.KR2",
+          "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         }
       ],
       "NCIA": [
@@ -47337,9 +47412,23 @@
         {
           "parceiro": "CS",
           "kr_codigo": "E9.O3.KR1",
-          "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança",
+          "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA)"
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA"
+        },
+        {
+          "parceiro": "PERJP",
+          "kr_codigo": "E9.O3.KR1",
+          "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA"
+        },
+        {
+          "parceiro": "PGAAE",
+          "kr_codigo": "E9.O3.KR1",
+          "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA"
         }
       ],
       "PB": [
@@ -49232,7 +49321,14 @@
           "kr_codigo": "E6.O1.KR2",
           "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)"
+        },
+        {
+          "parceiro": "NC",
+          "kr_codigo": "E6.O1.KR2",
+          "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)"
         },
         {
           "parceiro": "ESAP",
@@ -49295,14 +49391,21 @@
           "kr_codigo": "E9.O3.KR1",
           "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+        },
+        {
+          "parceiro": "PA",
+          "kr_codigo": "E9.O3.KR1",
+          "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
+          "papel_origem": "Fornecedor de Insumo / Apoio",
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         },
         {
           "parceiro": "PGAAE",
           "kr_codigo": "E9.O3.KR1",
           "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
           "papel_origem": "Fornecedor de Insumo / Apoio",
-          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
+          "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)"
         }
       ],
       "PGA": [
@@ -61298,12 +61401,13 @@
             "obj_cod": "E6.O1",
             "objetivo_nome": "O1: Fortalecer a imagem e o reconhecimento da PGE como referência de excelência",
             "qtd_krs": 2,
-            "qtd_acoes": 30,
+            "qtd_acoes": 31,
             "unidades": [
               "ASCOM",
               "ASJUR",
               "ESAP",
               "GAB",
+              "NC",
               "NIRF",
               "PA",
               "PB",
@@ -61335,7 +61439,7 @@
           }
         ],
         "total_krs": 3,
-        "total_acoes": 38
+        "total_acoes": 39
       },
       {
         "eixo_cod": "E7",
@@ -62584,11 +62688,12 @@
         "objetivo_nome": "O1: Fortalecer a imagem e o reconhecimento da PGE como referência de excelência",
         "kr_texto_completo": "[E6.O1.KR2] KR2: Alcançar crescimento progressivo do alcance médio mensal nas redes sociais da PGE até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
-        "qtd_acoes": 20,
+        "qtd_acoes": 21,
         "unidades": [
           "ASCOM",
           "ASJUR",
           "ESAP",
+          "NC",
           "NIRF",
           "PA",
           "PB",
@@ -62611,6 +62716,7 @@
         "unidades_apoio": [
           "ASJUR",
           "ESAP",
+          "NC",
           "NIRF",
           "PA",
           "PB",
@@ -65793,6 +65899,30 @@
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
+        "id": 13884,
+        "sigla_unidade": "NC",
+        "ordem": 11,
+        "eixo": "Eixo Estratégico 6 – Fortalecimento da Imagem Institucional e Transparência",
+        "objetivo": "O1: Fortalecer a imagem e o reconhecimento da PGE como referência de excelência",
+        "kr_codigo": "E6.O1.KR2",
+        "kr_texto_completo": "[E6.O1.KR2] KR2: Alcançar crescimento progressivo do alcance médio mensal nas redes sociais da PGE até 2029",
+        "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+        "subacao": "Apurar e validar trimestralmente, em conjunto com a Procuradoria de Execuções (PERJP), os valores de economia gerada em impugnações de cálculos (art. 535 CPC) e saneamento de RPVs/precatórios para alimentação institucional da ASCOM (GT-07).",
+        "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+        "prazo": "Trimestral até 2029",
+        "pilar_3ps": "Outros Eixos / Governança",
+        "papel_unidade": "Fornecedor de Insumo / Apoio",
+        "unidades_parceiras": "ASCOM,PERJP",
+        "status_execucao": "Planejado (2027–2030)",
+        "nome_unidade": "Núcleo de Cálculos",
+        "status_reuniao": "Reunião Realizada",
+        "processo_sei": "Verificar SEI",
+        "responsavel": "Chefia de NC",
+        "pauta_reuniao": "Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.",
+        "notas_reuniao": "",
+        "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
+      },
+      {
         "id": 12735,
         "sigla_unidade": "NCIA",
         "ordem": 1,
@@ -66569,7 +66699,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em operações de recuperação de ativos, execuções fiscais de grandes devedores e transações tributárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em operações de recuperação de ativos, execuções fiscais de grandes devedores e transações tributárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Núcleo de Inteligência e Recuperação Fiscal (NIRF) (NIRF)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -67408,13 +67538,13 @@
         "objetivo": "O3: Ampliar a arrecadação de honorários sucumbenciais",
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
-        "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (art. 85, § 11, CPC) em ações ordinárias e mandados de segurança, encaminhando tempestivamente dados/certidões após trânsito em julgado para cobrança em favor do FUNPGE.",
-        "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA)",
+        "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (art. 85, § 11, CPC) nas causas da PA e conduzir a execução judicial dos honorários sucumbenciais transitados em julgado encaminhados pelas Especializadas (inclusive PERJP), ressalvados os casos sob suspensão de exigibilidade por justiça gratuita.",
+        "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Fornecedor de Insumo / Apoio",
-        "unidades_parceiras": "CS",
+        "unidades_parceiras": "CS,PERJP,PGAAE",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria Administrativa",
         "status_reuniao": "Reunião Pendente (Prioritária)",
@@ -69905,7 +70035,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em demandas judiciais da área educacional com sucumbência favorável ao Estado, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em demandas judiciais da área educacional com sucumbência favorável ao Estado, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria da Educação (PEDU)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -69937,11 +70067,11 @@
         "unidades_parceiras": "NC,PDA,PGAAE,PT,USF",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -69961,11 +70091,11 @@
         "unidades_parceiras": "NC,PGAAE,USF",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -69985,11 +70115,11 @@
         "unidades_parceiras": "GAB,NC,PGA,PGAAE,USF",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70009,11 +70139,11 @@
         "unidades_parceiras": "NC,PGAAE,SI,USF",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70033,11 +70163,11 @@
         "unidades_parceiras": "NC,PGAAE,USF",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70057,11 +70187,11 @@
         "unidades_parceiras": "CG,NC,USF",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70081,11 +70211,11 @@
         "unidades_parceiras": "NC,PGAAE,PGAAJ,SGA",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70105,11 +70235,11 @@
         "unidades_parceiras": "PGAAE,PGAAJ,SGA",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70129,11 +70259,11 @@
         "unidades_parceiras": "NC,PGAAJ,SGA",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70153,11 +70283,11 @@
         "unidades_parceiras": "PGAAJ,SGA",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Contínuo / Ciclo Integral (2027–2030)"
       },
       {
@@ -70177,11 +70307,11 @@
         "unidades_parceiras": "NC,PGAAJ",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Contínuo / Ciclo Integral (2027–2030)"
       },
       {
@@ -70201,11 +70331,11 @@
         "unidades_parceiras": "GAB,PA,PCF,PGAAJ,PGARI,PJ,PPIMA,PSP,PT",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70225,11 +70355,11 @@
         "unidades_parceiras": "PB,PGAAJ",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Contínuo / Ciclo Integral (2027–2030)"
       },
       {
@@ -70249,11 +70379,11 @@
         "unidades_parceiras": "NC,PGAAE,SI",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70273,11 +70403,11 @@
         "unidades_parceiras": "PGAAE,SDD,SI",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70297,11 +70427,11 @@
         "unidades_parceiras": "PGAAE",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70321,11 +70451,11 @@
         "unidades_parceiras": "CG,NC,SDD",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70345,11 +70475,11 @@
         "unidades_parceiras": "CG,SDD",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70369,11 +70499,11 @@
         "unidades_parceiras": "CG,PGAAE,SI",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70393,11 +70523,11 @@
         "unidades_parceiras": "GAB,NC,PGA,PGAAE,SGRH",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70409,20 +70539,20 @@
         "kr_codigo": "E6.O1.KR2",
         "kr_texto_completo": "[E6.O1.KR2] KR2: Alcançar crescimento progressivo do alcance médio mensal nas redes sociais da PGE até 2029",
         "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
-        "subacao": "Instituir rotina quinzenal de envio à ASCOM de resultados de economia obtida em impugnações de cálculos (art. 535 CPC), deságios em acordos de precatórios e prevenção de sequestros judiciais (GT-07).",
-        "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
-        "prazo": "Fluxo quinzenal / contínuo até 2029",
+        "subacao": "Instituir rotina trimestral de envio à ASCOM de relatórios consolidados de economia obtida em impugnações de cálculos (art. 535 CPC), deságios em acordos de precatórios e prevenção de sequestros judiciais, mediante apuração numérica conjunta com o Núcleo de Cálculos / Contadoria (NC) (GT-07).",
+        "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)",
+        "prazo": "Trimestral até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Fornecedor de Insumo / Apoio",
-        "unidades_parceiras": "ASCOM",
+        "unidades_parceiras": "ASCOM,NC",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
-        "horizonte": "Contínuo / Ciclo Integral (2027–2030)"
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
+        "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
         "id": 13829,
@@ -70441,11 +70571,11 @@
         "unidades_parceiras": "ESAP,PGAAE,SI",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -70465,11 +70595,11 @@
         "unidades_parceiras": "NC,PGAAE,SI",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70489,11 +70619,11 @@
         "unidades_parceiras": "ESAP,SGRH",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
@@ -70505,19 +70635,19 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
-        "subacao": "Aprimorar, em conjunto com a PGAAE / INOVA e o Conselho Superior (CS), a consolidação gerencial e a rastreabilidade dos registros de condenações em honorários a favor da PGE já operados no fluxo automático e por sinalização manual dos procuradores no SPA, eliminando retrabalho operacional.",
-        "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+        "subacao": "Aprimorar, em conjunto com a PGAAE / INOVA, o Conselho Superior (CS) e a Procuradoria Administrativa (PA), a consolidação gerencial e a rastreabilidade dos registros de condenações em honorários a favor da PGE já operados no fluxo automático e por sinalização manual dos procuradores no SPA (ressalvada a suspensão de exigibilidade por justiça gratuita), encaminhando dados qualificados à PA para execução sem retrabalho operacional.",
+        "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
         "prazo": "120 dias para otimização dos dados; acompanhamento contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Fornecedor de Insumo / Apoio",
-        "unidades_parceiras": "CS,PGAAE",
+        "unidades_parceiras": "CS,PA,PGAAE",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
@@ -75593,7 +75723,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações cíveis e fazendárias ordinárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações cíveis e fazendárias ordinárias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Judicial (PJ)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -76505,7 +76635,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações possessórias, dominiais, desapropriações e ambientais, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações possessórias, dominiais, desapropriações e ambientais, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria do Patrimônio Imobiliário e Meio Ambiente (PPIMA)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -77369,7 +77499,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Imperatriz, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Imperatriz, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Regional de Imperatriz (PRI)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -78257,7 +78387,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Timon, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em processos cíveis, fiscais e trabalhistas das comarcas do polo regional de Timon, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Regional de Timon (PRT)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -79097,7 +79227,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações ordinárias e anulatórias da área de segurança pública, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em ações ordinárias e anulatórias da área de segurança pública, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria da Segurança Pública (PSP)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -79961,7 +80091,7 @@
         "kr_codigo": "E9.O3.KR1",
         "kr_texto_completo": "[E9.O3.KR1] KR1: Aumentar em 15% a arrecadação de honorários sucumbenciais até 2029",
         "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança/execução",
-        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em reclamações trabalhistas julgadas improcedentes e ações rescisórias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PERJP para cobrança, protesto ou compensação em favor do FUNPGE.",
+        "subacao": "Formular pedidos expressos de fixação e majoração de honorários sucumbenciais (inclusive recursais, art. 85, § 11, do CPC) em reclamações trabalhistas julgadas improcedentes e ações rescisórias, apurando o trânsito em julgado e encaminhando tempestivamente os dados/certidões à PDA e PA para cobrança, protesto ou compensação em favor do FUNPGE.",
         "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Trabalhista (PT)",
         "prazo": "Contínuo até 2029",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -83981,13 +84111,14 @@
           "SGRH",
           "SI"
         ],
-        "qtd_demandas_recebidas": 30,
+        "qtd_demandas_recebidas": 31,
         "unidades_demandantes": [
           "ASJUR",
           "CEQUIDADE",
           "CG",
           "ESAP",
           "GAB",
+          "NC",
           "NIRF",
           "OUV",
           "PA",
@@ -84073,6 +84204,13 @@
             "prazo": "Contínuo"
           },
           {
+            "origem": "NC",
+            "kr_codigo": "E6.O1.KR2",
+            "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+            "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+            "prazo": "Trimestral até 2029"
+          },
+          {
             "origem": "NIRF",
             "kr_codigo": "E6.O1.KR2",
             "acao": "Alimentação sistemática da ASCOM com resultados de inteligência fiscal e recuperação de ativos ocultos",
@@ -84139,8 +84277,8 @@
             "origem": "PERJP",
             "kr_codigo": "E6.O1.KR2",
             "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
-            "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
-            "prazo": "Fluxo quinzenal / contínuo até 2029"
+            "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)",
+            "prazo": "Trimestral até 2029"
           },
           {
             "origem": "PGAAE",
@@ -85510,8 +85648,8 @@
           {
             "origem": "PA",
             "kr_codigo": "E9.O3.KR1",
-            "acao": "Requerer sistematicamente a fixação/majoração de honorários sucumbenciais e remeter certidões para cobrança",
-            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Fornecedor de Insumo / Execução Setorial: Procuradoria Administrativa (PA)",
+            "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA",
             "prazo": "Contínuo até 2029"
           },
           {
@@ -85539,7 +85677,7 @@
             "origem": "PERJP",
             "kr_codigo": "E9.O3.KR1",
             "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
-            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
             "prazo": "120 dias para otimização dos dados; acompanhamento contínuo até 2029"
           },
           {
@@ -87868,11 +88006,12 @@
       {
         "sigla": "NC",
         "nome": "Núcleo de Cálculos",
-        "total_acoes": 10,
+        "total_acoes": 11,
         "qtd_lider": 7,
         "qtd_coexecutor": 1,
         "qtd_articulador": 0,
         "parceiros_acionados": [
+          "ASCOM",
           "ESAP",
           "PCF",
           "PDA",
@@ -87880,7 +88019,7 @@
           "PGAAE",
           "SGRH"
         ],
-        "qtd_demandas_recebidas": 23,
+        "qtd_demandas_recebidas": 24,
         "unidades_demandantes": [
           "NIRF",
           "PCF",
@@ -87998,6 +88137,13 @@
             "acao": "Subsidiar o dimensionamento da força de trabalho com diagnóstico do volume processual da PERJP e do gargalo do Núcleo de Cálculos (NC)",
             "responsaveis": "Líderes da Meta: Gabinete (GAB), SGRH e PGAAE; Coexecutor: PGA; Fornecedor de Insumo / Diagnóstico Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)",
             "prazo": "90 dias para diagnóstico inicial; revisão anual até 2028 (condicionado à autorização do Executivo)"
+          },
+          {
+            "origem": "PERJP",
+            "kr_codigo": "E6.O1.KR2",
+            "acao": "Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios",
+            "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC)",
+            "prazo": "Trimestral até 2029"
           },
           {
             "origem": "PERJP",
@@ -88602,7 +88748,7 @@
           "SGRH",
           "SI"
         ],
-        "qtd_demandas_recebidas": 10,
+        "qtd_demandas_recebidas": 11,
         "unidades_demandantes": [
           "PERJP",
           "PGAAE",
@@ -88616,6 +88762,13 @@
             "acao": "Mapear teses e verbas indiscutíveis geradoras de execuções de massa e propor fluxo administrativo de quitação junto ao Executivo",
             "responsaveis": "Líderes da Meta: PGAAJ e Especializadas de Conhecimento (PA, PCF, PJ, PPIMA, PSP, PT); Fornecedor de Insumo / Diagnóstico de Execuções: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Articulação: GAB, PGARI (Parceiros externos: SEGEP/SEFAZ)",
             "prazo": "Semestral até 2030 (condicionado à decisão e dotação do Executivo)"
+          },
+          {
+            "origem": "PERJP",
+            "kr_codigo": "E9.O3.KR1",
+            "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
+            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+            "prazo": "120 dias para otimização dos dados; acompanhamento contínuo até 2029"
           },
           {
             "origem": "PGAAE",
@@ -90609,7 +90762,7 @@
           "SI",
           "USF"
         ],
-        "qtd_demandas_recebidas": 47,
+        "qtd_demandas_recebidas": 49,
         "unidades_demandantes": [
           "NC",
           "PA",
@@ -90671,11 +90824,25 @@
             "prazo": "Início em até 30 dias após protocolo implantado; rotina mensal"
           },
           {
+            "origem": "NC",
+            "kr_codigo": "E6.O1.KR2",
+            "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
+            "responsaveis": "Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+            "prazo": "Trimestral até 2029"
+          },
+          {
             "origem": "PA",
             "kr_codigo": "E5.O2.KR1",
             "acao": "Criar trilha administrativa de composição e quitação pré-processual para litígios repetitivos de servidores",
             "responsaveis": "Líderes da Meta: Procuradoria Administrativa (PA) e PGAAJ; Coexecutores: PERJP, GAB (Parceiros externos: SEGEP, CASC)",
             "prazo": "150 dias; ciclo contínuo até 2030"
+          },
+          {
+            "origem": "PA",
+            "kr_codigo": "E9.O3.KR1",
+            "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA",
+            "prazo": "Contínuo até 2029"
           },
           {
             "origem": "PGAAE",
@@ -91695,7 +91862,7 @@
           "UGAM",
           "USF"
         ],
-        "qtd_demandas_recebidas": 310,
+        "qtd_demandas_recebidas": 311,
         "unidades_demandantes": [
           "ASCOM",
           "ASJUR",
@@ -92192,6 +92359,13 @@
             "prazo": "Submissão até 2027; execução até 2030"
           },
           {
+            "origem": "PA",
+            "kr_codigo": "E9.O3.KR1",
+            "acao": "Requerer a fixação/majoração e centralizar a execução judicial dos honorários sucumbenciais em favor do FUNPGE",
+            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Execução Centralizada / Apoio Setorial: Procuradoria Administrativa (PA); Fornecedores de Insumo: Procuradorias Especializadas (incl. PERJP) e PGAAE / INOVA",
+            "prazo": "Contínuo até 2029"
+          },
+          {
             "origem": "PB",
             "kr_codigo": "E5.O1.KR1",
             "acao": "Reestruturar o Monitor PGE como carteira viva de processos estratégicos perante os Tribunais Superiores",
@@ -92594,7 +92768,7 @@
             "origem": "PERJP",
             "kr_codigo": "E9.O3.KR1",
             "acao": "Otimizar a extração automatizada e a confiabilidade dos dados de honorários sucumbenciais no fluxo atual do SPA",
-            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
+            "responsaveis": "Líder da Meta: Conselho Superior da PGE (CS); Apoio Tecnológico (Dados/Painel): Assessoria em TIC da PGAAE / INOVA; Execução da Cobrança: Procuradoria Administrativa (PA); Fornecedor de Insumo / Validação Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP)",
             "prazo": "120 dias para otimização dos dados; acompanhamento contínuo até 2029"
           },
           {
@@ -101735,8 +101909,8 @@
         "notas_reuniao": "",
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – NC (NÚCLEO DE CÁLCULOS)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
-        "total_acoes": 10,
-        "ultima_atualizacao": "2026-12-01 10:18"
+        "total_acoes": 11,
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "NCIA",
@@ -101768,7 +101942,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – NIRF",
         "titulo_planilha_2": "[UNIDADE DISPENSADA DE PLANILHA AUTÔNOMA – CONSOLIDADA NA PLANILHA DA PDA (DESPACHO Nº 50/2026 - SEI 2026.11103.07215)]",
         "total_acoes": 26,
-        "ultima_atualizacao": "2026-12-01 10:18"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "OUV",
@@ -101800,7 +101974,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PA (PROCURADORIA ADMINISTRATIVA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 21,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PB",
@@ -101864,7 +102038,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PEDU (PROCURADORIA DA EDUCAÇÃO)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 23,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PERJP",
@@ -101872,15 +102046,15 @@
         "pasta": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
         "tipo": "Procuradoria Especializada",
         "bloco_3ps": "Bloco B (Reunião Pendente)",
-        "status_reuniao": "Reunião Pendente (Prioritária)",
+        "status_reuniao": "Reunião Realizada",
         "processo_sei": "Verificar SEI",
         "responsavel": "Procurador(a)-Chefe da PERJP",
         "pauta_reuniao": "Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).",
-        "notas_reuniao": "Proposta revisada após retorno do Dr. Lúcio Brandão (30/11/2026): 25 ações em 15 KRs. E1.O1.KR1 transferido p/ PCF e PDA; E1.O1.KR2 único KR Líder (c/ ressalva orçamentária do Tesouro + alerta mensal SEFAZ/SEPLAN + CASC); incluídos 3 Ps no PDF e novas ações (verbas indiscutíveis E5.O2.KR1, distribuição automática SPA E5.O5.KR1, gargalo NC E5.O7.KR1 e otimização de dados de honorários E9.O3.KR1).",
+        "notas_reuniao": "Caderno de ações fechado e aprovado com o Dr. Lúcio Brandão (Chefe da PERJP — 30/11 e 01/12/2026): 25 ações em 15 KRs. E1.O1.KR2 único Líder (c/ ressalva orçamentária do Tesouro + alerta SEFAZ/SEPLAN + CASC) + 3 Ps no PDF; E6.O1.KR2 trimestral c/ Contadoria (NC); E9.O3.KR1 otimização de dados SPA c/ execução pela PA (ressalvada justiça gratuita).",
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PERJP (PROCURADORIA DE EXECUÇÕES E REQUISIÇÕES JUDICIAIS DE PAGAMENTO)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 25,
-        "ultima_atualizacao": "2026-12-01 10:18"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PGA",
@@ -101960,7 +102134,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PJ (PROCURADORIA JUDICIAL)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 15,
-        "ultima_atualizacao": "2026-11-30 13:35"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PJEFP",
@@ -101992,7 +102166,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PPIMA (PROCURADORIA DO PATRIMÔNIO IMOBILIÁRIO E MEIO AMBIENTE)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 25,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PRI",
@@ -102008,7 +102182,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PRI (PROCURADORIA REGIONAL DE IMPERATRIZ)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 37,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PRT",
@@ -102024,7 +102198,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PRT (PROCURADORIA REGIONAL DE TIMON)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 37,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PSAU",
@@ -102056,7 +102230,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PSP (PROCURADORIA DA SEGURANÇA PÚBLICA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 19,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "PT",
@@ -102072,7 +102246,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PT (PROCURADORIA TRABALHISTA)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 36,
-        "ultima_atualizacao": "2026-12-01 12:39"
+        "ultima_atualizacao": "2026-12-02 08:44"
       },
       {
         "sigla": "SCC",
@@ -102617,9 +102791,9 @@
       "sigla": "NC",
       "nome": "Núcleo de Cálculos",
       "is_pendente": false,
-      "whatsapp_convite": "Olá, Chefia de NC! Tudo bem?\nPara avançarmos na conclusão da etapa de pactuação setorial do Planejamento Estratégico 2027–2030 da PGE-MA, nossa equipe já preparou a proposta-base saneada da planilha da Núcleo de Cálculos (Plano_Acao_Pos_Comparacao_NC.xlsx, com 10 ações distribuídas nos KRs E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E9.O2.KR1), estruturada na Lista Mestre Canônica e nos 3 Ps.\nPontos focais para nossa validação: Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.\nQual o melhor dia e horário nesta semana para nossa breve reunião de alinhamento?",
-      "whatsapp_fechamento": "Olá, Chefia de NC! Tudo bem?\nJá anexamos no processo SEI (Verificar SEI) a planilha final saneada da Núcleo de Cálculos (Plano_Acao_Pos_Comparacao_NC.xlsx, contendo 10 ações), refletindo integralmente nosso alinhamento técnico.\nPara encerrarmos a etapa setorial no SEI, basta inserir e assinar o despacho simplificado:\n\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030.\"\nMuito obrigado!",
-      "despacho_sei": "À Chefia da Núcleo de Cálculos (NC),\n\nNo âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Chefia de NC), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_NC.xlsx, contemplando 10 ações estratégicas vinculadas aos resultados-chave E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E9.O2.KR1).\n\nDestaques técnicos consolidados: Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.\n\nSolicita-se a conferência e o lançamento de despacho simplificado de validação (\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030\"), restituindo-se os autos à Assessoria de Planejamento / PGAAE para homologação final.",
+      "whatsapp_convite": "Olá, Chefia de NC! Tudo bem?\nPara avançarmos na conclusão da etapa de pactuação setorial do Planejamento Estratégico 2027–2030 da PGE-MA, nossa equipe já preparou a proposta-base saneada da planilha da Núcleo de Cálculos (Plano_Acao_Pos_Comparacao_NC.xlsx, com 11 ações distribuídas nos KRs E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E6.O1.KR2, E9.O2.KR1), estruturada na Lista Mestre Canônica e nos 3 Ps.\nPontos focais para nossa validação: Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.\nQual o melhor dia e horário nesta semana para nossa breve reunião de alinhamento?",
+      "whatsapp_fechamento": "Olá, Chefia de NC! Tudo bem?\nJá anexamos no processo SEI (Verificar SEI) a planilha final saneada da Núcleo de Cálculos (Plano_Acao_Pos_Comparacao_NC.xlsx, contendo 11 ações), refletindo integralmente nosso alinhamento técnico.\nPara encerrarmos a etapa setorial no SEI, basta inserir e assinar o despacho simplificado:\n\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030.\"\nMuito obrigado!",
+      "despacho_sei": "À Chefia da Núcleo de Cálculos (NC),\n\nNo âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Chefia de NC), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_NC.xlsx, contemplando 11 ações estratégicas vinculadas aos resultados-chave E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E6.O1.KR2, E9.O2.KR1).\n\nDestaques técnicos consolidados: Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.\n\nSolicita-se a conferência e o lançamento de despacho simplificado de validação (\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030\"), restituindo-se os autos à Assessoria de Planejamento / PGAAE para homologação final.",
       "xlsx_path": "c:\\Users\\brunogomes\\Documents\\Planejamento Estratégico\\Planos de Ação Individualizados\\Planos de Ação Saneados\\Planilhas_Pos_Comparacao_Consolidadas\\Plano_Acao_Pos_Comparacao_NC.xlsx"
     },
     "NCIA": {
@@ -102697,7 +102871,7 @@
     "PERJP": {
       "sigla": "PERJP",
       "nome": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
-      "is_pendente": true,
+      "is_pendente": false,
       "whatsapp_convite": "Olá, Procurador(a)-Chefe da PERJP! Tudo bem?\nPara avançarmos na conclusão da etapa de pactuação setorial do Planejamento Estratégico 2027–2030 da PGE-MA, nossa equipe já preparou a proposta-base saneada da planilha da Procuradoria de Execuções e Requisições Judiciais de Pagamento (Plano_Acao_Pos_Comparacao_PERJP.xlsx, com 25 ações distribuídas nos KRs E1.O1.KR2, E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E5.O7.KR1, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1, E9.O3.KR1), estruturada na Lista Mestre Canônica e nos 3 Ps.\nPontos focais para nossa validação: Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).\nQual o melhor dia e horário nesta semana para nossa breve reunião de alinhamento?",
       "whatsapp_fechamento": "Olá, Procurador(a)-Chefe da PERJP! Tudo bem?\nJá anexamos no processo SEI (Verificar SEI) a planilha final saneada da Procuradoria de Execuções e Requisições Judiciais de Pagamento (Plano_Acao_Pos_Comparacao_PERJP.xlsx, contendo 25 ações), refletindo integralmente nosso alinhamento técnico.\nPara encerrarmos a etapa setorial no SEI, basta inserir e assinar o despacho simplificado:\n\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030.\"\nMuito obrigado!",
       "despacho_sei": "À Chefia da Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP),\n\nNo âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Procurador(a)-Chefe da PERJP), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_PERJP.xlsx, contemplando 25 ações estratégicas vinculadas aos resultados-chave E1.O1.KR2, E5.O1.KR1, E5.O1.KR2, E5.O1.KR3, E5.O2.KR1, E5.O2.KR2, E5.O5.KR1, E5.O5.KR3, E5.O6.KR1, E5.O7.KR1, E6.O1.KR2, E7.O1.KR1, E7.O3.KR1, E9.O2.KR1, E9.O3.KR1).\n\nDestaques técnicos consolidados: Recuperação de créditos/depósitos (E1.O1.KR1), redução de 90% em bloqueios/duplicidades de RPVs com Núcleo de Cálculos (E1.O1.KR2), acordos em precatórios, regra D-3 no art. 535 CPC (E5.O6.KR1) e admissibilidade recursal (E5.O2.KR2).\n\nSolicita-se a conferência e o lançamento de despacho simplificado de validação (\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030\"), restituindo-se os autos à Assessoria de Planejamento / PGAAE para homologação final.",

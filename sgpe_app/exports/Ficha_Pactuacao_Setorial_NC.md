@@ -5,8 +5,8 @@
 - **Unidade:** NC — Núcleo de Cálculos
 - **Chefia / Interlocutor(a):** Chefia de NC
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
-- **Total de Ações Pactuadas:** 10 ações distribuídas em 4 Metas (`E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 7 ações | Coexecutor em 1 | Articulador em 0 | Demandada externamente em 23 ações
+- **Total de Ações Pactuadas:** 11 ações distribuídas em 5 Metas (`E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E6.O1.KR2, E9.O2.KR1`)
+- **Atuação Intersetorial:** Líder em 7 ações | Coexecutor em 1 | Articulador em 0 | Demandada externamente em 24 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -23,6 +23,7 @@
 | 8 | `E1.O1.KR2` | Outros Eixos / Governança | Instituir auditoria mensal de inconsistências | Auditar bloqueios, duplicidades, divergências de cálculo e não conformidades, com plano corretivo por causa-raiz | Líder: Núcleo de Cálculos (NC); Coexecutores: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), PDA, PGAAE | Início em até 30 dias após protocolo implantado; rotina mensal |
 | 9 | `E5.O5.KR3` | Outros Eixos / Governança | Implantar sistemática de mensuração de produtividade setorial | Definir indicadores de desempenho, volume e tempo de resposta, com acompanhamento mensal via painel gerencial. | Líder Institucional: PGAAE / INOVA; Execução Setorial / Apoio Operacional: Núcleo de Cálculos (NC) | 90 dias |
 | 10 | `E9.O2.KR1` | Outros Eixos / Governança | Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC) | Mapear anualmente as demandas prioritárias de qualificação técnica da equipe (com foco em cálculos judiciais complexos da Fazenda Pública, atualização monetária/juros (EC 113/2021), PJe-Calc, perícias contábeis e liquidação de sentenças), encaminhar sugestões de cursos e oficinas práticas à ESAP e ao SGRH para composição do Plano Anual de Capacitação (PAC) e viabilizar a participação ativa de ao menos 40% dos integrantes do setor. | Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Mapeamento: Núcleo de Cálculos (NC) | Ciclo Anual até 2029 |
+| 11 | `E6.O1.KR2` | Outros Eixos / Governança | Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM | Apurar e validar trimestralmente, em conjunto com a Procuradoria de Execuções (PERJP), os valores de economia gerada em impugnações de cálculos (art. 535 CPC) e saneamento de RPVs/precatórios para alimentação institucional da ASCOM (GT-07). | Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Núcleo de Cálculos (NC) e Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) | Trimestral até 2029 |
 
 ## 3. Compromissos Cruzados (Ações de Outras Unidades que Demandam NC)
 
@@ -43,6 +44,7 @@
 | **PERJP** | `E5.O5.KR1` | Mapear fluxos repetitivos de conferência de cálculos e emissão de RPVs para automação | Líder Institucional: PGAAE / INOVA; Apoio Operacional / Mapeamento: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), Núcleo de Cálculos (NC); Suporte de Infraestrutura: SI | 90 dias; monitoramento até 2029 |
 | **PERJP** | `E5.O6.KR1` | Instituir protocolo setorial 'Prazo Zero Perdido' e mapear a jornada das intimações de execução e RPVs | Líder da Meta (Fiscalização Central): Corregedoria-Geral (CG); Coexecutor (Cumprimento Setorial Indelegável): Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP); Triagem e Etiquetas SPA: Serviço de Digitalização e Distribuição (SDD); Apoio: NC | 90 dias; revisão contínua até 2030 |
 | **PERJP** | `E5.O7.KR1` | Subsidiar o dimensionamento da força de trabalho com diagnóstico do volume processual da PERJP e do gargalo do Núcleo de Cálculos (NC) | Líderes da Meta: Gabinete (GAB), SGRH e PGAAE; Coexecutor: PGA; Fornecedor de Insumo / Diagnóstico Setorial: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC) | 90 dias para diagnóstico inicial; revisão anual até 2028 (condicionado à autorização do Executivo) |
+| **PERJP** | `E6.O1.KR2` | Alimentação sistemática e tempestiva da Assessoria de Comunicação (ASCOM) com resultados de economia ao erário em execuções e precatórios | Líder da Meta: Assessoria de Comunicação (ASCOM); Fornecedor de Insumo / Apoio Operacional: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP) e Núcleo de Cálculos (NC) | Trimestral até 2029 |
 | **PERJP** | `E7.O3.KR1` | Propor projeto piloto de inovação para triagem e conferência automatizada de cálculos de RPV | Líder da Meta: PGAAE / Laboratório INOVA (Suporte: SI); Apoio / Usuário Piloto: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), Núcleo de Cálculos (NC) | Submissão até 2027; execução até 2030 |
 | **PGAAE** | `E1.O1.KR1` | Prover suporte de IA e automação no SPA para acelerar análise e recuperação de créditos em execuções | Líderes da Meta: PCF e PDA; Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA (Suporte: SI); Apoio Técnico: NC | Cronograma plurianual PROFISCO III |
 | **PGAAE** | `E1.O1.KR2` | Apoiar a governança e linha de base do GT-02 de saneamento de RPVs, precatórios e bloqueios | Líder da Meta: PERJP; Coexecutores: PGAAE, NC, PDA, PT, USF | 90 dias; revisão mensal |
@@ -57,7 +59,7 @@
 ```text
 À Chefia da Núcleo de Cálculos (NC),
 
-No âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Chefia de NC), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_NC.xlsx, contemplando 10 ações estratégicas vinculadas aos resultados-chave E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E9.O2.KR1).
+No âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: Verificar SEI), e em conformidade com o alinhamento técnico realizado com a unidade (Chefia de NC), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_NC.xlsx, contemplando 11 ações estratégicas vinculadas aos resultados-chave E1.O1.KR1, E1.O1.KR2, E5.O5.KR3, E6.O1.KR2, E9.O2.KR1).
 
 Destaques técnicos consolidados: Liderança técnica na redução de 90% em bloqueios e duplicidades de RPVs (E1.O1.KR2), pareceres de liquidação e expurgo de excesso de execução (E5.O5.KR3 e E1.O1.KR1) e automação com SPA/IA.
 
