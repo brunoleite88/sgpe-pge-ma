@@ -6,7 +6,7 @@
 - **Chefia / Interlocutor(a):** Dra. Eliana Maria da Silva / Dra. Martha Jackson
 - **Processo SEI:** `Verificar SEI` | **Status de Pactuação:** **Reunião Realizada**
 - **Total de Ações Pactuadas:** 14 ações distribuídas em 5 Metas (`E4.O1.KR3, E7.O2.KR2, E8.O2.KR1, E8.O2.KR2, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 12 ações | Coexecutor em 1 | Articulador em 0 | Demandada externamente em 27 ações
+- **Atuação Intersetorial:** Líder em 12 ações | Coexecutor em 2 | Articulador em 0 | Demandada externamente em 23 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Expurgo de E4.O1.KR1 e supressão formal de E4.O1.KR2 (impossibilidade material nas plataformas e-OUV/e-SIC, convertido em capacitação de Escuta Ativa e CNV c/ ESAP); retorno conclusivo (E4.O1.KR3), 2 ações anuais contra assédio (Dec. 39.054/2024) e Escala de Transparência Adaptada à LGPD (E8.O2.KR2).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -34,31 +34,27 @@
 | :---: | :---: | :--- | :--- | :--- |
 | **ASCOM** | `E8.O2.KR2` | Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA | Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE) | Mensal até 2030 |
 | **CEQUIDADE** | `E4.O1.KR3` | Integrar Ouvidoria, Corregedoria, UGI/CPRI e CEDI em circuito preventivo de integridade | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Comitê de Equidade (CEQUIDADE) | Bimestral |
-| **CEQUIDADE** | `E8.O2.KR2` | Integrar Ouvidoria, Corregedoria, UGI/CPRI e CEDI em circuito preventivo de integridade | Coexecutores: Corregedoria-Geral; Ouvidoria | Bimestral |
-| **CEQUIDADE** | `E8.O2.KR3` | Integrar Ouvidoria, Corregedoria, UGI/CPRI e CEDI em circuito preventivo de integridade | Coexecutores: Corregedoria-Geral; Ouvidoria | Bimestral |
 | **CEQUIDADE** | `E8.O2.KR1` | Coexecutar no mínimo 2 ações institucionais anuais de conscientização e enfrentamento ao assédio moral, sexual e à discriminação | Líder: Ouvidoria-Geral e Comitê de Equidade; Coexecutores: Corregedoria-Geral, SGRH, ESAP, ASCOM | Anual (mínimo de 2 ações/ano) |
 | **CEQUIDADE** | `E8.O2.KR2` | Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA | Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE) | Mensal até 2030 |
 | **CG** | `E8.O2.KR1` | Revisar metodologicamente o indicador de desvios de conduta e manifestações | Coexecutores: Corregedoria-Geral, Ouvidoria-Geral, Unidade de Gestão da Integridade (UGI) | 90 dias |
 | **CG** | `E8.O2.KR1` | Coletar linha de base histórica de manifestações, denúncias e apurações disciplinares | Coexecutores: Corregedoria-Geral, Ouvidoria-Geral, UGI | 90 dias |
 | **CG** | `E8.O2.KR1` | Elaborar e implantar o Manual de Boas Práticas e Convivência Institucional | Coexecutores: UGI, Ouvidoria-Geral, Corregedoria-Geral, Assessoria de Comunicação (ASCOM) | 150 dias |
 | **CG** | `E8.O2.KR1` | Realizar campanhas institucionais e trilha formativa obrigatória em integridade | Coexecutores: ESAP, ASCOM, Ouvidoria-Geral, Corregedoria-Geral, UGI | Semestral (1ª em 180 dias) |
-| **CG** | `E8.O2.KR1` | Instituir circuito preventivo e reuniões bimestrais de integridade e riscos | Coexecutores: Corregedoria-Geral, Ouvidoria-Geral, UGI, Comitê Permanente de Riscos (CPRI) | Bimestral |
+| **CG** | `E8.O2.KR1` | Instituir circuito preventivo e reuniões bimestrais de integridade e riscos | Coexecutores: Corregedoria-Geral, Ouvidoria-Geral, Comitê de Equidade (CEQUIDADE), UGI, Comitê Permanente de Riscos (CPRI) | Bimestral |
 | **ESAP** | `E7.O2.KR2` | Implantar programa de adequação institucional à LGPD | Líder da Ação: Escola Superior da Advocacia Pública (ESAP); Coexecutores: PGAAE / INOVA e Ouvidoria (OUV – GT-08); Apoio Operacional: Supervisão de Informática (SI) e PGA | 180 dias; consolidação até 2028 |
 | **ESAP** | `E9.O2.KR1` | Promover oficinas práticas semestrais de Oratória Forense, Escuta Ativa/CNV e Media Training | Líder: Escola Superior da Advocacia Pública (ESAP); Coexecutores: PJ, PB, OUV, ASCOM, Comitê de Equidade (CEQUIDADE) | Semestral até 2029 |
-| **PDA** | `E1.O3.KR1` | Definir catálogo de serviços de atendimento e orientação sobre cobrança fiscal de competência da PGE | Líder: Procuradoria da Dívida Ativa (PDA); Coexecutores: NIRF, Ouvidoria (OUV) | 60 dias |
+| **P.SEDUC** | `E4.O1.KR3` | Responder às manifestações da Ouvidoria dentro do prazo legal | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procuradoria da Educação (P.SEDUC) | Contínuo, conforme a demanda |
+| **PDA** | `E1.O3.KR1` | Definir catálogo de serviços de atendimento e orientação sobre cobrança fiscal de competência da PGE | Líder: Procuradoria da Dívida Ativa (PDA); Coexecutor: NIRF; Apoio / Articulação: Ouvidoria (OUV) | 60 dias |
 | **PDA** | `E1.O3.KR1` | Estruturar canal oficial de atendimento custeado pela PGE-MA (aparelho, linha telefônica e conectividade) | Líder: Procuradoria da Dívida Ativa (PDA); Provimento Material: PGA, UGAM; Apoio: Ouvidoria (OUV) | Imediato; contínuo até 2030 |
-| **PDA** | `E1.O3.KR1` | Realizar pesquisa semestral de usabilidade, adaptabilidade e efetividade do atendimento digital | Líder: Procuradoria da Dívida Ativa (PDA); Coexecutores: Ouvidoria (OUV), Assessoria em TIC da PGAAE / INOVA (Suporte: SI) | Semestral, de 2027 a 2030 |
-| **PEDU** | `E4.O1.KR3` | Responder às manifestações da Ouvidoria dentro do prazo legal | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procuradoria da Educação (PEDU) | Contínuo, conforme a demanda |
-| **PGA** | `E4.O1.KR3` | Criar painel de controle dos prazos de Ouvidoria e acesso à informação | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procurador-Geral Adjunto (PGA) | 90 dias |
-| **PGA** | `E4.O1.KR3` | Padronizar o conceito de “retorno conclusivo” | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procurador-Geral Adjunto (PGA) | 90 dias |
-| **PGA** | `E4.O1.KR3` | Realizar revisão mensal das manifestações pendentes e reincidentes | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procurador-Geral Adjunto (PGA) | Mensal |
+| **PDA** | `E1.O3.KR1` | Realizar pesquisa semestral de usabilidade, adaptabilidade e efetividade do atendimento digital | Líder: Procuradoria da Dívida Ativa (PDA); Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA (Suporte: SI); Apoio / Articulação: Ouvidoria (OUV) | Semestral, de 2027 a 2030 |
 | **PGA** | `E7.O2.KR2` | Implantar programa de adequação institucional à LGPD | Líder da Ação: Escola Superior da Advocacia Pública (ESAP); Coexecutores: PGAAE / INOVA e Ouvidoria (OUV – GT-08); Apoio Operacional: Supervisão de Informática (SI) e PGA | 180 dias; consolidação até 2028 |
+| **PGA** | `E4.O1.KR3` | Responder tempestivamente e com retorno conclusivo às manifestações da Ouvidoria endereçadas às unidades administrativas (PGA) | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procurador-Geral Adjunto (PGA) | Contínuo até 2030 |
 | **PGAAE** | `E4.O1.KR3` | Apoiar a Ouvidoria com painel de controle de prazos e responder tempestivamente demandas endereçadas à PGAAE | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: PGAAE / INOVA (Suporte: SI) | 90 dias para painel; contínuo até 2030 |
 | **PGAAE** | `E9.O1.KR2` | Apoiar estudos e iniciativas de retenção, qualificação e valorização de assessores e residentes | Líder da Meta: SGRH; Coexecutores: PGA, ESAP, PGAAE, CG, OUV, CEQUIDADE | Ciclo anual até 2030 |
 | **PGAAE** | `E7.O2.KR2` | Implantar programa de adequação institucional à LGPD | Líder da Ação: Escola Superior da Advocacia Pública (ESAP); Coexecutores: PGAAE / INOVA e Ouvidoria (OUV – GT-08); Apoio Operacional: Supervisão de Informática (SI) e PGA | 180 dias; consolidação até 2028 |
 | **PGAAE** | `E8.O2.KR2` | Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA | Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE) | Mensal até 2030 |
 | **PPIMA** | `E4.O1.KR3` | Atender com celeridade e resposta conclusiva as demandas da Ouvidoria | Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procuradoria do Patrimônio Imobiliário e Meio Ambiente (PPIMA) | Contínuo, conforme demanda |
-| **SGRH** | `E8.O2.KR1` | Atualizar o Código de Ética e instituir canal seguro de combate ao assédio e discriminação (Eixo V - Despacho SEI 018120848) | Líder: SGRH; Coexecutores: Ouvidoria, Corregedoria-Geral, UGAM | 180 dias / Contínuo |
+| **SGRH** | `E8.O2.KR1` | Atualizar o Código de Ética e instituir canal seguro de combate ao assédio e discriminação (Eixo V - Despacho SEI 018120848) | Líder: SGRH; Coexecutores: Ouvidoria, Corregedoria-Geral, Comitê de Equidade (CEQUIDADE) | 180 dias / Contínuo |
 
 ## 4. Termo / Despacho Padrão de Homologação no SEI
 

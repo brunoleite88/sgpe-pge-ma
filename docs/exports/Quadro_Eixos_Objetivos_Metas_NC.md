@@ -4,4 +4,4 @@
 
 | Eixo | Cód. Obj | Objetivo Estratégico | Cód. KR | Meta (KR) | Total Ações |
 | :--- | :---: | :--- | :---: | :--- | :---: |
-| E1 – Eixo Estratégico 1 – Otimização da Arrecadação e Recuperação da Dívida Ativa | `E1.O1` | O1: Reduzir o montante de precatórios e requisições de pequeno valor | `E1.O1.KR2` | [E1.O1.KR2] KR2: Reduzir em 90% os bloqueios judiciais e pagamentos duplicados de RPVs até 2027 | 7 |
+| E1 – Eixo Estratégico 1 – Otimização da Arrecadação e Recuperação da Dívida Ativa | `E1.O1` | O1: Reduzir o montante de precatórios e requisições de pequeno valor | `E1.O1.KR2` | [E1.O1.KR2] KR2: Reduzir em 90% os bloqueios judiciais e pagamentos duplicados de RPVs até 2027 | 4 |

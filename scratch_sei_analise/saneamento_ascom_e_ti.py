@@ -21,7 +21,7 @@ CONS_DIR = os.path.join(BASE_DIR, "Planilhas_Pos_Comparacao_Consolidadas")
 
 UNIT_FOLDERS = {
     "ASCOM": "Assessoria de Comunicação",
-    "ASJUR": "Assessoria Jurídica",
+    "PGACG": "Assessoria Jurídica",
     "CEQUIDADE": "Comitê de Equidade",
     "CG": "Corregedoria-Geral",
     "CS": "Conselho Superior",
@@ -36,7 +36,7 @@ UNIT_FOLDERS = {
     "PB": "Procuradoria de Brasília",
     "PCF": "Procuradoria do Contencioso Fiscal",
     "PDA": "Procuradoria da Dívida Ativa",
-    "PEDU": "Procuradoria da Educação",
+    "P.SEDUC": "Procuradoria da Educação",
     "PERJP": "Procuradoria de Execuções e Requisições Judiciais de Pagamento",
     "PGA": "Procurador-Geral Adjunto",
     "PGAAE": "Procurador-Geral Adjunta para Assuntos Estratégicos (PGAAE)",
@@ -47,8 +47,8 @@ UNIT_FOLDERS = {
     "PPIMA": "Procuradoria do Patrimônio Imobiliário e Meio Ambiente",
     "PRI": "Procuradoria Regional de Imperatriz",
     "PRT": "Procuradoria Regional de Timon",
-    "PSAU": "Procuradoria da Saúde",
-    "PSP": "Procuradoria da Segurança Pública",
+    "P.SES": "Procuradoria da Saúde",
+    "P.SSP": "Procuradoria da Segurança Pública",
     "PT": "Procuradoria Trabalhista",
     "SCC": "Serviço de Controle de Contratos",
     "SCCF": "Serviço de Controle Contábil-Financeiro",

@@ -142,7 +142,7 @@ UNIT_META = {
         "responsavel": "Dr. André Vila Verde",
         "pauta_reuniao": "Unidade-Modelo nos 3 Ps: Regra D-3, Agenda Compartilhada SPA, escala de memoriais/sustentações no TJMA, Relatório de Teses (50+ págs.), Sistema Bacelar e acordo de dativos."
     },
-    "PEDU": {
+    "P.SEDUC": {
         "nome": "Procuradoria da Educação",
         "tipo": "Procuradoria Especializada",
         "bloco_3ps": "Bloco A (Pós-Reunião)",
@@ -151,7 +151,7 @@ UNIT_META = {
         "responsavel": "Dr. Felipe Nina",
         "pauta_reuniao": "Monitoramento SPA-PJe (alerta D-5 / protocolo D-2), carteira no Monitor PGE, checklist REsp/RE e reuniões trimestrais com SEDUC e IPREV."
     },
-    "PSP": {
+    "P.SSP": {
         "nome": "Procuradoria da Segurança Pública",
         "tipo": "Procuradoria Especializada",
         "bloco_3ps": "Bloco A (Pós-Reunião)",
@@ -187,7 +187,7 @@ UNIT_META = {
         "responsavel": "Dr. Ricardo Séllos",
         "pauta_reuniao": "Inversão da Lógica Recursal, memoriais/sustentações no STF/STJ/TST, Relatório Semestral de Superação de Óbices (Súmulas 7/STJ e 279/STF) sem devolução operacional à origem (evitando retrabalho, mantendo ideia pedagógica para oficinas c/ ESAP/PGAAJ)."
     },
-    "PSAU": {
+    "P.SES": {
         "nome": "Procuradoria da Saúde",
         "tipo": "Procuradoria Especializada",
         "bloco_3ps": "Bloco A (Pós-Reunião)",
@@ -223,8 +223,8 @@ UNIT_META = {
         "responsavel": "Dr. Francisco Beolândio",
         "pauta_reuniao": "Plano enxuto focado em 100% de tempestividade nas ACPs e assistências ao MP (E5.O6.KR1), parametrização do SPA, saneamento de falsos positivos no Dashboard e trilhas de investigação patrimonial/IA."
     },
-    "ASJUR": {
-        "nome": "Assessoria Jurídica dos Procuradores-Gerais Adjuntos",
+    "PGACG": {
+        "nome": "Procuradoria-Geral Adjunta da Consultoria-Geral",
         "tipo": "Consultivo Superior",
         "bloco_3ps": "Bloco A (Escopo Consultivo)",
         "status_reuniao": "Respondido no SEI",
@@ -508,10 +508,10 @@ INITIAL_GTS = [
         "tipo": "Projeto Estruturante",
         "krs_vinculados": "E2.O1.KR2, E5.O5.KR1, E5.O6.KR1, E7.O1.KR1",
         "lider": "PGAAE (Assessoria em TIC) / INOVA",
-        "unidades_participantes": "PGAAE, INOVA, SI, SDD, PJEFP, PB, PSAU, PJ, CG",
+        "unidades_participantes": "PGAAE, INOVA, SI, SDD, PJEFP, PB, P.SES, PJ, CG",
         "status": "Em Execução Prioritária",
         "prazo": "Imediato / Contínuo 2027–2030",
-        "objetivo": "Eliminar o delay de 5 a 7 dias na captura de intimações entre PJe/Portais e SPA, assegurar estabilidade noturna do SPA, governar mudanças de layout com aviso prévio (demanda PJEFP/PSAU/PB) e expandir o uso do MINUTIA e robôs de triagem.",
+        "objetivo": "Eliminar o delay de 5 a 7 dias na captura de intimações entre PJe/Portais e SPA, assegurar estabilidade noturna do SPA, governar mudanças de layout com aviso prévio (demanda PJEFP/P.SES/PB) e expandir o uso do MINUTIA e robôs de triagem.",
         "entregaveis_json": json.dumps([
             {"item": "Separação estrita de competências nas 41 planilhas: Sistemas/IA/BI (TIC PGAAE/INOVA) vs. Infra/Redes/Backup (SI)", "concluido": True},
             {"item": "Memorando Intersetorial SEI nº 01 elaborado para TIC/Coordenação do SPA e SI", "concluido": True},
@@ -525,7 +525,7 @@ INITIAL_GTS = [
         "tipo": "Grupo de Trabalho Compartilhado",
         "krs_vinculados": "E5.O1.KR2, E5.O2.KR2, E9.O2.KR1",
         "lider": "PB / PGAAJ / SGA",
-        "unidades_participantes": "PB, PGAAJ, SGA, ESAP, PJ, PEDU, PSP, PPIMA, PSAU, PT, PA, PDA, PCF, PERJP",
+        "unidades_participantes": "PB, PGAAJ, SGA, ESAP, PJ, P.SEDUC, P.SSP, PPIMA, P.SES, PT, PA, PDA, PCF, PERJP",
         "status": "Em Implantação",
         "prazo": "Semestral (2027–2030)",
         "objetivo": "Implantar a Inversão da Lógica Recursal, produzir o Relatório Semestral de Superação de Óbices (sem devolução operacional de agravos à origem para evitar retrabalho, discutindo o modelo didático em oficinas com ESAP/PGAAJ) e operar o revezamento virtual de sustentações orais nos Tribunais Superiores.",
@@ -557,7 +557,7 @@ INITIAL_GTS = [
         "tipo": "Grupo de Trabalho Compartilhado",
         "krs_vinculados": "E6.O1.KR1, E6.O1.KR2",
         "lider": "ASCOM",
-        "unidades_participantes": "ASCOM, SGA, GAB, PJ, PEDU, PSP, PPIMA, PJEFP, PB, PSAU, PT, PA, PDA, PCF, PERJP, PRI, PRT",
+        "unidades_participantes": "ASCOM, SGA, GAB, PJ, P.SEDUC, P.SSP, PPIMA, PJEFP, PB, P.SES, PT, PA, PDA, PCF, PERJP, PRI, PRT",
         "status": "Pronto para Portaria Normativa",
         "prazo": "60 dias para Portaria / Quinzenal contínuo",
         "objetivo": "Garantir o envio quinzenal de decisões judiciais, acordos e teses de impacto pelas Especializadas à ASCOM, além do mapeamento e corte das sustentações orais gravadas nos canais oficiais do YouTube dos Tribunais (sugestão SGA/Dr. Francisco Beolândio).",
@@ -637,7 +637,7 @@ def classify_3ps(kr_code: str) -> str:
 
 UNIT_ALIASES = {
     "ASCOM": ["ASCOM", "Assessoria de Comunicação", "Comunicação"],
-    "ASJUR": ["ASJUR", "Assessoria Jurídica", "Consultoria Geral", "Consultoria-Geral", "Assessoria Especial"],
+    "PGACG": ["PGACG", "ASJUR", "Assessoria Jurídica", "Consultoria Geral", "Consultoria-Geral", "Assessoria Especial"],
     "CEQUIDADE": ["CEQUIDADE", "CDE", "Comitê de Equidade", "Equidade"],
     "CG": ["CG", "Corregedoria-Geral", "Corregedoria"],
     "CS": ["CS", "Conselho Superior da PGE", "Conselho Superior", "Conselho"],
@@ -652,7 +652,7 @@ UNIT_ALIASES = {
     "PB": ["PB", "Procuradoria de Brasília", "Brasília", "Brasilia"],
     "PCF": ["PCF", "Procuradoria do Contencioso Fiscal", "Contencioso Fiscal"],
     "PDA": ["PDA", "Procuradoria da Dívida Ativa", "Dívida Ativa"],
-    "PEDU": ["PEDU", "Procuradoria da Educação", "Educação"],
+    "P.SEDUC": ["P.SEDUC", "PEDU", "Procuradoria da Educação", "Educação"],
     "PERJP": ["PERJP", "Procuradoria de Execuções", "Requisições Judiciais de Pagamento", "Execuções"],
     "PGA": ["PGA", "Procurador-Geral Adjunto", "Assuntos Administrativos"],
     "PGAAE": ["PGAAE", "Assuntos Estratégicos", "Assessoria em TIC da PGAAE", "INOVA"],
@@ -663,8 +663,8 @@ UNIT_ALIASES = {
     "PPIMA": ["PPIMA", "Patrimônio Imobiliário", "Meio Ambiente"],
     "PRI": ["PRI", "Regional de Imperatriz", "Imperatriz"],
     "PRT": ["PRT", "Regional de Timon", "Timon"],
-    "PSAU": ["PSAU", "Procuradoria da Saúde", "Saúde"],
-    "PSP": ["PSP", "Segurança Pública", "Segurança"],
+    "P.SES": ["P.SES", "PSAU", "Procuradoria da Saúde", "Saúde"],
+    "P.SSP": ["P.SSP", "PSP", "Segurança Pública", "Segurança"],
     "PT": ["PT", "Procuradoria Trabalhista", "Trabalhista"],
     "SCC": ["SCC", "Controle de Contratos", "Contratos e Convênios"],
     "SCCF": ["SCCF", "Controle Contábil-Financeiro", "Controle Financeiro"],
@@ -1152,9 +1152,9 @@ def get_3ps_matrix():
     conn = get_conn()
     cur = conn.cursor()
     especializadas = [
-        "PJ", "PEDU", "PSP", "PPIMA", "PJEFP", "PB", "PSAU",
+        "PJ", "P.SEDUC", "P.SSP", "PPIMA", "PJEFP", "PB", "P.SES",
         "PT", "PA", "PDA", "PCF", "PERJP", "PRI", "PRT",
-        "NCIA", "ASJUR"
+        "NCIA", "PGACG"
     ]
     result = []
     for sig in especializadas:
@@ -2390,7 +2390,7 @@ def exportar_relatorio(
             # Metodologia Saneada: Relatório 8 exibe Metas (KRs) com Liderança Direta da unidade
             # + Diretrizes Institucionais Obrigatórias dos 3 Ps (Perda Zero E5.O6.KR1, Presença em Tribunais E5.O1.KR2, Padronização de Peças E7.O1.KR1) para Especializadas/Regionais/NCIA (e E7.O1.KR1 para ASJUR).
             # Exceção acordada: E7.O2.KR2 (ação 7a LGPD) permanece na planilha/matriz sob liderança da ESAP, mas oculta no Quadro de Metas da ESAP (enunciado do KR trata de contingência/backup de TIC da SI).
-            unidades_3ps = {"PA", "PB", "PCF", "PDA", "PEDU", "PERJP", "PJ", "PJEFP", "PPIMA", "PRI", "PRT", "PSAU", "PSP", "PT", "NCIA"}
+            unidades_3ps = {"PA", "PB", "PCF", "PDA", "P.SEDUC", "PERJP", "PJ", "PJEFP", "PPIMA", "PRI", "PRT", "P.SES", "P.SSP", "PT", "NCIA"}
             krs_3ps = {"E5.O6.KR1", "E5.O1.KR2", "E7.O1.KR1"}
             acoes_u = [
                 a for a in all_acoes
@@ -2399,7 +2399,7 @@ def exportar_relatorio(
                 and (
                     a["papel_unidade"] == "Líder"
                     or (sigla in unidades_3ps and a["kr_codigo"] in krs_3ps)
-                    or (sigla == "ASJUR" and a["kr_codigo"] == "E7.O1.KR1")
+                    or (sigla == "PGACG" and a["kr_codigo"] == "E7.O1.KR1")
                 )
             ]
             if not acoes_u:
