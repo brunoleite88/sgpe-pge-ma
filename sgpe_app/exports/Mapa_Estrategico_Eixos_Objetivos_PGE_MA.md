@@ -8,7 +8,7 @@
 | **E1** | Eixo Estratégico 1 – Otimização da Arrecadação e Recuperação da Dívida Ativa | `E1.O4` | O4: Fortalecer a Identificação e Recuperação de Ativos Fiscais | 1 | 2 | PCF |
 | **E1** | Eixo Estratégico 1 – Otimização da Arrecadação e Recuperação da Dívida Ativa | `E1.O5` | O5: Ampliar a utilização de ferramentas de inteligência fiscal | 1 | 10 | NIRF, PDA, PGAAE |
 | **E2** | Eixo Estratégico 2 – Eficiência Administrativa e Redução de Custos Operacionais | `E2.O1` | O1: Reduzir custos operacionais | 2 | 33 | PGA, PGAAE, SCC, SGT, SI, SMP, UGAM |
-| **E2** | Eixo Estratégico 2 – Eficiência Administrativa e Redução de Custos Operacionais | `E2.O2` | O2: Otimizar a gestão de compras, contratos e pessoas | 3 | 34 | CSL, PGA, SCC, SGRH, SMP, UGAM |
+| **E2** | Eixo Estratégico 2 – Eficiência Administrativa e Redução de Custos Operacionais | `E2.O2` | O2: Otimizar a gestão de compras, contratos e pessoas | 3 | 57 | CSL, GAB, PGA, PGAAE, PGACG, PGARI, SCC, SGRH, SI, SMP, UGAM |
 | **E3** | Eixo Estratégico 3 – Sustentabilidade Orçamentária e Captação de Recursos | `E3.O1` | O1: Ampliar fontes de receita e otimizar a execução orçamentária | 3 | 40 | ESAP, PGA, PGAAE, PGARI, SCC, SCCF, SEO, SI, UGAM, USF |
 | **E4** | Eixo Estratégico 4 – Excelência no Atendimento e Satisfação do Usuário | `E4.O1` | O1: Aperfeiçoar o atendimento e a experiência do usuário dos serviços da PGE | 2 | 26 | CEQUIDADE, OUV, P.SEDUC, P.SES, P.SSP, PA, PCF, PDA, PGA, PGAAE, PGAAJ, PGACG, PJ, PPIMA, PT |
 | **E5** | Eixo Estratégico 5 – Eficiência Processual, Resolutividade e Defesa Estratégica | `E5.O1` | O1: Aprimorar a gestão de processos estratégicos | 3 | 85 | NCIA, P.SEDUC, P.SES, P.SSP, PA, PB, PCF, PDA, PERJP, PGAAJ, PJ, PJEFP, PPIMA, PRI, PRT, PT, SGA |
@@ -23,7 +23,7 @@
 | **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O1` | O1: Adotar ferramentas de Inteligência Artificial e automação | 1 | 29 | ESAP, NCIA, P.SEDUC, P.SES, P.SSP, PA, PB, PCF, PDA, PERJP, PGAAE, PGACG, PJ, PJEFP, PPIMA, PRI, PRT, PT, SGA, SI |
 | **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O2` | O2: Garantir a segurança da informação, a resiliência da infraestrutura e a continuidade dos serviços de TIC | 1 | 11 | ESAP, OUV, PGA, PGAAE, PJEFP, SI |
 | **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O3` | O3: Fomentar uma cultura de inovação institucional | 2 | 21 | ESAP, GAB, P.SEDUC, P.SES, P.SSP, PA, PCF, PDA, PERJP, PGAAE, PGACG, PT, SGRH, SI |
-| **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O4` | O4: Institucionalizar a Governança de TIC | 1 | 5 | PGA, PGAAE, SI |
+| **E7** | Eixo Estratégico 7 – Transformação Digital e Inovação Tecnológica | `E7.O4` | O4: Institucionalizar a Governança de TIC | 1 | 6 | CSL, PGA, PGAAE, SI |
 | **E8** | Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade | `E8.O1` | O1: Promover a sustentabilidade ambiental e a equidade | 3 | 37 | CEQUIDADE, CG, CS, GAB, SGRH, SGT, SMP |
 | **E8** | Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade | `E8.O2` | O2: Fortalecer a Governança e a Integridade Institucional | 3 | 25 | ASCOM, CEQUIDADE, CG, OUV, PGAAE, PGAAJ, SGA, SGRH |
 | **E9** | Eixo Estratégico 9 – Valorização Profissional e Desenvolvimento de Pessoas | `E9.O1` | O1: Promover a valorização, o bem-estar e a retenção de talentos | 3 | 22 | PGAAE, SGRH, SGT |

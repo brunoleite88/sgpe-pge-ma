@@ -389,10 +389,10 @@ UNIT_META = {
         "nome": "Comissão Setorial de Licitação",
         "tipo": "Unidade de Contratações",
         "bloco_3ps": "Contratações Públicas",
-        "status_reuniao": "Reunião Realizada",
-        "processo_sei": "Verificar SEI",
-        "responsavel": "Presidência da CSL",
-        "pauta_reuniao": "Padronização de artefatos da Lei 14.133/2021, licitações do Profisco III/BID (E3.O1.KR3), compras sustentáveis (E8.O1.KR2) e Painel Compartilhado de Visibilidade Intersetorial (CSL, SCC, SMP e TI)."
+        "status_reuniao": "Respondido no SEI",
+        "processo_sei": "2026.11103.07182",
+        "responsavel": "Rayssa Fernanda Cunha Costa França (Memorando nº 11/2026)",
+        "pauta_reuniao": "Linha de base 207 → ~145 dias até jan/2028 (E2.O2.KR1), segregação DFD/ETP/TR, manifestação jurídica referencial PGACG, política SEI/STARTGOV, nota técnica decretos estaduais, conformidade prévia e capacitação (E2.O2.KR2), calendário/PCA (E2.O2.KR3), recomposição art. 8º Lei 14.133 (E5.O7.KR1) e compatibilização PACTI×PCA (E7.O4.KR1)."
     },
     "SCC": {
         "nome": "Serviço de Contratos e Convênios",
