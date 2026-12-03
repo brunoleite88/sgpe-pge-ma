@@ -1,7 +1,7 @@
 {
   "overview": {
     "total_unidades": 41,
-    "total_acoes": 828,
+    "total_acoes": 829,
     "total_krs": 51,
     "qtd_reunioes_pendentes": 3,
     "qtd_reunioes_realizadas": 26,
@@ -71,7 +71,7 @@
         "titulo_planilha_1": "PROPOSTA DE PLANO DE AÇÃO – ASSESSORIA DE COMUNICAÇÃO (ASCOM)",
         "titulo_planilha_2": "Adequada ao Plano de Ação Estratégico (Manifestação SEI nº 20/2026)",
         "total_acoes": 13,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "CEQUIDADE",
@@ -87,7 +87,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – CEQUIDADE (COMITÊ DE EQUIDADE)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 17,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "CG",
@@ -135,7 +135,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – CSL (COMISSÃO SETORIAL DE LICITAÇÃO)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 24,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "ESAP",
@@ -166,8 +166,8 @@
         "notas_reuniao": "",
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – GAB (GABINETE DO PROCURADOR-GERAL)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
-        "total_acoes": 13,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "total_acoes": 14,
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "NC",
@@ -231,7 +231,7 @@
         "titulo_planilha_1": "PROPOSTA DE PLANO DE AÇÃO – OUVIDORIA (REVISADA)",
         "titulo_planilha_2": "Adequada ao Plano de Ação Estratégico (Manifestação SEI nº 19/2026)",
         "total_acoes": 14,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "P.SEDUC",
@@ -263,7 +263,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – P.SES (PROCURADORIA DA SAÚDE)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 16,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "P.SSP",
@@ -391,7 +391,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PGAAE (PROCURADOR-GERAL ADJUNTA PARA ASSUNTOS ESTRATÉGICOS (PGAAE))",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 63,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "PGAAJ",
@@ -631,7 +631,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – SGRH (SERVIÇO DE GESTÃO DE RECURSOS HUMANOS)",
         "titulo_planilha_2": "Classificação formal e Estruturação Executiva em 5 Eixos (Despacho SEI nº 018120848 - Processo 2026.11103.07207)",
         "total_acoes": 53,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "SGT",
@@ -760,7 +760,7 @@
       {
         "eixo_cod": "E8",
         "eixo": "Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade",
-        "qtd_acoes": 62,
+        "qtd_acoes": 63,
         "qtd_krs": 6
       },
       {
@@ -1128,8 +1128,8 @@
         "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
         "eixo": "Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade",
         "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
-        "qtd_acoes": 7,
-        "qtd_unidades": 4
+        "qtd_acoes": 8,
+        "qtd_unidades": 5
       },
       {
         "kr_codigo": "E8.O2.KR3",
@@ -1191,7 +1191,7 @@
       "kr_codigo": "E6.O1.KR1",
       "kr_texto_completo": "[E6.O1.KR1] KR1: Aumentar em 20% a taxa de engajamento da PGE nas mídias institucionais até 2029",
       "acao": "Avaliar viabilidade técnica de aprimoramento das métricas da Extranet junto à TIC",
-      "subacao": "Avaliar, em conjunto com a Assessoria em TIC da PGAAE / INOVA (com suporte de infraestrutura da SI), a viabilidade técnica de aprimoramento das métricas da Extranet institucional, inclusive visualizações e, se tecnicamente possível, permanência nos comunicados. Por se tratar de canal de comunicação interna, submeter à coordenação do Planejamento a adequação de sua vinculação ao Eixo 6, sem prejuízo das prioridades da comunicação externa.",
+      "subacao": "Avaliar, em conjunto com a Assessoria em TIC da PGAAE / INOVA (com suporte de infraestrutura da SI), a viabilidade técnica de aprimoramento das métricas da Extranet institucional — inclusive visualizações, estrutura de mural oficial (articulada a E8.O2.KR2) e permanência nos comunicados — submetendo à coordenação do Planejamento a compatibilização entre Eixo 6 e Eixo 8.",
       "responsaveis": "Líder: Assessoria de Comunicação (ASCOM); Coexecutores: Assessoria em TIC da PGAAE / INOVA (Suporte de Infraestrutura: SI)",
       "prazo": "90 dias",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -1418,13 +1418,13 @@
       "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
       "kr_codigo": "E8.O2.KR2",
       "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-      "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-      "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-      "prazo": "Mensal até 2030",
+      "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+      "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+      "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Líder",
-      "unidades_parceiras": "CEQUIDADE,OUV,PGAAE",
+      "unidades_parceiras": "CEQUIDADE,GAB,OUV,PGAAE,SGRH",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Assessoria de Comunicação",
       "status_reuniao": "Reunião Realizada"
@@ -1722,13 +1722,13 @@
       "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
       "kr_codigo": "E8.O2.KR2",
       "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-      "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-      "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-      "prazo": "Mensal até 2030",
+      "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+      "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+      "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Coexecutor",
-      "unidades_parceiras": "ASCOM,OUV,PGAAE",
+      "unidades_parceiras": "ASCOM,GAB,OUV,PGAAE,SGRH",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Comitê de Diversidade e Equidade",
       "status_reuniao": "Reunião Realizada"
@@ -2141,7 +2141,7 @@
       "kr_codigo": "E2.O2.KR1",
       "kr_texto_completo": "[E2.O2.KR1] KR1: Reduzir em 30% o tempo médio dos processos licitatórios até 2028",
       "acao": "Mapear, aprovar e publicar o fluxo completo de contratações da PGE-MA (AS-IS e TO-BE)",
-      "subacao": "Desenhar um fluxo para cada tipo de processo (licitação centralizada na SALIC, dispensa, inexigibilidade, adesão a ARP e prorrogação/aditivo), com responsável, documento de entrada/saída e prazo-alvo, distinguindo as etapas internas (governabilidade direta da PGE-MA) das etapas externas (SEAD/SALIC, Gabinete do Governador, ATI/MA, SEPLAN); aprovar o fluxo por ato do Procurador-Geral e publicá-lo na intranet e na Base de Conhecimento do SEI com fluxograma visual para as áreas demandantes.",
+      "subacao": "Desenhar um fluxo para cada tipo de processo (licitação centralizada na SALIC, dispensa, inexigibilidade, adesão a ARP e prorrogação/aditivo), com responsável, documento de entrada/saída e prazo-alvo, distinguindo as etapas internas (governabilidade direta da PGE-MA) das etapas externas (SEAD/SALIC, Gabinete do Governador, ATI/MA, SEPLAN); aprovar o fluxo por ato do Procurador-Geral e publicá-lo na Extranet e na Base de Conhecimento do SEI com fluxograma visual para as áreas demandantes.",
       "responsaveis": "Líderes da Meta: Comissão Setorial de Licitação (CSL) e PGA; Coexecutores: UGAM, PGACG, PGAAE, SCC",
       "prazo": "Fluxo AS-IS até 31/03/2027; fluxo TO-BE aprovado e publicado até 30/06/2027",
       "pilar_3ps": "Outros Eixos / Governança",
@@ -3140,6 +3140,25 @@
       "status_reuniao": "Reunião Realizada"
     },
     {
+      "id": 13936,
+      "sigla_unidade": "GAB",
+      "ordem": 14,
+      "eixo": "Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade",
+      "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
+      "kr_codigo": "E8.O2.KR2",
+      "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
+      "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+      "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+      "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
+      "pilar_3ps": "Outros Eixos / Governança",
+      "papel_unidade": "Coexecutor",
+      "unidades_parceiras": "ASCOM,CEQUIDADE,OUV,PGAAE,SGRH",
+      "status_execucao": "Não Iniciada",
+      "nome_unidade": "Gabinete do Procurador-Geral do Estado",
+      "status_reuniao": "Reunião Realizada"
+    },
+    {
       "id": 12725,
       "sigla_unidade": "NC",
       "ordem": 1,
@@ -4021,13 +4040,13 @@
       "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
       "kr_codigo": "E8.O2.KR2",
       "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-      "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-      "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-      "prazo": "Mensal até 2030",
+      "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+      "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+      "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Líder",
-      "unidades_parceiras": "ASCOM,CEQUIDADE,PGAAE",
+      "unidades_parceiras": "ASCOM,CEQUIDADE,GAB,PGAAE,SGRH",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Ouvidoria-Geral da PGE",
       "status_reuniao": "Reunião Realizada"
@@ -4610,7 +4629,7 @@
       "objetivo": "O3: Fomentar uma cultura de inovação institucional",
       "kr_codigo": "E7.O3.KR1",
       "kr_texto_completo": "[E7.O3.KR1] KR1: Implementar 4 projetos estratégicos de inovação e modernização até 2030",
-      "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Intranet",
+      "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Extranet",
       "subacao": "Elaborar e submeter propostas operacionais inovadoras (como assistente de triagem da saúde e sistema de resposta rápida a liminares de leitos) nos ciclos do Inova PGE, participando ativamente dos editais institucionais.",
       "responsaveis": "Líder da Meta: Procuradoria-Geral Adjunta para Assuntos Estratégicos (PGAAE); Apoio / Usuário Piloto: Procuradoria da Saúde (P.SES)",
       "prazo": "Ciclos anuais / 1ª submissão em 60 dias",
@@ -9816,13 +9835,13 @@
       "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
       "kr_codigo": "E8.O2.KR2",
       "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-      "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-      "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-      "prazo": "Mensal até 2030",
+      "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+      "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+      "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+      "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Líder",
-      "unidades_parceiras": "ASCOM,CEQUIDADE,OUV",
+      "unidades_parceiras": "ASCOM,CEQUIDADE,GAB,OUV,SGRH",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Procuradoria-Geral Adjunta para Assuntos Estratégicos",
       "status_reuniao": "Reunião Realizada"
@@ -15726,12 +15745,12 @@
       "kr_codigo": "E9.O1.KR1",
       "kr_texto_completo": "[E9.O1.KR1] KR1: Alcançar e manter índice de satisfação do clima organizacional igual ou superior a 80% até 2030",
       "acao": "Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
-      "subacao": "Criar e manter grupo/lista de transmissão oficial no WhatsApp gerido pelo SGRH para envio tempestivo de comunicados de recursos humanos, feriados, ponto eletrônico e cursos da ESAP aos servidores lotados fora da sede (como a PJEFP no Fórum Des. José Sarney).",
+      "subacao": "Publicar os avisos funcionais (recursos humanos, feriados, ponto eletrônico, editais e cursos da ESAP) no mural oficial da Extranet (E8.O2.KR2) e reforçá-los via grupo/lista de transmissão oficial no WhatsApp gerida pelo SGRH para servidores das unidades descentralizadas (Fórum Des. José Sarney e Regionais).",
       "responsaveis": "Líder: Serviço de Gestão de Recursos Humanos (SGRH); Coexecutores: PJEFP, Procuradorias Regionais (PRI/PRT), ASCOM, ESAP",
       "prazo": "60 dias / Contínuo",
       "pilar_3ps": "Outros Eixos / Governança",
       "papel_unidade": "Líder",
-      "unidades_parceiras": "ASCOM,ESAP,PJEFP,PRI,PRT",
+      "unidades_parceiras": "ASCOM,ESAP,PGAAE,PJEFP,PRI,PRT",
       "status_execucao": "Planejado (2027–2030)",
       "nome_unidade": "Serviço de Gestão de Recursos Humanos",
       "status_reuniao": "Respondido no SEI"
@@ -21844,7 +21863,7 @@
         "nome": "Gabinete do Procurador-Geral do Estado",
         "tipo": "Cúpula Diretiva",
         "status_reuniao": "Reunião Realizada",
-        "total_acoes": 13
+        "total_acoes": 14
       },
       {
         "sigla": "NC",
@@ -22280,11 +22299,12 @@
       {
         "from": "CEQUIDADE",
         "to": "SGRH",
-        "weight": 24,
+        "weight": 25,
         "krs": [
           "E8.O1.KR2",
           "E8.O1.KR3",
           "E8.O2.KR1",
+          "E8.O2.KR2",
           "E9.O2.KR1"
         ],
         "exemplos": [
@@ -22293,6 +22313,29 @@
           "[CEQUIDADE -> SGRH | E8.O1.KR2] Instituir grupo de trabalho setorial para barreiras de acesso à liderança",
           "[CEQUIDADE -> SGRH | E8.O1.KR2] Criar plano de promoção da diversidade em espaços de liderança",
           "[CEQUIDADE -> SGRH | E8.O1.KR2] Coletar linha de base da composição atual da liderança"
+        ]
+      },
+      {
+        "from": "PGAAE",
+        "to": "SGRH",
+        "weight": 25,
+        "krs": [
+          "E5.O5.KR3",
+          "E5.O7.KR1",
+          "E5.O7.KR2",
+          "E7.O3.KR1",
+          "E7.O3.KR3",
+          "E8.O2.KR2",
+          "E9.O1.KR1",
+          "E9.O1.KR2",
+          "E9.O2.KR1"
+        ],
+        "exemplos": [
+          "[SGRH -> PGAAE | E5.O5.KR3] Mapeamento BPMN e definição de SLAs para rotinas de gestão de pessoas (Eixo II - Despacho SEI 018120848)",
+          "[SGRH -> PGAAE | E7.O3.KR1] Implantar o Assentamento Funcional Digital (AFD) e Painel de BI de Gestão de Pessoas (Eixo IV - Despacho SEI 018120848)",
+          "[SGRH -> PGAAE | E5.O5.KR3] Redesenhar funções e distribuição de trabalho por equipe",
+          "[SGRH -> PGAAE | E5.O5.KR3] Implantar sistemática de mensuração de produtividade setorial",
+          "[SGRH -> PGAAE | E5.O7.KR1] Consolidar nota técnica de dimensionamento do quadro da PGE-MA"
         ]
       },
       {
@@ -22355,28 +22398,6 @@
           "[PRT -> PGAAJ | E5.O1.KR3] Aplicar os critérios institucionais de aferição de êxito definidos pela PGAAJ",
           "[PRT -> PGAAJ | E5.O1.KR1] Reestruturar o uso do Monitor PGE como carteira viva de processos estratégicos",
           "[PRT -> PGAAJ | E5.O1.KR1] Especificar requisitos e validar automações setoriais integradas ao Monitor PGE pela PGAAE / INOVA"
-        ]
-      },
-      {
-        "from": "PGAAE",
-        "to": "SGRH",
-        "weight": 23,
-        "krs": [
-          "E5.O5.KR3",
-          "E5.O7.KR1",
-          "E5.O7.KR2",
-          "E7.O3.KR1",
-          "E7.O3.KR3",
-          "E9.O1.KR1",
-          "E9.O1.KR2",
-          "E9.O2.KR1"
-        ],
-        "exemplos": [
-          "[SGRH -> PGAAE | E5.O5.KR3] Mapeamento BPMN e definição de SLAs para rotinas de gestão de pessoas (Eixo II - Despacho SEI 018120848)",
-          "[SGRH -> PGAAE | E7.O3.KR1] Implantar o Assentamento Funcional Digital (AFD) e Painel de BI de Gestão de Pessoas (Eixo IV - Despacho SEI 018120848)",
-          "[SGRH -> PGAAE | E5.O5.KR3] Redesenhar funções e distribuição de trabalho por equipe",
-          "[SGRH -> PGAAE | E5.O5.KR3] Implantar sistemática de mensuração de produtividade setorial",
-          "[SGRH -> PGAAE | E5.O7.KR1] Consolidar nota técnica de dimensionamento do quadro da PGE-MA"
         ]
       },
       {
@@ -22507,6 +22528,25 @@
         ]
       },
       {
+        "from": "GAB",
+        "to": "SGRH",
+        "weight": 18,
+        "krs": [
+          "E5.O7.KR1",
+          "E5.O7.KR2",
+          "E8.O1.KR2",
+          "E8.O2.KR2",
+          "E9.O2.KR1"
+        ],
+        "exemplos": [
+          "[GAB -> SGRH | E5.O7.KR1] Planejar e formalizar os atos de nomeação e posse dos novos servidores concursados",
+          "[GAB -> SGRH | E5.O7.KR2] Adotar providências institucionais e atos executivos para nomeação e posse de Procuradores do Estado",
+          "[GAB -> SGRH | E8.O1.KR2] Adotar diretrizes institucionais de equidade e diversidade na designação de cargos e funções de liderança",
+          "[GAB -> SGRH | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
+          "[SGRH -> GAB | E5.O7.KR1] Consolidar nota técnica de dimensionamento do quadro da PGE-MA"
+        ]
+      },
+      {
         "from": "CSL",
         "to": "PGAAE",
         "weight": 17,
@@ -22529,20 +22569,25 @@
       },
       {
         "from": "GAB",
-        "to": "SGRH",
+        "to": "PGAAE",
         "weight": 17,
         "krs": [
+          "E2.O2.KR1",
+          "E5.O5.KR1",
+          "E5.O5.KR3",
           "E5.O7.KR1",
           "E5.O7.KR2",
-          "E8.O1.KR2",
-          "E9.O2.KR1"
+          "E6.O2.KR1",
+          "E7.O1.KR1",
+          "E7.O3.KR1",
+          "E8.O2.KR2"
         ],
         "exemplos": [
-          "[GAB -> SGRH | E5.O7.KR1] Planejar e formalizar os atos de nomeação e posse dos novos servidores concursados",
-          "[GAB -> SGRH | E5.O7.KR2] Adotar providências institucionais e atos executivos para nomeação e posse de Procuradores do Estado",
-          "[GAB -> SGRH | E8.O1.KR2] Adotar diretrizes institucionais de equidade e diversidade na designação de cargos e funções de liderança",
-          "[GAB -> SGRH | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
-          "[SGRH -> GAB | E5.O7.KR1] Consolidar nota técnica de dimensionamento do quadro da PGE-MA"
+          "[GAB -> PGAAE | E5.O5.KR1] Especificar regras e utilizar o Painel de Controle de prazos administrativos via SEI desenvolvido pela PGAAE / INOVA",
+          "[GAB -> PGAAE | E5.O5.KR3] Implantar sistemática de mensuração de produtividade setorial do Gabinete",
+          "[GAB -> PGAAE | E5.O5.KR3] Revisar e desregulamentar fluxos burocráticos de mero expediente entre Gabinete e Especializadas",
+          "[GAB -> PGAAE | E5.O7.KR1] Planejar e formalizar os atos de nomeação e posse dos novos servidores concursados",
+          "[GAB -> PGAAE | E5.O7.KR2] Adotar providências institucionais e atos executivos para nomeação e posse de Procuradores do Estado"
         ]
       },
       {
@@ -22699,28 +22744,6 @@
           "[CSL -> UGAM | E2.O2.KR1] Padronizar e disponibilizar modelos de documentos da fase preparatória no SEI e STARTGOV",
           "[CSL -> UGAM | E2.O2.KR1] Realizar reunião executiva bimestral de acompanhamento do ciclo de contratações",
           "[CSL -> UGAM | E5.O7.KR1] Formalizar e recompor a estrutura de pessoal e substituição legal da Comissão Setorial de Licitação (CSL)"
-        ]
-      },
-      {
-        "from": "GAB",
-        "to": "PGAAE",
-        "weight": 15,
-        "krs": [
-          "E2.O2.KR1",
-          "E5.O5.KR1",
-          "E5.O5.KR3",
-          "E5.O7.KR1",
-          "E5.O7.KR2",
-          "E6.O2.KR1",
-          "E7.O1.KR1",
-          "E7.O3.KR1"
-        ],
-        "exemplos": [
-          "[GAB -> PGAAE | E5.O5.KR1] Especificar regras e utilizar o Painel de Controle de prazos administrativos via SEI desenvolvido pela PGAAE / INOVA",
-          "[GAB -> PGAAE | E5.O5.KR3] Implantar sistemática de mensuração de produtividade setorial do Gabinete",
-          "[GAB -> PGAAE | E5.O5.KR3] Revisar e desregulamentar fluxos burocráticos de mero expediente entre Gabinete e Especializadas",
-          "[GAB -> PGAAE | E5.O7.KR1] Planejar e formalizar os atos de nomeação e posse dos novos servidores concursados",
-          "[GAB -> PGAAE | E5.O7.KR2] Adotar providências institucionais e atos executivos para nomeação e posse de Procuradores do Estado"
         ]
       },
       {
@@ -23158,6 +23181,22 @@
           "[PA -> PGAAE | E5.O1.KR1] Mapear a carteira de processos estratégicos da PA e manter atualização contínua no Monitor PGE",
           "[PA -> PGAAE | E5.O3.KR1] Instituir programa de advocacia preventiva em contratações públicas estruturantes, concessões e PPPs",
           "[PA -> PGAAE | E5.O3.KR1] Padronizar minutas-padrão da Lei 14.133/2021, enunciados e checklists obrigatórios de conformidade em compras"
+        ]
+      },
+      {
+        "from": "CEQUIDADE",
+        "to": "GAB",
+        "weight": 10,
+        "krs": [
+          "E8.O1.KR2",
+          "E8.O2.KR2"
+        ],
+        "exemplos": [
+          "[CEQUIDADE -> GAB | E8.O1.KR2] Definir metodologia oficial para identificação e acompanhamento de grupos sub-representados",
+          "[CEQUIDADE -> GAB | E8.O1.KR2] Realizar diagnóstico institucional periódico sobre equidade, diversidade e inclusão",
+          "[CEQUIDADE -> GAB | E8.O1.KR2] Instituir grupo de trabalho setorial para barreiras de acesso à liderança",
+          "[CEQUIDADE -> GAB | E8.O1.KR2] Criar plano de promoção da diversidade em espaços de liderança",
+          "[CEQUIDADE -> GAB | E8.O1.KR2] Coletar linha de base da composição atual da liderança"
         ]
       },
       {
@@ -23791,21 +23830,6 @@
         ]
       },
       {
-        "from": "CEQUIDADE",
-        "to": "GAB",
-        "weight": 8,
-        "krs": [
-          "E8.O1.KR2"
-        ],
-        "exemplos": [
-          "[CEQUIDADE -> GAB | E8.O1.KR2] Definir metodologia oficial para identificação e acompanhamento de grupos sub-representados",
-          "[CEQUIDADE -> GAB | E8.O1.KR2] Realizar diagnóstico institucional periódico sobre equidade, diversidade e inclusão",
-          "[CEQUIDADE -> GAB | E8.O1.KR2] Instituir grupo de trabalho setorial para barreiras de acesso à liderança",
-          "[CEQUIDADE -> GAB | E8.O1.KR2] Criar plano de promoção da diversidade em espaços de liderança",
-          "[CEQUIDADE -> GAB | E8.O1.KR2] Coletar linha de base da composição atual da liderança"
-        ]
-      },
-      {
         "from": "GAB",
         "to": "PGARI",
         "weight": 8,
@@ -23895,7 +23919,7 @@
           "[ASCOM -> PGAAE | E6.O1.KR1] Formalizar fluxo prévio de pautas de sustentações orais com apoio tecnológico",
           "[ASCOM -> PGAAE | E6.O1.KR1] Consultar painéis do SPA/BI como fontes complementares de pautas institucionais",
           "[ASCOM -> PGAAE | E6.O1.KR2] Coletar e consolidar a linha de base das métricas digitais da PGE-MA",
-          "[PGAAE -> ASCOM | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA"
+          "[PGAAE -> ASCOM | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA"
         ]
       },
       {
@@ -24221,6 +24245,22 @@
         ]
       },
       {
+        "from": "ASCOM",
+        "to": "GAB",
+        "weight": 6,
+        "krs": [
+          "E6.O1.KR1",
+          "E8.O2.KR2"
+        ],
+        "exemplos": [
+          "[ASCOM -> GAB | E6.O1.KR1] Propor ato normativo disciplinando o fluxo de captação tempestiva de êxitos processuais",
+          "[ASCOM -> GAB | E6.O1.KR1] Planejar e executar a comunicação e a cobertura jornalística dos eventos estratégicos da PGE-MA",
+          "[ASCOM -> GAB | E6.O1.KR1] Instituir fluxo institucional para solicitação de apoio e cobertura de comunicação",
+          "[GAB -> ASCOM | E6.O1.KR1] Fornecer subsídios estratégicos e divulgar atos e conquistas relevantes do Gabinete para cobertura institucional",
+          "[ASCOM -> GAB | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA"
+        ]
+      },
+      {
         "from": "PGA",
         "to": "PGACG",
         "weight": 6,
@@ -24251,7 +24291,7 @@
           "[CEQUIDADE -> OUV | E8.O2.KR1] Coexecutar no mínimo 2 ações institucionais anuais de conscientização e enfrentamento ao assédio moral, sexual e à discriminação",
           "[OUV -> CEQUIDADE | E8.O2.KR1] Contribuir para a elaboração do Manual de Boas Práticas e Integridade da PGE-MA",
           "[OUV -> CEQUIDADE | E8.O2.KR1] Aperfeiçoar fluxo da Ouvidoria Especializada e realizar 2 ações institucionais anuais de conscientização contra assédio moral e sexual",
-          "[OUV -> CEQUIDADE | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA"
+          "[OUV -> CEQUIDADE | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA"
         ]
       },
       {
@@ -24373,7 +24413,7 @@
           "[P.SES -> PGAAE | E5.O5.KR1] Implantar triagem inteligente e distribuição automatizada por matéria no fluxo de entrada de processos",
           "[P.SES -> PGAAE | E7.O1.KR1] Desenvolver banco de minutas inteligentes e robôs de redação para peças e despachos de rotina com suporte de IA corporativa",
           "[P.SES -> PGAAE | E5.O5.KR3] Acompanhar painel de jurimetria e vazão processual da Procuradoria da Secretaria da Saúde (P.SES)",
-          "[P.SES -> PGAAE | E7.O3.KR1] Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Intranet",
+          "[P.SES -> PGAAE | E7.O3.KR1] Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Extranet",
           "[P.SES -> PGAAE | E5.O1.KR3] Estabelecer metodologia institucional de aferição de 'Êxito Qualificado em Saúde Pública'"
         ]
       },
@@ -24876,16 +24916,18 @@
       },
       {
         "from": "ASCOM",
-        "to": "GAB",
+        "to": "SGRH",
         "weight": 4,
         "krs": [
-          "E6.O1.KR1"
+          "E8.O2.KR2",
+          "E9.O1.KR1",
+          "E9.O2.KR1"
         ],
         "exemplos": [
-          "[ASCOM -> GAB | E6.O1.KR1] Propor ato normativo disciplinando o fluxo de captação tempestiva de êxitos processuais",
-          "[ASCOM -> GAB | E6.O1.KR1] Planejar e executar a comunicação e a cobertura jornalística dos eventos estratégicos da PGE-MA",
-          "[ASCOM -> GAB | E6.O1.KR1] Instituir fluxo institucional para solicitação de apoio e cobertura de comunicação",
-          "[GAB -> ASCOM | E6.O1.KR1] Fornecer subsídios estratégicos e divulgar atos e conquistas relevantes do Gabinete para cobertura institucional"
+          "[ASCOM -> SGRH | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
+          "[SGRH -> ASCOM | E9.O1.KR1] Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
+          "[ASCOM -> SGRH | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "[SGRH -> ASCOM | E9.O1.KR1] Manter o calendário anual de ações de integração, saúde e bem-estar (incluindo a Corrida da PGE)"
         ]
       },
       {
@@ -24915,8 +24957,8 @@
         ],
         "exemplos": [
           "[CEQUIDADE -> ASCOM | E8.O2.KR1] Coexecutar no mínimo 2 ações institucionais anuais de conscientização e enfrentamento ao assédio moral, sexual e à discriminação",
-          "[ASCOM -> CEQUIDADE | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-          "[CEQUIDADE -> ASCOM | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "[ASCOM -> CEQUIDADE | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "[CEQUIDADE -> ASCOM | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "[CEQUIDADE -> ASCOM | E8.O1.KR2] Manter requisitos institucionais e ações afirmativas para preservação anual do Selo Platina de Diversidade (FONPED-CONPEG)"
         ]
       },
@@ -24983,6 +25025,22 @@
         ]
       },
       {
+        "from": "GAB",
+        "to": "OUV",
+        "weight": 4,
+        "krs": [
+          "E4.O1.KR3",
+          "E8.O2.KR1",
+          "E8.O2.KR2"
+        ],
+        "exemplos": [
+          "[OUV -> GAB | E4.O1.KR3] Propor fluxo interno institucionalmente validado para encaminhamento e prazos setoriais",
+          "[OUV -> GAB | E8.O2.KR1] Contribuir para a elaboração do Manual de Boas Práticas e Integridade da PGE-MA",
+          "[OUV -> GAB | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "[GAB -> OUV | E8.O2.KR2] Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA"
+        ]
+      },
+      {
         "from": "ASCOM",
         "to": "OUV",
         "weight": 4,
@@ -24993,8 +25051,24 @@
         "exemplos": [
           "[OUV -> ASCOM | E8.O2.KR1] Aperfeiçoar fluxo da Ouvidoria Especializada e realizar 2 ações institucionais anuais de conscientização contra assédio moral e sexual",
           "[OUV -> ASCOM | E8.O2.KR2] Aplicar checklist de transparência e notificar setores para atualização de dados",
-          "[ASCOM -> OUV | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-          "[OUV -> ASCOM | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA"
+          "[ASCOM -> OUV | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "[OUV -> ASCOM | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA"
+        ]
+      },
+      {
+        "from": "OUV",
+        "to": "SGRH",
+        "weight": 4,
+        "krs": [
+          "E8.O2.KR1",
+          "E8.O2.KR2",
+          "E9.O2.KR1"
+        ],
+        "exemplos": [
+          "[OUV -> SGRH | E8.O2.KR1] Aperfeiçoar fluxo da Ouvidoria Especializada e realizar 2 ações institucionais anuais de conscientização contra assédio moral e sexual",
+          "[OUV -> SGRH | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
+          "[SGRH -> OUV | E8.O2.KR1] Atualizar o Código de Ética e instituir canal seguro de combate ao assédio e discriminação (Eixo V - Despacho SEI 018120848)",
+          "[OUV -> SGRH | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA"
         ]
       },
       {
@@ -25369,20 +25443,6 @@
         ]
       },
       {
-        "from": "ASCOM",
-        "to": "SGRH",
-        "weight": 3,
-        "krs": [
-          "E9.O1.KR1",
-          "E9.O2.KR1"
-        ],
-        "exemplos": [
-          "[ASCOM -> SGRH | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
-          "[SGRH -> ASCOM | E9.O1.KR1] Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
-          "[SGRH -> ASCOM | E9.O1.KR1] Manter o calendário anual de ações de integração, saúde e bem-estar (incluindo a Corrida da PGE)"
-        ]
-      },
-      {
         "from": "ESAP",
         "to": "PGACG",
         "weight": 3,
@@ -25521,20 +25581,6 @@
           "[OUV -> SGA | E8.O2.KR1] Assegurar o tratamento e o encaminhamento tempestivo de denúncias para apuração competente",
           "[OUV -> SGA | E8.O2.KR2] Definir metodologia e matriz da Escala de Transparência Interna Adaptada à PGE-MA",
           "[OUV -> SGA | E8.O2.KR2] Realizar avaliação integral anual de transparência e monitoramento semestral de pendências"
-        ]
-      },
-      {
-        "from": "OUV",
-        "to": "SGRH",
-        "weight": 3,
-        "krs": [
-          "E8.O2.KR1",
-          "E9.O2.KR1"
-        ],
-        "exemplos": [
-          "[OUV -> SGRH | E8.O2.KR1] Aperfeiçoar fluxo da Ouvidoria Especializada e realizar 2 ações institucionais anuais de conscientização contra assédio moral e sexual",
-          "[OUV -> SGRH | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
-          "[SGRH -> OUV | E8.O2.KR1] Atualizar o Código de Ética e instituir canal seguro de combate ao assédio e discriminação (Eixo V - Despacho SEI 018120848)"
         ]
       },
       {
@@ -25862,8 +25908,8 @@
         ],
         "exemplos": [
           "[PGAAE -> CEQUIDADE | E9.O1.KR2] Apoiar estudos e iniciativas de retenção, qualificação e valorização de assessores e residentes",
-          "[PGAAE -> CEQUIDADE | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-          "[CEQUIDADE -> PGAAE | E8.O2.KR2] Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA"
+          "[PGAAE -> CEQUIDADE | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "[CEQUIDADE -> PGAAE | E8.O2.KR2] Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA"
         ]
       },
       {
@@ -26067,19 +26113,6 @@
         "exemplos": [
           "[NCIA -> ESAP | E9.O2.KR1] Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
           "[NCIA -> ESAP | E7.O1.KR1] Padronizar modelos de peças em Ações Civis Públicas e manifestações assistidas por IA no SPA"
-        ]
-      },
-      {
-        "from": "GAB",
-        "to": "OUV",
-        "weight": 2,
-        "krs": [
-          "E4.O1.KR3",
-          "E8.O2.KR1"
-        ],
-        "exemplos": [
-          "[OUV -> GAB | E4.O1.KR3] Propor fluxo interno institucionalmente validado para encaminhamento e prazos setoriais",
-          "[OUV -> GAB | E8.O2.KR1] Contribuir para a elaboração do Manual de Boas Práticas e Integridade da PGE-MA"
         ]
       },
       {
@@ -28115,23 +28148,23 @@
         {
           "origem": "PGAAE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "OUV",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "CEQUIDADE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Coexecutor",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "ESAP",
@@ -28202,6 +28235,13 @@
           "acao": "Manter o calendário anual de ações de integração, saúde e bem-estar (incluindo a Corrida da PGE)",
           "papel_origem": "Líder",
           "responsaveis": "Líder: Serviço de Gestão de Recursos Humanos (SGRH); Coexecutores: PGAAE, ASCOM, ESAP"
+        },
+        {
+          "origem": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "PGACG": [
@@ -28798,23 +28838,23 @@
         {
           "origem": "PGAAE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "ASCOM",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "OUV",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "ESAP",
@@ -28822,6 +28862,13 @@
           "acao": "Promover oficinas práticas semestrais de Oratória Forense, Escuta Ativa/CNV e Media Training",
           "papel_origem": "Líder",
           "responsaveis": "Líder: Escola Superior da Advocacia Pública (ESAP); Coexecutores: PJ, PB, OUV, ASCOM, Comitê de Equidade (CEQUIDADE)"
+        },
+        {
+          "origem": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "CG": [
@@ -31466,6 +31513,34 @@
           "responsaveis": "Líder: PGAAE / INOVA; Coexecutores: PT, PGAAJ, GAB, PGA"
         },
         {
+          "origem": "PGAAE",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "origem": "ASCOM",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "origem": "OUV",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "origem": "CEQUIDADE",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
           "origem": "ESAP",
           "kr_codigo": "E6.O1.KR1",
           "acao": "Coordenar calendário anual de eventos acadêmico-institucionais e preparar porta-vozes junto à ASCOM",
@@ -32106,23 +32181,23 @@
         {
           "origem": "PGAAE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "ASCOM",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "CEQUIDADE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Coexecutor",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "ESAP",
@@ -32144,6 +32219,13 @@
           "acao": "Responder tempestivamente e com retorno conclusivo às manifestações da Ouvidoria endereçadas às unidades administrativas (PGA)",
           "papel_origem": "Fornecedor de Insumo / Apoio",
           "responsaveis": "Líder da Meta: Ouvidoria (OUV); Apoio / Fornecedor de Resposta: Procurador-Geral Adjunto (PGA)"
+        },
+        {
+          "origem": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "PA": [
@@ -35419,7 +35501,7 @@
         {
           "origem": "P.SES",
           "kr_codigo": "E7.O3.KR1",
-          "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Intranet",
+          "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Extranet",
           "papel_origem": "Apoio / Usuário Piloto",
           "responsaveis": "Líder da Meta: Procuradoria-Geral Adjunta para Assuntos Estratégicos (PGAAE); Apoio / Usuário Piloto: Procuradoria da Saúde (P.SES)"
         },
@@ -35667,6 +35749,13 @@
           "acao": "Definir trilha oficial e executar plano de certificação técnica escalonado para a área de tecnologia",
           "papel_origem": "Líder",
           "responsaveis": "Líderes da Meta: Serviço de Gestão de Recursos Humanos (SGRH), ESAP, PGAAE e Supervisão de Informática (SI)"
+        },
+        {
+          "origem": "SGRH",
+          "kr_codigo": "E9.O1.KR1",
+          "acao": "Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
+          "papel_origem": "Líder",
+          "responsaveis": "Líder: Serviço de Gestão de Recursos Humanos (SGRH); Coexecutores: PJEFP, Procuradorias Regionais (PRI/PRT), ASCOM, ESAP"
         },
         {
           "origem": "SI",
@@ -36070,23 +36159,23 @@
         {
           "origem": "ASCOM",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "OUV",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "CEQUIDADE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Coexecutor",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "origem": "ESAP",
@@ -36640,6 +36729,13 @@
           "acao": "Compatibilizar o Plano Anual de Contratações de TIC (PACTI) e o PDTIC com o PCA institucional",
           "papel_origem": "Coexecutor",
           "responsaveis": "Líderes da Meta: Supervisão de Informática (SI), PGAAE e PGA; Coexecutor (compatibilização PACTI × PCA): Comissão Setorial de Licitação (CSL)"
+        },
+        {
+          "origem": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "PGAAJ": [
@@ -41532,6 +41628,34 @@
           "responsaveis": "Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Apoio: PGAAE"
         },
         {
+          "origem": "PGAAE",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "origem": "ASCOM",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "origem": "OUV",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "origem": "CEQUIDADE",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
           "origem": "ESAP",
           "kr_codigo": "E7.O3.KR3",
           "acao": "Definir trilha prioritária e executar plano escalonado de certificações digitais para a equipe de TIC",
@@ -41607,6 +41731,13 @@
           "acao": "Manter requisitos institucionais e ações afirmativas para preservação anual do Selo Platina de Diversidade (FONPED-CONPEG)",
           "papel_origem": "Líder",
           "responsaveis": "Líderes da Meta: Comitê de Equidade (CEQUIDADE), GAB e SGRH; Coexecutores: ASCOM, ESAP"
+        },
+        {
+          "origem": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "SGT": [
@@ -43886,23 +44017,37 @@
         {
           "parceiro": "CEQUIDADE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "OUV",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "PGAAE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "SGRH",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "PGACG": [
@@ -44394,23 +44539,37 @@
         {
           "parceiro": "ASCOM",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Coexecutor",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "OUV",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Coexecutor",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "PGAAE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Coexecutor",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "SGRH",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "ASCOM",
@@ -45877,6 +46036,41 @@
           "acao": "Pleitear autorização para condução direta pela CSL de contratações próprias da PGE-MA (< R$ 500 mil)",
           "papel_origem": "Líder",
           "responsaveis": "Líderes: Gabinete do Procurador-Geral (GAB) e PGA; Coexecutor: Comissão Setorial de Licitação (CSL - fundamentação e rol de objetos)"
+        },
+        {
+          "parceiro": "ASCOM",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "CEQUIDADE",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "OUV",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "PGAAE",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "SGRH",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Coexecutor",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "NC": [
@@ -46596,23 +46790,37 @@
         {
           "parceiro": "ASCOM",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "CEQUIDADE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "PGAAE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "SGRH",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         }
       ],
       "PA": [
@@ -51351,23 +51559,37 @@
         {
           "parceiro": "ASCOM",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "CEQUIDADE",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "GAB",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "OUV",
           "kr_codigo": "E8.O2.KR2",
-          "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
           "papel_origem": "Líder",
-          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)"
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
+        },
+        {
+          "parceiro": "SGRH",
+          "kr_codigo": "E8.O2.KR2",
+          "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+          "papel_origem": "Líder",
+          "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)"
         },
         {
           "parceiro": "ESAP",
@@ -55749,7 +55971,7 @@
         {
           "parceiro": "PGAAE",
           "kr_codigo": "E7.O3.KR1",
-          "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Intranet",
+          "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Extranet",
           "papel_origem": "Apoio / Usuário Piloto",
           "responsaveis": "Líder da Meta: Procuradoria-Geral Adjunta para Assuntos Estratégicos (PGAAE); Apoio / Usuário Piloto: Procuradoria da Saúde (P.SES)"
         },
@@ -57969,6 +58191,13 @@
         },
         {
           "parceiro": "ESAP",
+          "kr_codigo": "E9.O1.KR1",
+          "acao": "Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
+          "papel_origem": "Líder",
+          "responsaveis": "Líder: Serviço de Gestão de Recursos Humanos (SGRH); Coexecutores: PJEFP, Procuradorias Regionais (PRI/PRT), ASCOM, ESAP"
+        },
+        {
+          "parceiro": "PGAAE",
           "kr_codigo": "E9.O1.KR1",
           "acao": "Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
           "papel_origem": "Líder",
@@ -60252,11 +60481,12 @@
             "obj_cod": "E8.O2",
             "objetivo_nome": "O2: Fortalecer a Governança e a Integridade Institucional",
             "qtd_krs": 3,
-            "qtd_acoes": 25,
+            "qtd_acoes": 26,
             "unidades": [
               "ASCOM",
               "CEQUIDADE",
               "CG",
+              "GAB",
               "OUV",
               "PGAAE",
               "PGAAJ",
@@ -60266,7 +60496,7 @@
           }
         ],
         "total_krs": 6,
-        "total_acoes": 62
+        "total_acoes": 63
       },
       {
         "eixo_cod": "E9",
@@ -61765,10 +61995,11 @@
         "objetivo_nome": "O2: Fortalecer a Governança e a Integridade Institucional",
         "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
         "pilar_3ps": "Outros Eixos / Governança",
-        "qtd_acoes": 7,
+        "qtd_acoes": 8,
         "unidades": [
           "ASCOM",
           "CEQUIDADE",
+          "GAB",
           "OUV",
           "PGAAE"
         ],
@@ -61778,7 +62009,8 @@
           "PGAAE"
         ],
         "unidades_apoio": [
-          "CEQUIDADE"
+          "CEQUIDADE",
+          "GAB"
         ]
       },
       {
@@ -62018,7 +62250,7 @@
         "kr_codigo": "E6.O1.KR1",
         "kr_texto_completo": "[E6.O1.KR1] KR1: Aumentar em 20% a taxa de engajamento da PGE nas mídias institucionais até 2029",
         "acao": "Avaliar viabilidade técnica de aprimoramento das métricas da Extranet junto à TIC",
-        "subacao": "Avaliar, em conjunto com a Assessoria em TIC da PGAAE / INOVA (com suporte de infraestrutura da SI), a viabilidade técnica de aprimoramento das métricas da Extranet institucional, inclusive visualizações e, se tecnicamente possível, permanência nos comunicados. Por se tratar de canal de comunicação interna, submeter à coordenação do Planejamento a adequação de sua vinculação ao Eixo 6, sem prejuízo das prioridades da comunicação externa.",
+        "subacao": "Avaliar, em conjunto com a Assessoria em TIC da PGAAE / INOVA (com suporte de infraestrutura da SI), a viabilidade técnica de aprimoramento das métricas da Extranet institucional — inclusive visualizações, estrutura de mural oficial (articulada a E8.O2.KR2) e permanência nos comunicados — submetendo à coordenação do Planejamento a compatibilização entre Eixo 6 e Eixo 8.",
         "responsaveis": "Líder: Assessoria de Comunicação (ASCOM); Coexecutores: Assessoria em TIC da PGAAE / INOVA (Suporte de Infraestrutura: SI)",
         "prazo": "90 dias",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -62305,13 +62537,13 @@
         "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
         "kr_codigo": "E8.O2.KR2",
         "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-        "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-        "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-        "prazo": "Mensal até 2030",
+        "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+        "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+        "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Líder",
-        "unidades_parceiras": "CEQUIDADE,OUV,PGAAE",
+        "unidades_parceiras": "CEQUIDADE,GAB,OUV,PGAAE,SGRH",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Assessoria de Comunicação",
         "status_reuniao": "Reunião Realizada",
@@ -62319,7 +62551,7 @@
         "responsavel": "Ana Paula Bastos Silva / Dra. Martha Jackson",
         "pauta_reuniao": "Crescimento contínuo do alcance médio mensal (base 2025, Instagram principal, ressalva do defeso eleitoral), fluxo quinzenal obrigatório de envio de êxitos pelas Especializadas, aproveitamento de sustentações no YouTube dos Tribunais e coexecução de eventos com ESAP/Gabinete.",
         "notas_reuniao": "",
-        "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
+        "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
         "id": 12610,
@@ -62689,13 +62921,13 @@
         "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
         "kr_codigo": "E8.O2.KR2",
         "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-        "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-        "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-        "prazo": "Mensal até 2030",
+        "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+        "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+        "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Coexecutor",
-        "unidades_parceiras": "ASCOM,OUV,PGAAE",
+        "unidades_parceiras": "ASCOM,GAB,OUV,PGAAE,SGRH",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Comitê de Diversidade e Equidade",
         "status_reuniao": "Reunião Realizada",
@@ -62703,7 +62935,7 @@
         "responsavel": "Chefia de CEQUIDADE",
         "pauta_reuniao": "Políticas de inclusão, equidade de gênero e raça (E8.O1.KR2/KR3), coexecução das ações anuais de prevenção ao assédio (c/ Ouvidoria) e campanhas de sustentabilidade (E8.O1.KR1).",
         "notas_reuniao": "",
-        "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
+        "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
         "id": 13900,
@@ -63218,7 +63450,7 @@
         "kr_codigo": "E2.O2.KR1",
         "kr_texto_completo": "[E2.O2.KR1] KR1: Reduzir em 30% o tempo médio dos processos licitatórios até 2028",
         "acao": "Mapear, aprovar e publicar o fluxo completo de contratações da PGE-MA (AS-IS e TO-BE)",
-        "subacao": "Desenhar um fluxo para cada tipo de processo (licitação centralizada na SALIC, dispensa, inexigibilidade, adesão a ARP e prorrogação/aditivo), com responsável, documento de entrada/saída e prazo-alvo, distinguindo as etapas internas (governabilidade direta da PGE-MA) das etapas externas (SEAD/SALIC, Gabinete do Governador, ATI/MA, SEPLAN); aprovar o fluxo por ato do Procurador-Geral e publicá-lo na intranet e na Base de Conhecimento do SEI com fluxograma visual para as áreas demandantes.",
+        "subacao": "Desenhar um fluxo para cada tipo de processo (licitação centralizada na SALIC, dispensa, inexigibilidade, adesão a ARP e prorrogação/aditivo), com responsável, documento de entrada/saída e prazo-alvo, distinguindo as etapas internas (governabilidade direta da PGE-MA) das etapas externas (SEAD/SALIC, Gabinete do Governador, ATI/MA, SEPLAN); aprovar o fluxo por ato do Procurador-Geral e publicá-lo na Extranet e na Base de Conhecimento do SEI com fluxograma visual para as áreas demandantes.",
         "responsaveis": "Líderes da Meta: Comissão Setorial de Licitação (CSL) e PGA; Coexecutores: UGAM, PGACG, PGAAE, SCC",
         "prazo": "Fluxo AS-IS até 31/03/2027; fluxo TO-BE aprovado e publicado até 30/06/2027",
         "pilar_3ps": "Outros Eixos / Governança",
@@ -64482,6 +64714,30 @@
         "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
       },
       {
+        "id": 13936,
+        "sigla_unidade": "GAB",
+        "ordem": 14,
+        "eixo": "Eixo Estratégico 8 – Governança Ética, Integridade e Sustentabilidade",
+        "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
+        "kr_codigo": "E8.O2.KR2",
+        "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
+        "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+        "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+        "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
+        "pilar_3ps": "Outros Eixos / Governança",
+        "papel_unidade": "Coexecutor",
+        "unidades_parceiras": "ASCOM,CEQUIDADE,OUV,PGAAE,SGRH",
+        "status_execucao": "Não Iniciada",
+        "nome_unidade": "Gabinete do Procurador-Geral do Estado",
+        "status_reuniao": "Reunião Realizada",
+        "processo_sei": "2026.11103.07184",
+        "responsavel": "Márcia Fernanda Bastos (Chefe de Gabinete)",
+        "pauta_reuniao": "Coordenação institucional superior, edição de portarias normativas (prazos consultivos, fluxo ASCOM, governança de dados) e articulação estratégica de alto nível.",
+        "notas_reuniao": "",
+        "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
+      },
+      {
         "id": 12725,
         "sigla_unidade": "NC",
         "ordem": 1,
@@ -65593,13 +65849,13 @@
         "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
         "kr_codigo": "E8.O2.KR2",
         "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-        "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-        "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-        "prazo": "Mensal até 2030",
+        "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+        "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+        "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Líder",
-        "unidades_parceiras": "ASCOM,CEQUIDADE,PGAAE",
+        "unidades_parceiras": "ASCOM,CEQUIDADE,GAB,PGAAE,SGRH",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Ouvidoria-Geral da PGE",
         "status_reuniao": "Reunião Realizada",
@@ -65607,7 +65863,7 @@
         "responsavel": "Dra. Eliana Maria da Silva / Dra. Martha Jackson",
         "pauta_reuniao": "Expurgo de E4.O1.KR1 e supressão formal de E4.O1.KR2 (impossibilidade material nas plataformas e-OUV/e-SIC, convertido em capacitação de Escuta Ativa e CNV c/ ESAP); retorno conclusivo (E4.O1.KR3), 2 ações anuais contra assédio (Dec. 39.054/2024) e Escala de Transparência Adaptada à LGPD (E8.O2.KR2).",
         "notas_reuniao": "",
-        "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
+        "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
         "id": 12923,
@@ -66337,7 +66593,7 @@
         "objetivo": "O3: Fomentar uma cultura de inovação institucional",
         "kr_codigo": "E7.O3.KR1",
         "kr_texto_completo": "[E7.O3.KR1] KR1: Implementar 4 projetos estratégicos de inovação e modernização até 2030",
-        "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Intranet",
+        "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Extranet",
         "subacao": "Elaborar e submeter propostas operacionais inovadoras (como assistente de triagem da saúde e sistema de resposta rápida a liminares de leitos) nos ciclos do Inova PGE, participando ativamente dos editais institucionais.",
         "responsaveis": "Líder da Meta: Procuradoria-Geral Adjunta para Assuntos Estratégicos (PGAAE); Apoio / Usuário Piloto: Procuradoria da Saúde (P.SES)",
         "prazo": "Ciclos anuais / 1ª submissão em 60 dias",
@@ -72913,13 +73169,13 @@
         "objetivo": "O2: Fortalecer a Governança e a Integridade Institucional",
         "kr_codigo": "E8.O2.KR2",
         "kr_texto_completo": "[E8.O2.KR2] KR2: Alcançar nota 9 na escala de transparência interna da PGE até 2030",
-        "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-        "subacao": "Assegurar o cumprimento contínuo da portaria de obrigatoriedade da Intranet como canal oficial de comunicação interna, com curadoria editorial de normas, informes e transparência de dados institucionais.",
-        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-        "prazo": "Mensal até 2030",
+        "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+        "subacao": "Propor e expedir Portaria do Gabinete (GAB) instituindo a Extranet como canal oficial de comunicação interna e mural institucional de avisos, normas, editais internos e portarias da PGE-MA (integrado aos informes funcionais do SGRH e aos fluxos publicados pelas unidades); assegurar o cumprimento contínuo da norma com rotina mensal de atualização editorial, curadoria de informes e transparência de dados institucionais.",
+        "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+        "prazo": "60 dias para edição da portaria; manutenção mensal até 2030",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Líder",
-        "unidades_parceiras": "ASCOM,CEQUIDADE,OUV",
+        "unidades_parceiras": "ASCOM,CEQUIDADE,GAB,OUV,SGRH",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Procuradoria-Geral Adjunta para Assuntos Estratégicos",
         "status_reuniao": "Reunião Realizada",
@@ -72927,7 +73183,7 @@
         "responsavel": "Dr. Marcus Bacellar (Procurador-Geral Adjunto para Assuntos Estratégicos)",
         "pauta_reuniao": "Governança macro do Planejamento (E5.O5.KR1), coordenação dos 10 artefatos BID/Profisco (E3.O1.KR3), titularidade da Assessoria em TIC da PGAAE / INOVA em sistemas/BI/IA e Extranet do Fórum José Sarney.",
         "notas_reuniao": "Plano de Ação consolidado com base na reunião presencial de 06/11/2026 (Dr. Marcus, Dra. Socorro, Bruno, Hellisandra), saneamento global de governança e ações complementares de riscos 7a (LGPD) e 7b (Intranet): 60 ações em 31 KRs (12 Líder + 19 Coexecutor/Apoio).",
-        "horizonte": "Médio Prazo / Periódico (Ciclos Anuais/Semestrais)"
+        "horizonte": "Curto Prazo (Imediato / Até 180 dias)"
       },
       {
         "id": 13896,
@@ -80378,12 +80634,12 @@
         "kr_codigo": "E9.O1.KR1",
         "kr_texto_completo": "[E9.O1.KR1] KR1: Alcançar e manter índice de satisfação do clima organizacional igual ou superior a 80% até 2030",
         "acao": "Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
-        "subacao": "Criar e manter grupo/lista de transmissão oficial no WhatsApp gerido pelo SGRH para envio tempestivo de comunicados de recursos humanos, feriados, ponto eletrônico e cursos da ESAP aos servidores lotados fora da sede (como a PJEFP no Fórum Des. José Sarney).",
+        "subacao": "Publicar os avisos funcionais (recursos humanos, feriados, ponto eletrônico, editais e cursos da ESAP) no mural oficial da Extranet (E8.O2.KR2) e reforçá-los via grupo/lista de transmissão oficial no WhatsApp gerida pelo SGRH para servidores das unidades descentralizadas (Fórum Des. José Sarney e Regionais).",
         "responsaveis": "Líder: Serviço de Gestão de Recursos Humanos (SGRH); Coexecutores: PJEFP, Procuradorias Regionais (PRI/PRT), ASCOM, ESAP",
         "prazo": "60 dias / Contínuo",
         "pilar_3ps": "Outros Eixos / Governança",
         "papel_unidade": "Líder",
-        "unidades_parceiras": "ASCOM,ESAP,PJEFP,PRI,PRT",
+        "unidades_parceiras": "ASCOM,ESAP,PGAAE,PJEFP,PRI,PRT",
         "status_execucao": "Planejado (2027–2030)",
         "nome_unidade": "Serviço de Gestão de Recursos Humanos",
         "status_reuniao": "Respondido no SEI",
@@ -81901,7 +82157,7 @@
           "SGRH",
           "SI"
         ],
-        "qtd_demandas_recebidas": 34,
+        "qtd_demandas_recebidas": 35,
         "unidades_demandantes": [
           "CEQUIDADE",
           "CG",
@@ -81940,9 +82196,9 @@
           {
             "origem": "CEQUIDADE",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CEQUIDADE",
@@ -81994,6 +82250,13 @@
             "prazo": "Contínuo"
           },
           {
+            "origem": "GAB",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
+          },
+          {
             "origem": "NC",
             "kr_codigo": "E6.O1.KR2",
             "acao": "Consolidar trimestralmente com a PERJP os dados de economia ao erário em impugnações e RPVs para envio à ASCOM",
@@ -82024,9 +82287,9 @@
           {
             "origem": "OUV",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "P.SEDUC",
@@ -82087,9 +82350,9 @@
           {
             "origem": "PGAAE",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "PGAAE",
@@ -82188,7 +82451,7 @@
           "PGAAE",
           "SGRH"
         ],
-        "qtd_demandas_recebidas": 32,
+        "qtd_demandas_recebidas": 33,
         "unidades_demandantes": [
           "ASCOM",
           "CG",
@@ -82205,9 +82468,9 @@
           {
             "origem": "ASCOM",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CG",
@@ -82252,6 +82515,13 @@
             "prazo": "Revisão anual até 2028"
           },
           {
+            "origem": "GAB",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
+          },
+          {
             "origem": "OUV",
             "kr_codigo": "E8.O2.KR1",
             "acao": "Contribuir para a elaboração do Manual de Boas Práticas e Integridade da PGE-MA",
@@ -82268,9 +82538,9 @@
           {
             "origem": "OUV",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "PGAAE",
@@ -82282,9 +82552,9 @@
           {
             "origem": "PGAAE",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "SGRH",
@@ -84863,9 +85133,9 @@
       {
         "sigla": "GAB",
         "nome": "Gabinete do Procurador-Geral do Estado",
-        "total_acoes": 13,
+        "total_acoes": 14,
         "qtd_lider": 7,
-        "qtd_coexecutor": 1,
+        "qtd_coexecutor": 2,
         "qtd_articulador": 0,
         "parceiros_acionados": [
           "ASCOM",
@@ -84873,6 +85143,7 @@
           "CS",
           "CSL",
           "ESAP",
+          "OUV",
           "PB",
           "PGA",
           "PGAAE",
@@ -84881,7 +85152,7 @@
           "SGRH",
           "SI"
         ],
-        "qtd_demandas_recebidas": 71,
+        "qtd_demandas_recebidas": 75,
         "unidades_demandantes": [
           "ASCOM",
           "CEQUIDADE",
@@ -84928,6 +85199,13 @@
             "prazo": "90 dias"
           },
           {
+            "origem": "ASCOM",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
+          },
+          {
             "origem": "CEQUIDADE",
             "kr_codigo": "E8.O1.KR2",
             "acao": "Definir metodologia oficial para identificação e acompanhamento de grupos sub-representados",
@@ -84968,6 +85246,13 @@
             "acao": "Fomentar cultura organizacional fundada em respeito mútuo e comunicação não violenta",
             "responsaveis": "Líderes: CEQUIDADE, GAB e SGRH; Coexecutores: CS, ESAP",
             "prazo": "Contínuo"
+          },
+          {
+            "origem": "CEQUIDADE",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CEQUIDADE",
@@ -85031,6 +85316,13 @@
             "acao": "Contribuir para a elaboração do Manual de Boas Práticas e Integridade da PGE-MA",
             "responsaveis": "Líder: Ouvidoria; Coexecutores: Corregedoria-Geral, Comitê de Equidade, ESAP, Gabinete do Procurador-Geral",
             "prazo": "180 dias"
+          },
+          {
+            "origem": "OUV",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "P.SES",
@@ -85220,6 +85512,13 @@
             "acao": "Apoiar a padronização digital do fluxo de acordos trabalhistas em alinhamento ao rito de autorização do Governador",
             "responsaveis": "Líder: PGAAE / INOVA; Coexecutores: PT, PGAAJ, GAB, PGA",
             "prazo": "150 dias"
+          },
+          {
+            "origem": "PGAAE",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "PGAAJ",
@@ -85939,12 +86238,13 @@
           "SGRH",
           "SI"
         ],
-        "qtd_demandas_recebidas": 23,
+        "qtd_demandas_recebidas": 24,
         "unidades_demandantes": [
           "ASCOM",
           "CEQUIDADE",
           "CG",
           "ESAP",
+          "GAB",
           "P.SEDUC",
           "PDA",
           "PGA",
@@ -85956,9 +86256,9 @@
           {
             "origem": "ASCOM",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CEQUIDADE",
@@ -85977,9 +86277,9 @@
           {
             "origem": "CEQUIDADE",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CG",
@@ -86029,6 +86329,13 @@
             "acao": "Promover oficinas práticas semestrais de Oratória Forense, Escuta Ativa/CNV e Media Training",
             "responsaveis": "Líder: Escola Superior da Advocacia Pública (ESAP); Coexecutores: PJ, PB, OUV, ASCOM, Comitê de Equidade (CEQUIDADE)",
             "prazo": "Semestral até 2029"
+          },
+          {
+            "origem": "GAB",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "P.SEDUC",
@@ -86096,9 +86403,9 @@
           {
             "origem": "PGAAE",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "PPIMA",
@@ -89106,7 +89413,7 @@
           "UGAM",
           "USF"
         ],
-        "qtd_demandas_recebidas": 313,
+        "qtd_demandas_recebidas": 315,
         "unidades_demandantes": [
           "ASCOM",
           "CEQUIDADE",
@@ -89179,16 +89486,16 @@
           {
             "origem": "ASCOM",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CEQUIDADE",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CG",
@@ -89443,6 +89750,13 @@
             "prazo": "Nota técnica até 31/03/2027; apresentação ao Governo no 1º sem/2027; acompanhamento semestral até 2030"
           },
           {
+            "origem": "GAB",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
+          },
+          {
             "origem": "NC",
             "kr_codigo": "E1.O1.KR1",
             "acao": "Utilizar IA e funcionalidades do SPA para reduzir erro operacional e acelerar análise",
@@ -89543,9 +89857,9 @@
           {
             "origem": "OUV",
             "kr_codigo": "E8.O2.KR2",
-            "acao": "Manter rotina mensal de atualização editorial e governança da Intranet oficial da PGE-MA",
-            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutor: Comitê de Equidade (CEQUIDADE)",
-            "prazo": "Mensal até 2030"
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "P.SEDUC",
@@ -89599,7 +89913,7 @@
           {
             "origem": "P.SES",
             "kr_codigo": "E7.O3.KR1",
-            "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Intranet",
+            "acao": "Submeter e executar projetos de inovação setorial no programa Inova PGE e nos concursos institucionais da Extranet",
             "responsaveis": "Líder da Meta: Procuradoria-Geral Adjunta para Assuntos Estratégicos (PGAAE); Apoio / Usuário Piloto: Procuradoria da Saúde (P.SES)",
             "prazo": "Ciclos anuais / 1ª submissão em 60 dias"
           },
@@ -91198,6 +91512,13 @@
             "acao": "Definir trilha oficial e executar plano de certificação técnica escalonado para a área de tecnologia",
             "responsaveis": "Líderes da Meta: Serviço de Gestão de Recursos Humanos (SGRH), ESAP, PGAAE e Supervisão de Informática (SI)",
             "prazo": "120 dias para trilha; marcos anuais até 2029"
+          },
+          {
+            "origem": "SGRH",
+            "kr_codigo": "E9.O1.KR1",
+            "acao": "Instituir canal direto de avisos funcionais para servidores lotados em unidades descentralizadas (Fórum José Sarney e Regionais)",
+            "responsaveis": "Líder: Serviço de Gestão de Recursos Humanos (SGRH); Coexecutores: PJEFP, Procuradorias Regionais (PRI/PRT), ASCOM, ESAP",
+            "prazo": "60 dias / Contínuo"
           },
           {
             "origem": "SGRH",
@@ -96237,7 +96558,7 @@
           "SI",
           "UGAM"
         ],
-        "qtd_demandas_recebidas": 96,
+        "qtd_demandas_recebidas": 101,
         "unidades_demandantes": [
           "ASCOM",
           "CEQUIDADE",
@@ -96287,6 +96608,13 @@
             "acao": "Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
             "responsaveis": "Líder da Meta Institucional: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial no PAC: ASCOM",
             "prazo": "Ciclo Anual até 2029"
+          },
+          {
+            "origem": "ASCOM",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CEQUIDADE",
@@ -96378,6 +96706,13 @@
             "acao": "Coexecutar no mínimo 2 ações institucionais anuais de conscientização e enfrentamento ao assédio moral, sexual e à discriminação",
             "responsaveis": "Líder: Ouvidoria-Geral e Comitê de Equidade; Coexecutores: Corregedoria-Geral, SGRH, ESAP, ASCOM",
             "prazo": "Anual (mínimo de 2 ações/ano)"
+          },
+          {
+            "origem": "CEQUIDADE",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "CEQUIDADE",
@@ -96485,6 +96820,13 @@
             "prazo": "Ciclo Anual até 2029"
           },
           {
+            "origem": "GAB",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Expedir portaria instituindo a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
+          },
+          {
             "origem": "NC",
             "kr_codigo": "E9.O2.KR1",
             "acao": "Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
@@ -96518,6 +96860,13 @@
             "acao": "Levantar necessidades anuais de capacitação da unidade e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
             "responsaveis": "Líder da Meta Institucional: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial no PAC: OUV",
             "prazo": "Ciclo Anual até 2029"
+          },
+          {
+            "origem": "OUV",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "P.SEDUC",
@@ -96742,6 +97091,13 @@
             "acao": "Levantar necessidades anuais de capacitação da PGAAE e indicar trilhas técnicas ao Plano Anual de Capacitação (PAC)",
             "responsaveis": "Líderes da Meta: Escola Superior da Advocacia Pública (ESAP) e SGRH; Demandante Setorial / Apoio: PGAAE",
             "prazo": "Ciclo anual até 2029"
+          },
+          {
+            "origem": "PGAAE",
+            "kr_codigo": "E8.O2.KR2",
+            "acao": "Instituir por portaria e manter a Extranet como canal e mural oficial de informação interna da PGE-MA",
+            "responsaveis": "Liderança Compartilhada: PGAAE (governança/gestão) e ASCOM (parte editorial); Co-líder da Meta (Transparência): Ouvidoria (OUV); Coexecutores: Gabinete do Procurador-Geral (GAB - edição da portaria), Comitê de Equidade (CEQUIDADE) e SGRH (avisos funcionais no mural)",
+            "prazo": "60 dias para edição da portaria; manutenção mensal até 2030"
           },
           {
             "origem": "PGAAJ",
@@ -99273,7 +99629,7 @@
         "titulo_planilha_1": "PROPOSTA DE PLANO DE AÇÃO – ASSESSORIA DE COMUNICAÇÃO (ASCOM)",
         "titulo_planilha_2": "Adequada ao Plano de Ação Estratégico (Manifestação SEI nº 20/2026)",
         "total_acoes": 13,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "CEQUIDADE",
@@ -99289,7 +99645,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – CEQUIDADE (COMITÊ DE EQUIDADE)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 17,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "CG",
@@ -99337,7 +99693,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – CSL (COMISSÃO SETORIAL DE LICITAÇÃO)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 24,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "ESAP",
@@ -99368,8 +99724,8 @@
         "notas_reuniao": "",
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – GAB (GABINETE DO PROCURADOR-GERAL)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
-        "total_acoes": 13,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "total_acoes": 14,
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "NC",
@@ -99433,7 +99789,7 @@
         "titulo_planilha_1": "PROPOSTA DE PLANO DE AÇÃO – OUVIDORIA (REVISADA)",
         "titulo_planilha_2": "Adequada ao Plano de Ação Estratégico (Manifestação SEI nº 19/2026)",
         "total_acoes": 14,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "P.SEDUC",
@@ -99465,7 +99821,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – P.SES (PROCURADORIA DA SAÚDE)",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 16,
-        "ultima_atualizacao": "2026-12-02 12:09"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "P.SSP",
@@ -99593,7 +99949,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – PGAAE (PROCURADOR-GERAL ADJUNTA PARA ASSUNTOS ESTRATÉGICOS (PGAAE))",
         "titulo_planilha_2": "Classificação formal de Eixos, Objetivos e KRs da PGE-MA (Ciclo 2027–2030)",
         "total_acoes": 63,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "PGAAJ",
@@ -99833,7 +100189,7 @@
         "titulo_planilha_1": "PLANO DE AÇÃO ESTRATÉGICO 2026–2030 (PÓS-COMPARAÇÃO) – SGRH (SERVIÇO DE GESTÃO DE RECURSOS HUMANOS)",
         "titulo_planilha_2": "Classificação formal e Estruturação Executiva em 5 Eixos (Despacho SEI nº 018120848 - Processo 2026.11103.07207)",
         "total_acoes": 53,
-        "ultima_atualizacao": "2026-12-03 10:18"
+        "ultima_atualizacao": "2026-12-03 11:12"
       },
       {
         "sigla": "SGT",
@@ -100264,9 +100620,9 @@
       "sigla": "GAB",
       "nome": "Gabinete do Procurador-Geral do Estado",
       "is_pendente": false,
-      "whatsapp_convite": "Olá, Márcia Fernanda Bastos (Chefe de Gabinete)! Tudo bem?\nPara avançarmos na conclusão da etapa de pactuação setorial do Planejamento Estratégico 2027–2030 da PGE-MA, nossa equipe já preparou a proposta-base saneada da planilha da Gabinete do Procurador-Geral do Estado (Plano_Acao_Pos_Comparacao_GAB.xlsx, com 13 ações distribuídas nos KRs E2.O2.KR1, E5.O5.KR1, E5.O5.KR3, E5.O7.KR1, E5.O7.KR2, E6.O1.KR1, E6.O2.KR1, E7.O3.KR1, E8.O1.KR2, E9.O2.KR1), estruturada na Lista Mestre Canônica e nos 3 Ps.\nPontos focais para nossa validação: Coordenação institucional superior, edição de portarias normativas (prazos consultivos, fluxo ASCOM, governança de dados) e articulação estratégica de alto nível.\nQual o melhor dia e horário nesta semana para nossa breve reunião de alinhamento?",
-      "whatsapp_fechamento": "Olá, Márcia Fernanda Bastos (Chefe de Gabinete)! Tudo bem?\nJá anexamos no processo SEI (2026.11103.07184) a planilha final saneada da Gabinete do Procurador-Geral do Estado (Plano_Acao_Pos_Comparacao_GAB.xlsx, contendo 13 ações), refletindo integralmente nosso alinhamento técnico.\nPara encerrarmos a etapa setorial no SEI, basta inserir e assinar o despacho simplificado:\n\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030.\"\nMuito obrigado!",
-      "despacho_sei": "À Chefia da Gabinete do Procurador-Geral do Estado (GAB),\n\nNo âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: 2026.11103.07184), e em conformidade com o alinhamento técnico realizado com a unidade (Márcia Fernanda Bastos (Chefe de Gabinete)), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_GAB.xlsx, contemplando 13 ações estratégicas vinculadas aos resultados-chave E2.O2.KR1, E5.O5.KR1, E5.O5.KR3, E5.O7.KR1, E5.O7.KR2, E6.O1.KR1, E6.O2.KR1, E7.O3.KR1, E8.O1.KR2, E9.O2.KR1).\n\nDestaques técnicos consolidados: Coordenação institucional superior, edição de portarias normativas (prazos consultivos, fluxo ASCOM, governança de dados) e articulação estratégica de alto nível.\n\nSolicita-se a conferência e o lançamento de despacho simplificado de validação (\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030\"), restituindo-se os autos à Assessoria de Planejamento / PGAAE para homologação final.",
+      "whatsapp_convite": "Olá, Márcia Fernanda Bastos (Chefe de Gabinete)! Tudo bem?\nPara avançarmos na conclusão da etapa de pactuação setorial do Planejamento Estratégico 2027–2030 da PGE-MA, nossa equipe já preparou a proposta-base saneada da planilha da Gabinete do Procurador-Geral do Estado (Plano_Acao_Pos_Comparacao_GAB.xlsx, com 14 ações distribuídas nos KRs E2.O2.KR1, E5.O5.KR1, E5.O5.KR3, E5.O7.KR1, E5.O7.KR2, E6.O1.KR1, E6.O2.KR1, E7.O3.KR1, E8.O1.KR2, E8.O2.KR2, E9.O2.KR1), estruturada na Lista Mestre Canônica e nos 3 Ps.\nPontos focais para nossa validação: Coordenação institucional superior, edição de portarias normativas (prazos consultivos, fluxo ASCOM, governança de dados) e articulação estratégica de alto nível.\nQual o melhor dia e horário nesta semana para nossa breve reunião de alinhamento?",
+      "whatsapp_fechamento": "Olá, Márcia Fernanda Bastos (Chefe de Gabinete)! Tudo bem?\nJá anexamos no processo SEI (2026.11103.07184) a planilha final saneada da Gabinete do Procurador-Geral do Estado (Plano_Acao_Pos_Comparacao_GAB.xlsx, contendo 14 ações), refletindo integralmente nosso alinhamento técnico.\nPara encerrarmos a etapa setorial no SEI, basta inserir e assinar o despacho simplificado:\n\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030.\"\nMuito obrigado!",
+      "despacho_sei": "À Chefia da Gabinete do Procurador-Geral do Estado (GAB),\n\nNo âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: 2026.11103.07184), e em conformidade com o alinhamento técnico realizado com a unidade (Márcia Fernanda Bastos (Chefe de Gabinete)), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_GAB.xlsx, contemplando 14 ações estratégicas vinculadas aos resultados-chave E2.O2.KR1, E5.O5.KR1, E5.O5.KR3, E5.O7.KR1, E5.O7.KR2, E6.O1.KR1, E6.O2.KR1, E7.O3.KR1, E8.O1.KR2, E8.O2.KR2, E9.O2.KR1).\n\nDestaques técnicos consolidados: Coordenação institucional superior, edição de portarias normativas (prazos consultivos, fluxo ASCOM, governança de dados) e articulação estratégica de alto nível.\n\nSolicita-se a conferência e o lançamento de despacho simplificado de validação (\"Com reunião de alinhamento e planilha saneada anexada aos autos, valido os dados e o Plano de Ação desta unidade para o ciclo 2027–2030\"), restituindo-se os autos à Assessoria de Planejamento / PGAAE para homologação final.",
       "xlsx_path": "c:\\Users\\brunogomes\\Documents\\Planejamento Estratégico\\Planos de Ação Individualizados\\Planos de Ação Saneados\\Planilhas_Pos_Comparacao_Consolidadas\\Plano_Acao_Pos_Comparacao_GAB.xlsx"
     },
     "NC": {
