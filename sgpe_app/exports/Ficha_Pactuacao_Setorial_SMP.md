@@ -5,8 +5,8 @@
 - **Unidade:** SMP — Serviço de Material e Patrimônio
 - **Chefia / Interlocutor(a):** Soraya Maranhão (Despacho nº 057/2026)
 - **Processo SEI:** `2026.11103.07208` | **Status de Pactuação:** **Respondido no SEI**
-- **Total de Ações Pactuadas:** 12 ações distribuídas em 5 Metas (`E2.O1.KR1, E2.O1.KR2, E2.O2.KR1, E8.O1.KR1, E9.O2.KR1`)
-- **Atuação Intersetorial:** Líder em 6 ações | Coexecutor em 6 | Articulador em 0 | Demandada externamente em 26 ações
+- **Total de Ações Pactuadas:** 13 ações distribuídas em 6 Metas (`E2.O1.KR1, E2.O1.KR2, E2.O2.KR1, E7.O2.KR2, E8.O1.KR1, E9.O2.KR1`)
+- **Atuação Intersetorial:** Líder em 6 ações | Coexecutor em 7 | Articulador em 0 | Demandada externamente em 28 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Controle de almoxarifado e patrimônio (Eixo 2), logística reversa e sustentabilidade (Eixo 8) e alimentação do Painel Compartilhado de Visibilidade Intersetorial (CSL, Contratos, Patrimônio e TI).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
@@ -25,6 +25,7 @@
 | 10 | `E2.O2.KR1` | Outros Eixos / Governança | Integrar e alimentar o Painel Compartilhado de Visibilidade Intersetorial (CSL, Contratos, Patrimônio e TI) | Compartilhar no painel integrado com a CSL, o SCC e a TIC dados atualizados de inventário patrimonial, demandas de materiais e baixa de equipamentos obsoletos (incl. parque TIC), agilizando a instrução da fase preparatória. | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: Serviço de Material e Patrimônio (SMP), SCC, PGAAE / INOVA | 90 dias / Contínuo |
 | 11 | `E2.O1.KR2` | Outros Eixos / Governança | Realizar inventário patrimonial integral, reaproveitamento interno e baixa de bens móveis inservíveis | Catalogar bens móveis inservíveis e subutilizados, priorizar redistribuição interna antes de novas compras e executar o plano de desmobilização e recuperação de ativos. | Líderes da Meta: PGA, SI e UGAM; Coexecutor (Execução Patrimonial): Serviço de Material e Patrimônio (SMP) | 180 dias para inventário; conclusão até 2028 |
 | 12 | `E2.O1.KR2` | Outros Eixos / Governança | Vincular a substituição tecnológica do parque de TI ao descarte racional e à baixa patrimonial | Receber equipamentos obsoletos substituídos pela SI/PGAAE (monitores, micros, impressoras e ativos renovados até 2027–2028) e formalizar baixa, reaproveitamento ou descarte sustentável em alinhamento à UGAM e à CSL. | Líderes da Meta: PGA, SI e UGAM; Coexecutor (Execução Patrimonial): Serviço de Material e Patrimônio (SMP) | Conforme fases da renovação até 2028 |
+| 13 | `E7.O2.KR2` | Outros Eixos / Governança | Estruturar a preservação digital e o espelhamento periódico do acervo de processos administrativos eletrônicos | Consolidar fluxo institucional de arquivamento e preservação do acervo administrativo eletrônico (SEI/unidade arquivística) e instituir rotina semestral de salvaguarda/backup externo dos processos encerrados, alinhada à gestão arquivística e à Política de Segurança da Informação (PSI). | Líder da Meta: Supervisão de Informática (SI); Coexecutores: Assessoria em TIC da PGAAE / INOVA e Serviço de Material e Patrimônio (SMP); Apoio: ESAP (convênio arquivístico) e PGA | 180 dias; revisão semestral até 2028 |
 
 ## 3. Compromissos Cruzados (Ações de Outras Unidades que Demandam SMP)
 
@@ -42,6 +43,7 @@
 | **PGA** | `E2.O2.KR1` | Atribuir formalmente às unidades demandantes a elaboração dos artefatos de planejamento (segregação de funções) | Líder: Procuradoria-Geral Adjunta (PGA - edição do ato); Coexecutores: Comissão Setorial de Licitação (CSL - minuta), PGACG, UGAM, Unidades Demandantes (apoio técnico SI e SMP) | Minuta até 28/02/2027; portaria publicada até 31/03/2027 |
 | **PGA** | `E2.O2.KR1` | Concluir as contratações e entregas de renovação do parque tecnológico da PGE-MA | Líder: PGA; Coexecutores: Comissão Setorial de Licitação (CSL), Supervisão de Informática (SI), Serviço de Material e Patrimônio (SMP) | Até dez/2027 |
 | **PGAAE** | `E2.O1.KR2` | Consolidar inventário de obsolescência tecnológica e elaborar plano plurianual de renovação do parque de TI | Líderes da Meta: PGA, SI e UGAM; Coexecutor: PGAAE, SMP | 120 dias; revisão anual até 2028 |
+| **PGAAE** | `E7.O2.KR2` | Estruturar a preservação digital e o espelhamento periódico do acervo de processos administrativos eletrônicos | Líder da Meta: Supervisão de Informática (SI); Coexecutores: Assessoria em TIC da PGAAE / INOVA e Serviço de Material e Patrimônio (SMP); Apoio: ESAP (convênio arquivístico) e PGA | 180 dias; revisão semestral até 2028 |
 | **SCC** | `E2.O1.KR1` | Instituir programa setorial de revisão e eficiência de contratos fixos | Líder: Serviço de Controle de Contratos; Coexecutores: Procurador-Geral Adjunto; Unidade Gestora de Atividade Meio (UGAM); Serviço de Material e Patrimônio | 45 dias |
 | **SCC** | `E2.O2.KR1` | Integrar e alimentar o Painel Compartilhado de Visibilidade Intersetorial (CSL, Contratos, Patrimônio e TI) | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: Serviço de Controle de Contratos (SCC), SMP, PGAAE / INOVA | 90 dias / Contínuo |
 | **SGT** | `E8.O1.KR1` | Instituir Programa de Sustentabilidade e Inclusão da PGE-MA | Líderes: Serviços Gerais e Transportes (SGT) e Serviço de Material e Patrimônio (SMP); Coexecutores: CS, PGA, UGAM, ESAP, CEQUIDADE | 60 dias |
@@ -52,6 +54,7 @@
 | **SGT** | `E8.O1.KR1` | Monitorar semestralmente o aumento do volume reciclado corretamente | Líderes: Serviços Gerais e Transportes (SGT) e Serviço de Material e Patrimônio (SMP); Coexecutores: CS, PGA, UGAM, ESAP, CEQUIDADE | Semestral |
 | **SI** | `E2.O1.KR2` | Executar o plano plurianual de modernização e renovação do parque tecnológico da PGE-MA | Líderes da Meta: PGA, SI e UGAM; Coexecutores: PGAAE, SMP | Até 2028 |
 | **SI** | `E2.O2.KR1` | Concluir as contratações e entregas de renovação do parque tecnológico da PGE-MA | Líder: PGA; Coexecutores: Comissão Setorial de Licitação (CSL), Supervisão de Informática (SI), Serviço de Material e Patrimônio (SMP) | Até dez/2027 |
+| **SI** | `E7.O2.KR2` | Estruturar a preservação digital e o espelhamento periódico do acervo de processos administrativos eletrônicos | Líder da Meta: Supervisão de Informática (SI); Coexecutores: Assessoria em TIC da PGAAE / INOVA e Serviço de Material e Patrimônio (SMP); Apoio: ESAP (convênio arquivístico) e PGA | 180 dias; revisão semestral até 2028 |
 | **UGAM** | `E2.O1.KR1` | Instituir programa permanente de eficiência de gastos da PGE-MA | Líder Coordenador: Unidade Gestora de Atividade Meio (UGAM); Setores Executores: SMP, SGT | 45 dias |
 | **UGAM** | `E2.O1.KR1` | Consolidar linha de base de custos operacionais 2025/2026 | Líder Coordenador: Unidade Gestora de Atividade Meio (UGAM); Setores Executores: SMP, SGT | 60 dias |
 | **UGAM** | `E2.O1.KR2` | Realizar inventário patrimonial integral e classificação de uso | Líderes da Meta: PGA, SI e UGAM; Setores Executores: SMP, SGT | 180 dias |
@@ -62,7 +65,7 @@
 ```text
 À Chefia da Serviço de Material e Patrimônio (SMP),
 
-No âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: 2026.11103.07208), e em conformidade com o alinhamento técnico realizado com a unidade (Soraya Maranhão (Despacho nº 057/2026)), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_SMP.xlsx, contemplando 12 ações estratégicas vinculadas aos resultados-chave E2.O1.KR1, E2.O1.KR2, E2.O2.KR1, E8.O1.KR1, E9.O2.KR1).
+No âmbito da consolidação do Planejamento Estratégico 2027–2030 da PGE-MA (Processo SEI: 2026.11103.07208), e em conformidade com o alinhamento técnico realizado com a unidade (Soraya Maranhão (Despacho nº 057/2026)), a Assessoria de Planejamento e Gestão Estratégica acosta aos presentes autos a versão consolidada e saneada do Plano de Ação Setorial (Plano_Acao_Pos_Comparacao_SMP.xlsx, contemplando 13 ações estratégicas vinculadas aos resultados-chave E2.O1.KR1, E2.O1.KR2, E2.O2.KR1, E7.O2.KR2, E8.O1.KR1, E9.O2.KR1).
 
 Destaques técnicos consolidados: Controle de almoxarifado e patrimônio (Eixo 2), logística reversa e sustentabilidade (Eixo 8) e alimentação do Painel Compartilhado de Visibilidade Intersetorial (CSL, Contratos, Patrimônio e TI).
 
