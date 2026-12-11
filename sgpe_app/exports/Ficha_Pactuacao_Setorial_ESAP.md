@@ -8,7 +8,7 @@
 - **Total de Ações Pactuadas:** 17 ações distribuídas em 11 Metas (`E3.O1.KR1, E3.O1.KR2, E3.O1.KR3, E6.O1.KR1, E6.O1.KR2, E6.O2.KR1, E7.O1.KR1, E7.O2.KR2, E7.O3.KR1, E7.O3.KR3, E9.O2.KR1`)
 - **Atuação Intersetorial:** Líder em 8 ações | Coexecutor em 7 | Articulador em 0 | Demandada externamente em 162 ações
 - **Síntese da Pauta e Deliberações Setoriais:** Coordenação do Plano Anual de Capacitação (PAC - E9.O2.KR1), incluindo oficinas práticas de Oratória Forense e Simulação de Tribuna (demanda PJ/PB), Escuta Ativa e CNV (demanda OUV), Media Training (demanda ASCOM) e Direito Digital/IA (E9.O2.KR1).
-- **Registro de Ata / Notas da Reunião:** Proposta atualizada PGAAE consolidada: 59 → 17 ações (-71%) em 11 KRs (2 KRs no PDF de metas: E7.O3.KR3 e E9.O2.KR1; ação 7a LGPD sob liderança da ESAP em E7.O2.KR2 mantida apenas na planilha/matriz).
+- **Registro de Ata / Notas da Reunião:** Proposta atualizada PGAAE validada integralmente pela Direção da ESAP em 11/12/2026: 59 → 17 ações (-71%) em 11 KRs (2 KRs no PDF de metas: E7.O3.KR3 e E9.O2.KR1; ação 7a LGPD sob liderança da ESAP em E7.O2.KR2 mantida apenas na planilha/matriz).
 
 ## 2. Plano de Ação Setorial Pactuado (Metodologia 5W2H)
 
