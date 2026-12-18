@@ -27,7 +27,7 @@
 
 | Unidade Demandante | Meta (KR) | Ação | Governança / Responsáveis | Prazo |
 | :---: | :---: | :--- | :--- | :--- |
-| **CSL** | `E2.O2.KR1` | Instituir grupo de trabalho permanente de contratações | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: SCC, UGAM, USF, SMP | 30 dias |
+| **CSL** | `E2.O2.KR1` | Instituir grupo de trabalho permanente de contratações | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: SCC, UGAM, USF, SMP | Até abr/2027 (30 dias após lançamento) |
 | **CSL** | `E2.O2.KR1` | Segregar carteira estratégica de contratações estruturantes PROFISCO III / BID | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: PGAAE, Supervisão de Informática (SI), USF | 60 dias |
 | **CSL** | `E2.O2.KR2` | Executar rotina preventiva de conformidade e base de recomendações dos processos de contratação | Líder: Comissão Setorial de Licitação (CSL - etapa pré-envio e licitatória); Coexecutores: PGACG, Serviço de Controle de Contratos (SCC), USF, UGAM | Até 30/06/2027; execução contínua |
 | **ESAP** | `E3.O1.KR2` | Planejar e executar tempestivamente a programação orçamentária anual de cursos, pesquisas e eventos da ESAP | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: Escola Superior da Advocacia Pública (ESAP), PGA, PGAAE | Anual (cronograma até o 1º trimestre; execução até o 3º trimestre até 2030) |
@@ -43,9 +43,9 @@
 | **PERJP** | `E1.O1.KR2` | Especificar requisitos de negócio, homologar e adotar o sistema de controle de precatórios, RPVs e depósitos judiciais (PROFISCO III) | Líderes da Meta (Negócio): Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), USF e Núcleo de Cálculos (NC); Coexecutor Tecnológico: Assessoria em TIC da PGAAE / INOVA (Suporte: SI) | Piloto em 12 meses; consolidação até 2027 |
 | **PERJP** | `E1.O1.KR2` | Fomentar acordos diretos em precatórios com deságio perante a Câmara de Conciliação de Precatórios (CASC/TJMA) | Líderes da Meta: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), Núcleo de Cálculos (NC) e USF; Coexecutor: PGAAE (Articulação externa: CASC/TJMA) | Semestral até 2028 |
 | **PERJP** | `E1.O1.KR2` | Realizar auditoria mensal de inconsistências, bloqueios judiciais e pagamentos duplicados | Líderes da Meta: Procuradoria de Execuções e Requisições Judiciais de Pagamento (PERJP), USF e Núcleo de Cálculos (NC); Articulação / Ciência: Corregedoria-Geral (CG) | Mensal até 2027 (ressalvada dotação orçamentária do Tesouro) |
-| **PGA** | `E2.O2.KR1` | Instituir grupo de trabalho permanente de contratações | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: SCC, UGAM, USF, SMP | 30 dias |
+| **PGA** | `E2.O2.KR1` | Instituir grupo de trabalho permanente de contratações | Líderes da Meta: PGA e Comissão Setorial de Licitação (CSL); Coexecutores: SCC, UGAM, USF, SMP | Até abr/2027 (30 dias após lançamento) |
 | **PGA** | `E2.O2.KR1` | Segregar carteira estratégica das contratações PROFISCO III/BID | Líderes da Meta: PGA e CSL; Coexecutores: PGAAE, SI, USF | 60 dias |
-| **PGA** | `E2.O2.KR2` | Criar rotina preventiva de conformidade contratual | Líderes da Meta: PGA, SCC, SGRH e UGAM; Coexecutores: CSL, PGACG, USF | 90 dias |
+| **PGA** | `E2.O2.KR2` | Criar rotina preventiva de conformidade contratual | Líderes da Meta: PGA, SCC, SGRH e UGAM; Coexecutores: CSL, PGACG, USF | Até jun/2027 (90 dias após lançamento) |
 | **PGA** | `E3.O1.KR1` | Integrar emendas, convênios e parcerias captadas ao ciclo orçamentário e de compras da PGE-MA | Líder da Meta: Procuradoria-Geral Adjunta de Relacionamento Institucional (PGARI); Coexecutores: PGA, PGAAE, SCC, USF | Ciclo anual até 2029 |
 | **PGA** | `E3.O1.KR2` | Participar do Comitê de Programação Orçamentária e priorizar demandas administrativas no ciclo anual | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE, ESAP | Anual até 2030 |
 | **PGA** | `E3.O1.KR2` | Acompanhar mensalmente a execução orçamentária e articular ajustes e créditos adicionais | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE | Mensal até 2030 |
@@ -57,7 +57,7 @@
 | **PGAAE** | `E3.O1.KR3` | Coordenar a governança da carteira PROFISCO III / BID na PGE-MA (10 artefatos estruturantes — GT-01) | Líderes da Meta: PGAAE e PGA; Coexecutores: INOVA, CSL, SI, USF, SEO, SCCF | Contínuo (relatório bimestral até 2030) |
 | **PGAAE** | `E3.O1.KR3` | Segregar controle físico-financeiro do PROFISCO III e vincular contratações a planos de implantação e adoção | Líderes da Meta: PGAAE e PGA; Coexecutores: USF, SEO, ESAP, Unidades Demandantes | Trimestral até 2030 |
 | **SCC** | `E2.O1.KR1` | Segregar a gestão de contratos ordinários e contratos de projetos PROFISCO III | Líder: Serviço de Controle de Contratos; Coexecutores: Unidade Setorial de Finanças (USF); Procuradoria-Geral Adjunta para Assuntos Estratégicos (PGAAE) | 90 dias |
-| **SCC** | `E2.O2.KR2` | Criar rotina preventiva de conformidade contratual | Líder: Serviço de Controle de Contratos (SCC); Coexecutores: Comissão Setorial de Licitação (CSL), PGACG, Unidade Setorial de Finanças (USF) | 90 dias |
+| **SCC** | `E2.O2.KR2` | Criar rotina preventiva de conformidade contratual | Líder: Serviço de Controle de Contratos (SCC); Coexecutores: Comissão Setorial de Licitação (CSL), PGACG, Unidade Setorial de Finanças (USF) | Até jun/2027 (90 dias após lançamento) |
 | **SCCF** | `E3.O1.KR2` | Subsidiar o Comitê de Programação Orçamentária e Financeira com relatórios contábeis e balancetes mensais | Líderes da Meta: USF, SEO, SCCF e UGAM; Articulação / Fluxo Interno: SGA | 30 dias / Mensal |
 | **SCCF** | `E3.O1.KR2` | Executar monitoramento contínuo da regularidade contábil e conciliação bancária das contas da PGE | Líder: Serviço de Controle Contábil-Financeiro; Coexecutores: Unidade Setorial de Finanças (USF); Serviço de Execução Orçamentária | Diário / Contínuo |
 | **SCCF** | `E3.O1.KR2` | Gerenciar Restos a Pagar e consolidar a prestação de contas anual perante o TCE-MA e SEPLAN | Líderes da Meta: USF, SEO, SCCF e UGAM; Articulação / Fluxo Interno: SGA (Parceiros externos: TCE-MA, SEPLAN) | Trimestral / Anual |
@@ -68,7 +68,7 @@
 | **SEO** | `E3.O1.KR3` | Operacionalizar a célula orçamentária de empenho das dotações vinculadas ao programa PROFISCO III | Líderes da Meta: PGAAE e PGA; Coexecutores: SEO, USF (Gestão de pagamentos: SEFAZ) | 30 dias / Contínuo |
 | **SEO** | `E3.O1.KR3` | Consolidar cronograma orçamentário dos projetos estratégicos PROFISCO III | Líderes da Meta: PGAAE e PGA; Coexecutores: SEO, USF (Gestão de pagamentos: SEFAZ) | 60 dias / Trimestral |
 | **SI** | `E3.O1.KR3` | Garantir governança técnica e cumprimento dos marcos do BID na carteira de TIC do PROFISCO III | Líderes da Meta: PGAAE e PGA; Coexecutor Técnico: Supervisão de Informática (SI), USF | Contínuo até 2030 |
-| **UGAM** | `E3.O1.KR2` | Integrar orçamento, captação e planejamento estratégico em um único ciclo decisório | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE | 120 dias |
+| **UGAM** | `E3.O1.KR2` | Integrar orçamento, captação e planejamento estratégico em um único ciclo decisório | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE | Até jul/2027 (120 dias após lançamento) |
 | **UGAM** | `E3.O1.KR2` | Auditar anualmente a aderência do eixo às metas de financiamento e execução | Líderes da Meta: USF, SEO, SCCF e UGAM; Coexecutores: PGA, PGAAE | Anual |
 
 ## 4. Termo / Despacho Padrão de Homologação no SEI
